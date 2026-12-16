@@ -1,0 +1,20 @@
+# CQ3 Where can I eat Mongolian food near me? (serves Mongolian cuisine, or a menu item of a Mongolian dish)
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT DISTINCT ?answer ?label WHERE {
+  ?place et:has_address_GID-45803 ?a .
+  ?a et:has_latitude_GID-46263 ?lat ; et:has_longitude_GID-46270 ?lon .
+  FILTER( ((?lat - 47.9188) * 110.574) * ((?lat - 47.9188) * 110.574)
+        + ((?lon - 106.9176) * 74.58) * ((?lon - 106.9176) * 74.58) <= 1.0 )
+  { ?place et:has_servesCuisine_GID-106074 cuisine:Q1156753 }
+  UNION
+  { ?place et:has_offersMenu_GID-111716/et:has_menuItem_GID-19608/et:has_correspondsToDish_GID-113444 ?d .
+    ?d et:has_belongsToCuisine_GID-113853 cuisine:Q1156753 }
+  ?place et:has_name_GID-2 ?name . FILTER(lang(?name) = "")
+  BIND(?place AS ?answer) BIND(?name AS ?label)
+} ORDER BY ?label

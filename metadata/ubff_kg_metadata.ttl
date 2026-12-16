@@ -1,0 +1,132 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://knowdive.disi.unitn.it/ubff/kg> a void:Dataset,
+        dcat:Dataset ;
+    dct:conformsTo <http://knowdive.disi.unitn.it/ubff/teleology> ;
+    dct:creator <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food#Adiyatumur>,
+        <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food#Dulguun> ;
+    dct:description "Knowledge graph of 391 food establishments in Sükhbaatar, Chingeltei, Bayangol and Khan-Uul districts of Ulaanbaatar: addresses, opening hours, TokTok delivery districts, menus with 6,704 priced menu items, the dishes they correspond to, typical ingredients, cuisines, brands and ratings. Built with the iTelos methodology (NUM ICSI500 Knowledge Graph Engineering)."@en ;
+    dct:issued "2026-12-16"^^xsd:date ;
+    dct:language "en",
+        "mn" ;
+    dct:license "Derived data: OSM ODbL-1.0 (share-alike applies), Overture CDLA-Permissive-2.0, Wikidata CC0-1.0, TokTok no licence stated (academic non-commercial use only), web pages: facts cited per source." ;
+    dct:modified "2026-12-16"^^xsd:date ;
+    dct:publisher "National University of Mongolia, KGE course team UBFF" ;
+    dct:source <https://overturemaps.org>,
+        <https://toktok.mn>,
+        <https://www.geoboundaries.org>,
+        <https://www.openstreetmap.org>,
+        <https://www.wikidata.org> ;
+    dct:spatial "Ulaanbaatar, Mongolia: Sükhbaatar, Chingeltei, Bayangol, Khan-Uul" ;
+    dct:temporal "data retrieved 2026-11-11 to 2026-12-09" ;
+    dct:title "UB Food Finder KG"@en ;
+    void:classPartition <http://knowdive.disi.unitn.it/ubff/kg#class-Address>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-Brand>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-Cuisine>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-DeliveryPlatform>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-Dish>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-District>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-FoodEstablishment>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-Ingredient>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-IngredientCategory>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-Menu>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-MenuItem>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-OpeningHours>,
+        <http://knowdive.disi.unitn.it/ubff/kg#class-Rating> ;
+    void:classes 13 ;
+    void:entities 10056 ;
+    void:triples 70946 ;
+    void:uriSpace "http://knowdive.disi.unitn.it/ubff/entity/" ;
+    void:vocabulary <http://knowdive.disi.unitn.it/etype#> ;
+    dcat:distribution <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/data/merged>,
+        <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg.ttl>,
+        <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg_data.ttl>,
+        <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg_provenance.ttl>,
+        <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/mapping/ubff_mapping.rml.ttl>,
+        <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/shapes/ubff_shapes.ttl> ;
+    dcat:keyword "Ulaanbaatar",
+        "delivery",
+        "food establishments",
+        "menu" ;
+    dcat:landingPage <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food> ;
+    prov:wasGeneratedBy "scripts/: merge_entities.py -> build_mapping.py -> build_kg.py (RML, morph-kgc) -> validate_kg.py (SHACL) -> run_cqs.py (SPARQL)" .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-Address> void:class <http://knowdive.disi.unitn.it/etype#Address_GID-45803> ;
+    void:entities 391 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-Brand> void:class <http://knowdive.disi.unitn.it/etype#Brand_GID-43714> ;
+    void:entities 141 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-Cuisine> void:class <http://knowdive.disi.unitn.it/etype#Cuisine_GID-40725> ;
+    void:entities 10 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-DeliveryPlatform> void:class <http://knowdive.disi.unitn.it/etype#DeliveryPlatform_KGE24-UBFF-0002> ;
+    void:entities 1 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-Dish> void:class <http://knowdive.disi.unitn.it/etype#Dish_GID-40660> ;
+    void:entities 40 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-District> void:class <http://knowdive.disi.unitn.it/etype#District_GID-46045> ;
+    void:entities 4 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-FoodEstablishment> void:class <http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016> ;
+    void:entities 391 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-Ingredient> void:class <http://knowdive.disi.unitn.it/etype#Ingredient_GID-42332> ;
+    void:entities 79 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-IngredientCategory> void:class <http://knowdive.disi.unitn.it/etype#IngredientCategory_KGE24-UBFF-0001> ;
+    void:entities 11 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-Menu> void:class <http://knowdive.disi.unitn.it/etype#Menu_GID-34804> ;
+    void:entities 214 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-MenuItem> void:class <http://knowdive.disi.unitn.it/etype#MenuItem_KGE24-UBFF-0018> ;
+    void:entities 6704 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-OpeningHours> void:class <http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505> ;
+    void:entities 1873 .
+
+<http://knowdive.disi.unitn.it/ubff/kg#class-Rating> void:class <http://knowdive.disi.unitn.it/etype#Rating_GID-31330> ;
+    void:entities 197 .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food#Adiyatumur> a foaf:Person ;
+    foaf:name "Adiyatumur" .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food#Dulguun> a foaf:Person ;
+    foaf:name "Dulguun" .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/data/merged> a dcat:Distribution ;
+    dct:title "Merged dataset (one row per entity) with merge log and provenance"@en ;
+    dcat:mediaType "text/csv" .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg.ttl> a dcat:Distribution ;
+    dct:title "Final KG: teleology + entities"@en ;
+    dcat:byteSize "4383967"^^xsd:nonNegativeInteger ;
+    dcat:mediaType "text/turtle" .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg_data.ttl> a dcat:Distribution ;
+    dct:title "Data layer only (entities)"@en ;
+    dcat:byteSize "4348990"^^xsd:nonNegativeInteger ;
+    dcat:mediaType "text/turtle" .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg_provenance.ttl> a dcat:Distribution ;
+    dct:title "Source records of every food establishment"@en ;
+    dcat:byteSize "69630"^^xsd:nonNegativeInteger ;
+    dcat:mediaType "text/turtle" .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/mapping/ubff_mapping.rml.ttl> a dcat:Distribution ;
+    dct:title "Mapping model (RML) from the merged dataset to the teleology"@en ;
+    dcat:byteSize "29181"^^xsd:nonNegativeInteger ;
+    dcat:mediaType "text/turtle" .
+
+<https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/shapes/ubff_shapes.ttl> a dcat:Distribution ;
+    dct:title "SHACL shapes derived from the teleology restrictions"@en ;
+    dcat:byteSize "9404"^^xsd:nonNegativeInteger ;
+    dcat:mediaType "text/turtle" .
+

@@ -1,0 +1,240 @@
+ubff_id,name,agent_is_food,decision,reason
+UBFF-E-0068,Pizza Hut,,keep,no contrary evidence; source category food
+UBFF-E-0126,KFC,,keep,no contrary evidence; source category food
+UBFF-E-0149,Tom N Toms,,keep,no contrary evidence; source category food
+UBFF-E-0083,Caffe Bene,,keep,no contrary evidence; source category food
+UBFF-E-0084,Caffe Bene,,keep,no contrary evidence; source category food
+UBFF-E-0043,Pizza Hut,,keep,no contrary evidence; source category food
+UBFF-E-0177,Хар бургер үйлдвэр,,keep,no contrary evidence; source category food
+UBFF-E-0127,KFC,,keep,no contrary evidence; source category food
+UBFF-E-0121,Daifuji Japanese Restaurant,,keep,Japanese restaurant (name)
+UBFF-E-0145,Silk Road Bar & Grill,,keep,no contrary evidence; source category food
+UBFF-E-0156,Veranda Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-0161,numur,,keep,"unverified, kept on Overture label"
+UBFF-E-0096,Terrazza,,keep,no contrary evidence; source category food
+UBFF-E-0170,Ле Бистрот Францайс,,keep,no contrary evidence; source category food
+UBFF-E-0110,Cafe 4450,,keep,no contrary evidence; source category food
+UBFF-E-0130,Long Angeles,,keep,no contrary evidence; source category food
+UBFF-E-0167,Дeли дарбар энэтхэг,,keep,no contrary evidence; source category food
+UBFF-E-0173,Пицца хат,,keep,no contrary evidence; source category food
+UBFF-E-0108,Black Pearl,,keep,no contrary evidence; source category food
+UBFF-E-0144,Shibuya,,keep,no contrary evidence; source category food
+UBFF-E-0151,Tomodachi Street Food,,keep,no contrary evidence; source category food
+UBFF-E-0152,Tso Tso's Trattoria,,keep,no contrary evidence; source category food
+UBFF-E-0162,the Coffee bean & tea leaf кофе шоф,,keep,no contrary evidence; source category food
+UBFF-E-0135,Muchik Cafe Bistro,,keep,no contrary evidence; source category food
+UBFF-E-0139,Oriental Treasure,,keep,no contrary evidence; source category food
+UBFF-E-0045,Tom'n Toms,,keep,no contrary evidence; source category food
+UBFF-E-0113,Caffe Ti-amo,,keep,no contrary evidence; source category food
+UBFF-E-0086,Double shot coffee & cocktail,,keep,no contrary evidence; source category food
+UBFF-E-0071,Tuul cafe,,keep,no contrary evidence; source category food
+UBFF-E-0051,Broadway,,keep,no contrary evidence; source category food
+UBFF-E-0165,Баянгол ресторан,,keep,no contrary evidence; source category food
+UBFF-E-0046,Tsahar,,keep,no contrary evidence; source category food
+UBFF-E-0166,Вива төв,,keep,no contrary evidence; source category food
+UBFF-E-0066,Narya,,keep,no contrary evidence; source category food
+UBFF-E-0131,Lord Lounge,,keep,"lounge (name), unverified"
+UBFF-E-0117,City,,keep,no contrary evidence; source category food
+UBFF-E-1306,Cafe Park Buffet,,keep,no contrary evidence; source category food
+UBFF-E-1376,IKiGAi,,keep,no contrary evidence; source category food
+UBFF-E-1407,La Rosa Tapas & Tequila Bar,,keep,no contrary evidence; source category food
+UBFF-E-1297,Bosco Verde,,keep,no contrary evidence; source category food
+UBFF-E-0913,Black bull chinese hotpot restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1048,Boiling Pots Hot Pot,,keep,no contrary evidence; source category food
+UBFF-E-1337,Eatopia - Food Hall,,keep,no contrary evidence; source category food
+UBFF-E-1377,Il Fiore Italian Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-0988,Premium Palace Mongolia,,keep,no contrary evidence; source category food
+UBFF-E-1501,Sen Izakaya Japanese Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1409,La Viva Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1221,Wagyu Japanese Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1237,Жем Интернэшнл ХХК - GEM International LLC,,drop,not a food establishment: beverage importer/producer (GEM International LLC)
+UBFF-E-0979,Nazca Restaurant & Lounge,,keep,closed per Wanderlog but coordinates differ; unconfirmed
+UBFF-E-0858,Sky Korean Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1195,The Aria,,keep,no contrary evidence; source category food
+UBFF-E-1199,The Ivy Lounge,,keep,no contrary evidence; source category food
+UBFF-E-1513,Stockholm Sushi,,keep,no contrary evidence; source category food
+UBFF-E-1127,Loving Hut - Цагаан хаалга/Tsagaan khaalga,,keep,no contrary evidence; source category food
+UBFF-E-0813,Khishig Mongol Zoog/ Хишиг-Монгол зоог,,keep,no contrary evidence; source category food
+UBFF-E-1160,RM Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1479,RM Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-0837,Mountain Temple Burger Bar,,keep,no contrary evidence; source category food
+UBFF-E-0833,Molly Malones Irish Pub,,keep,no contrary evidence; source category food
+UBFF-E-1463,Panda Bubble Tea,,keep,no contrary evidence; source category food
+UBFF-E-1033,AMICO restaurant & lounge,,keep,no contrary evidence; source category food
+UBFF-E-1526,Taco Sita,,keep,no contrary evidence; source category food
+UBFF-E-1242,МОДУН ГРУПП,,drop,not a food establishment: construction/holding group head office
+UBFF-E-1408,La Vie Restraunt | Karaoke,,keep,no contrary evidence; source category food
+UBFF-E-1527,Taco Sita,,keep,no contrary evidence; source category food
+UBFF-E-0970,Luna Blanca,,drop,duplicate of UBFF-E-0971 (same Luna Blanca restaurant)
+UBFF-E-1074,Chatime Mongolia,,keep,no contrary evidence; source category food
+UBFF-E-0930,D.d / h.z,,drop,"name unidentifiable, nothing found"
+UBFF-E-1426,MR PORK Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1427,MR PORK Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1481,Restoran Gjel,,keep,no contrary evidence; source category food
+UBFF-E-1482,Restoran Gjel,,keep,no contrary evidence; source category food
+UBFF-E-0838,Mr Pizza,,keep,no contrary evidence; source category food
+UBFF-E-0859,Smart GPS хяналтын систем,,drop,not a food establishment: GPS/fuel monitoring company
+UBFF-E-1331,DeQuattro's Italian,,keep,no contrary evidence; source category food
+UBFF-E-1326,Cola Kebab /Дөлгөөн нуур салбар/,,keep,no contrary evidence; source category food
+UBFF-E-1365,HAPPY TIME,,keep,no contrary evidence; source category food
+UBFF-E-0995,Seoul Garden,,keep,no contrary evidence; source category food
+UBFF-E-1270,Althaus Tea Mongolia Дээд зэрэглэлийн Цай,,drop,not a food establishment: tea importer/distributor (Circle Solution)
+UBFF-E-1247,Улаанбаатар Гурил,,drop,not a food establishment: flour manufacturer
+UBFF-E-1616,Өвөр Монгол зочид буудал,,keep,no contrary evidence; source category food
+UBFF-E-1388,Jerusalem Artichoke Tea,,drop,not a food establishment: Russian Jerusalem-artichoke product producer; duplicate of 1387
+UBFF-E-1387,Jerusalem Artichoke Tea,,drop,not a food establishment: Russian Jerusalem-artichoke product producer
+UBFF-E-1373,Heath and Heather Tea Mongolia,,drop,not a food establishment: tea online shop (Banzadcom)
+UBFF-E-1110,JaJang house,,keep,no contrary evidence; source category food
+UBFF-E-1484,Roma Roma Pizzeria,,keep,no contrary evidence; source category food
+UBFF-E-0824,Loving Hut 10 horoolol,,keep,no contrary evidence; source category food
+UBFF-E-1358,Grand National Orchestra of Mongolia,,drop,not a food establishment: state orchestra
+UBFF-E-1166,Roma Pizzeria,,keep,no contrary evidence; source category food
+UBFF-E-1544,The ONE Kids,,drop,"kids business, no food evidence"
+UBFF-E-1317,Chimege,,drop,not a food establishment: speech-AI technology company
+UBFF-E-1573,YES BUY,,keep,no contrary evidence; source category food
+UBFF-E-0999,SunSea,,keep,no contrary evidence; source category food
+UBFF-E-0862,SunSea,,keep,no contrary evidence; source category food
+UBFF-E-0857,Simple Seven Restaurant & Pub,,keep,no contrary evidence; source category food
+UBFF-E-0937,Exclusive Fashion Club,,drop,not a food establishment: fashion club
+UBFF-E-1367,HUSUG Project,,drop,not a food establishment: fashion/lifestyle brand shop
+UBFF-E-1105,Humana Mongolia,,drop,not a food establishment: baby-food manufacturer
+UBFF-E-1184,Super Boba Shop,,drop,not a food establishment: bubble-tea ingredient/equipment shop
+UBFF-E-1031,Өмгөөлөгч Х.Билгүүн,,drop,not a food establishment: law firm
+UBFF-E-1557,UK Asia cosmitics - Үс Арчилагааны Бүтээгдэхүүн,,drop,not a food establishment: hair-care product shop
+UBFF-E-1330,Dash's street food,,keep,no contrary evidence; source category food
+UBFF-E-1282,"B Nice 7 Green тураах цай Албан ёсны борлуулагч 86036062, 94149399",,drop,not a food establishment: slimming-tea reseller
+UBFF-E-1041,"B Nice 7 Green тураах цай Албан ёсны борлуулагч 86036062, 94149399",,drop,not a food establishment: slimming-tea reseller; same page as 1282
+UBFF-E-0608,R. O. C. кофейня,,keep,no contrary evidence; source category food
+UBFF-E-0494,Taij Resort Hotel,,keep,no contrary evidence; source category food
+UBFF-E-0276,Жүр Үр,,keep,no contrary evidence; source category food
+UBFF-E-1321,"Coffee Fellows - Кофе, Бэйгл, Өглөөний цай",,keep,no contrary evidence; source category food
+UBFF-E-0778,Burger King,,keep,no contrary evidence; source category food
+UBFF-E-1522,TOM N TOMS COFFEE Mongolia - Twin Tower,,keep,no contrary evidence; source category food
+UBFF-E-1421,MB Beer Plus,,keep,no contrary evidence; source category food
+UBFF-E-1446,Mongolian's Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1327,Cosy Club,,keep,no contrary evidence; source category food
+UBFF-E-1569,Wall Street Restaurant and Lounge,,keep,no contrary evidence; source category food
+UBFF-E-0805,Grand Hill Event Hall,,keep,no contrary evidence; source category food
+UBFF-E-0815,Khulan Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1324,Coffee fellows,,keep,no contrary evidence; source category food
+UBFF-E-1161,ROC Caffeine Bar,,keep,no contrary evidence; source category food
+UBFF-E-0871,Vineyard Wine Bar & Restaurant,True,keep,agent: serves food
+UBFF-E-1360,Greeno - Health Food Cafe & Juice Bar,True,keep,agent: serves food
+UBFF-E-0041,Mlounge,,keep,no contrary evidence; source category food
+UBFF-E-0148,The Bull,True,keep,agent: serves food
+UBFF-E-1345,Fat Hen Chicken,True,keep,agent: serves food
+UBFF-E-1348,Fromagerie MACU,True,keep,agent: serves food
+UBFF-E-0133,Mandala VIP Lounge,,keep,no contrary evidence; source category food
+UBFF-E-0038,Gobi Cave,True,keep,agent: serves food
+UBFF-E-1412,Le Cabernet coffee lounge,True,keep,agent: serves food
+UBFF-E-1579,Z'Terra-Event Hall,unknown,drop,event hall (banquet services)
+UBFF-E-1300,Brut Brasserie,True,keep,agent: serves food
+UBFF-E-0785,Coffee MECCA Кофе МЕККА,True,keep,agent: serves food
+UBFF-E-0109,CORK Wine & Kitchen,True,keep,agent: serves food
+UBFF-E-1068,Caffe M Ikh Mongol,True,keep,FB describes a coffee shop
+UBFF-E-1065,Caffe Bene Mongolia,True,keep,agent: serves food
+UBFF-E-1066,Caffe Fonte,True,keep,agent: serves food
+UBFF-E-1150,Nayad Restaurant,True,keep,agent: serves food
+UBFF-E-1531,Tasty Bite,True,keep,agent: serves food
+UBFF-E-1188,TOM N TOMS River Garden,True,keep,agent: serves food
+UBFF-E-1254,Шинэ Яармаг Хөрөнгийн менежмент,False,drop,"not a food establishment: Property/asset-management company (UPC Group subsidiary family, Yarmag residential complex), not a food place; Overture 'coffee_shop' label looks wrong."
+UBFF-E-1271,Amazon garden,unknown,drop,"'terrace' only, no food evidence"
+UBFF-E-1053,Bukhtravel,unknown,drop,"travel business, no food evidence"
+UBFF-E-0880,Алтангадас ресторан/ Altangadas restaurant,True,keep,agent: serves food
+UBFF-E-0090,Marshal Coffee Lounge,unknown,keep,coffee lounge per OSM/Overture
+UBFF-E-1103,Highland Park Mongolia,True,keep,agent: serves food
+UBFF-E-1498,Science Café Ulaanbaatar,unknown,keep,café (name)
+UBFF-E-0058,Coffee shop,True,keep,agent: serves food
+UBFF-E-0147,The Bull,True,keep,agent: serves food
+UBFF-E-1311,CaffemAyud,unknown,drop,not in the CaffeM branch list; brand is an equipment/franchise business
+UBFF-E-0095,Sultana Arabic and Turkish Cuisine,True,keep,Arabic/Turkish halal cuisine; closure signal weak
+UBFF-E-1512,Springs Restaurant,True,keep,agent: serves food
+UBFF-E-0920,Caffe PAGUS,True,keep,agent: serves food
+UBFF-E-1357,Gourmet Mongolia,False,drop,"not a food establishment: Gourmet Ltd is a food/equipment importer-distributor (Segafredo, Fabbri, Wacaco), not a cafe or restaurant."
+UBFF-E-1149,N Point,unknown,drop,"nature of business unknown, no food evidence"
+UBFF-E-1230,cento20 restaurant,True,keep,agent: serves food
+UBFF-E-0082,Burger King,True,keep,agent: serves food
+UBFF-E-1371,Hard Rock Cafe Ulaanbaatar,True,keep,agent: serves food
+UBFF-E-1440,Mon bull chinese restaurant,True,keep,agent: serves food
+UBFF-E-0077,Рэдбүл Ресторан Лоунж,True,keep,agent: serves food
+UBFF-E-1124,La Buram Food & Bakery,True,keep,agent: serves food
+UBFF-E-1274,Amigo Food House,unknown,keep,"'Food House', food tagline"
+UBFF-E-1344,Essse Caffe Mongolia,unknown,drop,"coffee roaster/supplier, no cafe at location"
+UBFF-E-0949,Haute restaurant,True,keep,agent: serves food
+UBFF-E-1304,CLUB coworking,False,drop,"not a food establishment: Coworking/office space, not a restaurant"
+UBFF-E-1540,The Coffee Bean & Tea Leaf,True,keep,agent: serves food
+UBFF-E-1057,Caelum Caferante,True,keep,agent: serves food
+UBFF-E-0971,Luna Blanca Vegan Restaurant,True,keep,"vegan restaurant; relocating, kept"
+UBFF-E-1096,Gobi Restaurant & Catering,True,keep,agent: serves food
+UBFF-E-1037,Amigo Sky Garden,unknown,keep,Amigo chain outlet
+UBFF-E-1159,RE/MAX Capital in Mongolia,False,drop,"not a food establishment: Real-estate brokerage office (new agent training), not a restaurant."
+UBFF-E-0941,Gate - Bar,True,keep,agent: serves food
+UBFF-E-0103,Юна,True,keep,agent: serves food
+UBFF-E-1328,Cotton Cat Cafe,True,keep,agent: serves food
+UBFF-E-1451,New York,,keep,no contrary evidence; source category food
+UBFF-E-1063,Caffe Bene Academy Center,True,keep,agent: serves food
+UBFF-E-0798,G7 Coffee Mongolia,False,drop,"not a food establishment: The known website belongs to Khuns Express, an importer/distributor of G7 coffee and other brands, not a cafe/restaurant"
+UBFF-E-1507,Skywalker Restaurant and Lounge,,keep,no contrary evidence; source category food
+UBFF-E-1178,Skywalker Restaurant and Lounge,,keep,no contrary evidence; source category food
+UBFF-E-1563,Uruhan coffee shop | Урухан Кофе Шоп,True,keep,agent: serves food
+UBFF-E-0783,Ciel Event Hall,unknown,drop,"event/reception hall, no restaurant evidence"
+UBFF-E-0984,Peace Deli,True,keep,agent: serves food
+UBFF-E-1590,Жигнүүр Бууз,True,keep,agent: serves food
+UBFF-E-1457,Obsidian Restaurant,unknown,keep,page named Restaurant
+UBFF-E-1067,Caffe M,False,drop,"not a food establishment: Coffee equipment/bean supplier and showroom, not a restaurant or cafe serving customers."
+UBFF-E-0807,Habibi Coffee Shop,True,keep,agent: serves food
+UBFF-E-1147,Moon Kitchen Bar,True,keep,agent: serves food
+UBFF-E-1165,Red Bull Mongolia,False,drop,"not a food establishment: Beverage distributor / brand page, not a restaurant or cafe."
+UBFF-E-1224,Z Park karaoke,unknown,drop,karaoke venue; food service not confirmed
+UBFF-E-1428,Maggiano Restaurant,unknown,keep,page named Restaurant
+UBFF-E-1433,Meat Meet Restaurant ,True,keep,agent: serves food
+UBFF-E-1353,Gochu Korean Chicken,True,keep,agent: serves food
+UBFF-E-1442,Mongol Shevro,True,keep,agent: serves food
+UBFF-E-1279,Atlas Coffee Mongolia,unknown,drop,"not a food establishment: Atlas is presented as a coffee product brand on the Circle Solution distributor site (alongside tea, sauces, espresso machines, ovens); no cafe, menu or address"
+UBFF-E-1140,Mercato by Veranda,True,keep,agent: serves food
+UBFF-E-1430,Makotoya Ramen Mongolia,True,keep,agent: serves food
+UBFF-E-1490,SSG 술집,True,keep,agent: serves food
+UBFF-E-0962,Khorgo Restaurant,,keep,no contrary evidence; source category food
+UBFF-E-1316,Chicken and GO,,keep,chicken (name)
+UBFF-E-1277,Asteri Restaurant & Karaoke,True,keep,agent: serves food
+UBFF-E-1158,RE/MAX AGENT Urantogos,False,drop,"not a food establishment: Meta description: 'reliable, fast real-estate service'"
+UBFF-E-1362,GunMed Clinic,False,drop,"not a food establishment: Name and Facebook description (health-gifting message) indicate a medical clinic, not a cafe; Overture's coffee_shop label looks wrong"
+UBFF-E-0039,Green Grill Bar,True,keep,agent: serves food (backfill)
+UBFF-E-0049,Солонгос хоолны газар,unknown,drop,linked Facebook page is now a night club; restaurant probably replaced (backfill)
+UBFF-E-0063,Momo,True,keep,agent: serves food (backfill)
+UBFF-E-0065,Muse coffe shop,True,keep,agent: serves food (backfill)
+UBFF-E-0093,Rio Grande,True,keep,agent: serves food (backfill)
+UBFF-E-0106,Arig Anya,True,keep,agent: serves food (backfill)
+UBFF-E-0123,G Coffee House,True,keep,agent: serves food (backfill)
+UBFF-E-0134,Mille's Espresso,True,keep,agent: serves food (backfill)
+UBFF-E-0136,Nitro-B,True,keep,agent: serves food (backfill)
+UBFF-E-0142,Rosewood,True,keep,agent: serves food (backfill)
+UBFF-E-0160,kb tea house,True,keep,agent: serves food (backfill)
+UBFF-E-0171,Могшидонна,True,keep,agent: serves food (backfill)
+UBFF-E-0172,Монгол зоог,,drop,"no evidence; known data inconsistent (Brazilian phone, burger category) (backfill)"
+UBFF-E-0179,Юна,True,keep,agent: serves food (backfill)
+UBFF-E-0634,Tums cafe,True,keep,agent: serves food (backfill)
+UBFF-E-0644,Yami Korean restaurant&pub,True,keep,agent: serves food (backfill)
+UBFF-E-0735,Чулуун давс,True,keep,agent: serves food (backfill)
+UBFF-E-0797,Functional food studio,unknown,drop,"gluten-free bakery/retail shop with delivery, no dine-in (bakeries out of type, Phase 2) (backfill)"
+UBFF-E-0811,Jack's Coffee Shop,True,keep,agent: serves food (backfill)
+UBFF-E-0812,KFC and PizzaHut Drive-Thru,True,keep,agent: serves food (backfill)
+UBFF-E-0860,Sodon Foods / Содон Фүүдс,False,drop,not a food establishment: tonic/honey-tea/instant-coffee producer with an online shop (backfill)
+UBFF-E-0884,Галзуу гахай - Galzuu Gakhai,True,keep,agent: serves food (backfill)
+UBFF-E-0902,Amtshil,False,drop,not a food establishment: Master Foods' semi-processed food product brand (backfill)
+UBFF-E-0925,Chimcking Mongolia,True,keep,agent: serves food (backfill)
+UBFF-E-0927,Coffice,unknown,keep,no contrary evidence; source category food (backfill)
+UBFF-E-0959,KFC Тэнгис,True,keep,agent: serves food (backfill)
+UBFF-E-1009,Ugol Boy Mongolia,False,drop,not a food establishment: sawdust fuel briquette seller (backfill)
+UBFF-E-1026,Хангарьд Цамхаг,unknown,drop,Khangarid Tower; only website is the city government portal; no cafe found (backfill)
+UBFF-E-1144,Mom's Touch & Pizza River Garden,True,keep,agent: serves food (backfill)
+UBFF-E-1145,Mom's Touch & Pizza Soyolj Store,True,keep,agent: serves food (backfill)
+UBFF-E-1146,Mom's Touch Naadam Center,True,keep,agent: serves food (backfill)
+UBFF-E-1238,Жигнүүр Бууз,True,keep,agent: serves food (backfill)
+UBFF-E-1379,Ingrid restaurant,True,keep,agent: serves food (backfill)
+UBFF-E-1392,KINO CAFE,True,keep,agent: serves food (backfill)
+UBFF-E-1401,Kowar,unknown,drop,"Facebook page of a conglomerate brand, no food service found (backfill)"
+UBFF-E-1455,Nutri Corner,unknown,drop,"Facebook page is a nutrition-information page, no food service found (backfill)"
+UBFF-E-1466,PeaBerry,unknown,keep,no contrary evidence; source category food (backfill)
+UBFF-E-1538,The Coffee Bean & Tea Leaf,True,keep,agent: serves food (backfill)
+UBFF-E-1555,"UB Bistro, Ulaan Baatar Hotel",True,keep,agent: serves food (backfill)

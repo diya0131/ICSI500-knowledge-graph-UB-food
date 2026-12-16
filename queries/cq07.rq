@@ -1,0 +1,17 @@
+# CQ7 Which places can deliver to Sükhbaatar district through TokTok after 22:00? (Wednesday)
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT DISTINCT ?answer ?label WHERE {
+  ?place et:has_listedOnPlatform_GID-112574 platform:TokTok ; et:has_deliversToDistrict_GID-107470 district:SBD .
+  ?place et:has_openingHours_GID-80505 ?h .
+  ?h et:has_dayOfWeek_GID-80754 "Wednesday" ; et:has_closes_GID-112361 ?c .
+  OPTIONAL { ?h et:has_closesNextDay_KGE24-UBFF-0008 ?nx }
+  FILTER(COALESCE(?nx, false) || str(?c) > "22:00")
+  ?place et:has_name_GID-2 ?name . FILTER(lang(?name) = "")
+  BIND(?place AS ?answer) BIND(?name AS ?label)
+} ORDER BY ?label

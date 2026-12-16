@@ -1,0 +1,32 @@
+# CQ12 Which places within 1 km of me are open now and have something without meat? (now = Wednesday 13:00)
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT DISTINCT ?answer ?label WHERE {
+  ?place et:has_address_GID-45803 ?a .
+  ?a et:has_latitude_GID-46263 ?lat ; et:has_longitude_GID-46270 ?lon .
+  FILTER( ((?lat - 47.9188) * 110.574) * ((?lat - 47.9188) * 110.574)
+        + ((?lon - 106.9176) * 74.58) * ((?lon - 106.9176) * 74.58) <= 1.0 )
+  ?place et:has_openingHours_GID-80505 ?h .
+  ?h et:has_dayOfWeek_GID-80754 "Wednesday" ; et:has_opens_GID-112360 ?o ; et:has_closes_GID-112361 ?c .
+  OPTIONAL { ?h et:has_closesNextDay_KGE24-UBFF-0008 ?nx }
+  FILTER( str(?o) <= "13:00" && (COALESCE(?nx, false) || str(?c) > "13:00") )
+  ?place et:has_offersMenu_GID-111716/et:has_menuItem_GID-19608 ?item .
+  ?item et:has_correspondsToDish_GID-113444 ?d .
+  ?d et:has_typicallyContains_GID-113311 ?anyIng .
+  # the dish has no meat/seafood ingredient, also one level down (an ingredient that is itself a dish)
+  FILTER NOT EXISTS { ?d et:has_typicallyContains_GID-113311/et:has_ingredientCategory_GID-31828 ?cat .
+                      FILTER(?cat IN (ingcat:Q10990, ingcat:Q192935)) }
+  FILTER NOT EXISTS { ?d et:has_typicallyContains_GID-113311 ?i . ?i et:has_name_GID-2 ?in .
+                      ?d2 a et:Dish_GID-40660 ; et:has_name_GID-2 ?dn ;
+                          et:has_typicallyContains_GID-113311/et:has_ingredientCategory_GID-31828 ?cat2 .
+                      FILTER(?d2 != ?d && lcase(str(?in)) = lcase(str(?dn)) && ?cat2 IN (ingcat:Q10990, ingcat:Q192935)) }
+  # the item's own name has no meat word
+  FILTER NOT EXISTS { ?item et:has_name_GID-2 ?mn . FILTER regex(str(?mn), "(meat|beef|pork|chicken|lamb|mutton|bacon|(^|[^a-z])ham([^a-z]|$)|pepperoni|sausage|salami|fish|shrimp|prawn|tuna|salmon|seafood|duck|turkey|wing|rib|steak|bulgogi|katsu|мах|үхр|гахай|тахиа|хонин|хонь|бекон|хиам|загас|сам хорхой|далайн|нугас|далавч|хавирга)", "i") }
+  ?place et:has_name_GID-2 ?name . FILTER(lang(?name) = "")
+  BIND(?place AS ?answer) BIND(?name AS ?label)
+} ORDER BY ?label

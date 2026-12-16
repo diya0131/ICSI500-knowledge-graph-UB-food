@@ -1,0 +1,313 @@
+class,id,property,values,chosen,rule
+FoodEstablishment,UBFF-E-0001,has_name_GID-2,toktok: Broadway | Winter Garden || osm: Broadway || overture: Broadway Catering,Broadway | Winter Garden,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0002,has_name_GID-2,toktok: Burger king | Хороолол || osm: Бургер Кинг || overture: Burger King,Burger king | Хороолол,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0003,has_name_GID-2,toktok: The Bull restaurant | Төмөр зам || osm: The Bull || overture: The Bull Hotpot,The Bull restaurant | Төмөр зам,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0004,has_name_GID-2,toktok: Broadway | Grill || osm: Броадвэй ресторан || overture: Broadway Obsidian,Broadway | Grill,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0004,has_website_GID-34126,overture: http://www.nazo-group.com/ || agent: http://nazo-group.com/,https://nazo-group.com,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0005,has_name_GID-2,toktok: Broadway | Marquis || osm: Broadway Marquis || overture: Broadway Теди,Broadway | Marquis,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0006,has_name_GID-2,toktok: Burger king | Тэди || osm: Burger King || overture: Burger King,Burger king | Тэди,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0007,has_name_GID-2,toktok: БЭЭЖИН РЕСТОРАН || osm: Бээжин зоогийн газар || overture: Beijing Damm Restaurant,БЭЭЖИН РЕСТОРАН,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0008,has_name_GID-2,toktok: Зочин кафе || osm: Зочин | Зочин Бууз || overture: Зочин Бууз Кафе,Зочин кафе,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0008,has_establishmentType_GID-31834,osm: UKC-15465 || osm: https://schema.org/FastFoodRestaurant || overture: UKC-22077,UKC-15465,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0009,has_name_GID-2,toktok: Asiana restaurant | Buddha || osm: Asiana || overture: Asiana Restaurant,Asiana restaurant | Buddha,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0010,has_name_GID-2,toktok: Meat me Korean Restaurant || osm: Meat Me || overture: MEATMe,Meat me Korean Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0010,has_establishmentType_GID-31834,osm: UKC-22077 || overture: https://schema.org/FastFoodRestaurant,UKC-22077,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0011,has_name_GID-2,toktok: Asiana restaurant | Central || osm: Asiana Central Restaurant || overture: Asiana Central Restaurant,Asiana restaurant | Central,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0012,has_name_GID-2,toktok: Ayanchin Restaurant | Down Town || osm: Аянчин Даун Таун | Аянчин Даунтаун || overture: Ayanchin Downtown Restaurant,Ayanchin Restaurant | Down Town,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0013,has_name_GID-2,toktok: Bluefin Cuisine D' Art || osm: Bluefin Cuisine D'Art || overture: Bluefin Cuisine D'Art,Bluefin Cuisine D' Art,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0014,has_name_GID-2,toktok: Burger king | Багшийн дээд || osm: Burger King || overture: Burger King,Burger king | Багшийн дээд,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0015,has_name_GID-2,toktok: Chicken house Mongolia || osm: Chicken & Meat || overture: Chicken & Meat,Chicken house Mongolia,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0016,has_name_GID-2,toktok: Chili Shabu Shabu | Shangri-La || osm: Чили || overture: Chili Shabu Shabu and Sushi,Chili Shabu Shabu | Shangri-La,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0017,has_name_GID-2,toktok: Choijin Temple Pесторан || osm: Чойжин сүм || overture: Choijin Temple Restaurant,Choijin Temple Pесторан,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0018,has_name_GID-2,toktok: Gusto | UID || osm: GUSTO restaurant || overture: Gusto restaurant,Gusto | UID,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0019,has_name_GID-2,toktok: Hashtag || osm: # HASHTAG Cheese & Beer || overture: #Hashtag cheese & beer Broadway,Hashtag,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0020,has_name_GID-2,toktok: Miko Sushi House || osm: Miko || overture: MIKO Sushi Restaurant,Miko Sushi House,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0021,has_name_GID-2,toktok: Modern nomads | Metromall || osm: Modern Nomads || overture: Modern Nomads,Modern nomads | Metromall,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0022,has_name_GID-2,toktok: Modern nomads | Амарын гудамж || osm: Modern Nomads || overture: Modern Nomads,Modern nomads | Амарын гудамж,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0022,has_website_GID-34126,overture: http://www.modernnomads.mn/ || agent: https://www.modernnomads.mn/,https://modernnomads.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0023,has_name_GID-2,toktok: Mr.Ling | Хүнсний 4 || osm: Зочин бууз || overture: Mr.Ling Chinese restaurant,Mr.Ling | Хүнсний 4,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0024,has_name_GID-2,toktok: Nagomi | Seoul street || osm: Nagomi Sushi || overture: Nagomi Restaurant,Nagomi | Seoul street,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0025,has_name_GID-2,toktok: Namaste | Бага тойруу || osm: Namaste || overture: Namaste Baga toiruu,Namaste | Бага тойруу,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0025,has_website_GID-34126,overture: http://www.namaste.mn || agent: http://namaste.mn/,https://namaste.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0026,has_name_GID-2,toktok: Namaste | Олимп салбар || osm: Namaste || overture: Namaste Olympic Street,Namaste | Олимп салбар,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0026,has_website_GID-34126,overture: http://www.namaste.mn/ || agent: https://namaste.mn/,https://namaste.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0027,has_name_GID-2,toktok: Sura Korean Restaurant | TUV || osm: Сүра 2 || overture: Sura Korean Restaurant,Sura Korean Restaurant | TUV,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0028,has_name_GID-2,toktok: Sushi Hero | Зайсан | SUSHI HERO Restaurant || osm: Сүши хиро || overture: SUSHI HERO,Sushi Hero | Зайсан | SUSHI HERO Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0029,has_name_GID-2,toktok: Зочин Монгол Зоог || osm: Зочин Монгол зоог || overture: Zochin mongol zoog-4,Зочин Монгол Зоог,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0030,has_name_GID-2,toktok: Индэ Энэтхэг Ресторан || osm: INDE - Indian Restaurant || overture: INDE - Authentic & Fusion Restaurant,Индэ Энэтхэг Ресторан,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0031,has_name_GID-2,toktok: Самми калби || osm: МАН-НАРА рестoран || overture: SAMMI Korean Restaurant,Самми калби,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0032,has_name_GID-2,toktok: Сөүл ресторан || osm: Сөүл || overture: Seoul Restaurant,Сөүл ресторан,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0033,has_name_GID-2,toktok: Такэсан мисо рамэн | Олимп салбар || osm: Такэсан Рамен || overture: Takesan Miso Ramen,Такэсан мисо рамэн | Олимп салбар,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0034,has_name_GID-2,toktok: Хуашин | 50-р дэлгүүр || osm: Huashin || overture: Huashin Chinese Restaurant,Хуашин | 50-р дэлгүүр,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0181,has_name_GID-2,toktok: Modern nomads | UB bank || osm: Modern Nomads,Modern nomads | UB bank,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0183,has_name_GID-2,toktok: Better | Хүүхдийн зуу || osm: Better Burger,Better | Хүүхдийн зуу,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0184,has_name_GID-2,toktok: Sichuan Signature | Ulaanbaatar hotel || osm: Sichuan Chinese Restaurant,Sichuan Signature | Ulaanbaatar hotel,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0185,has_name_GID-2,toktok: Burger king | БГД Емарт салбар || overture: Burger King,Burger king | БГД Емарт салбар,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0186,has_name_GID-2,toktok: CRUX CHINESE RESTAURANT || overture: Crux Chinese restaurant,CRUX CHINESE RESTAURANT,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0187,has_name_GID-2,toktok: Hancook Restaurant | Pharmacy 25 || overture: Hancook 25,Hancook Restaurant | Pharmacy 25,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0188,has_name_GID-2,toktok: Hansang Restaurant || overture: HANSANG Restaurant,Hansang Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0189,has_name_GID-2,toktok: Lotus tang | Нарны хороолол || overture: Lotus Tang,Lotus tang | Нарны хороолол,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0190,has_name_GID-2,toktok: Mr.Ling | 25-р эмийн сан || overture: Mr. Ling Chinese Restaurant,Mr.Ling | 25-р эмийн сан,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0191,has_name_GID-2,toktok: Panda Restaurant | Bogd ar || overture: Panda Restaurant 熊猫中餐厅,Panda Restaurant | Bogd ar,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0192,has_name_GID-2,toktok: Yu Long | Төмөр зам || overture: Yu Long Original Chinese Kitchen,Yu Long | Төмөр зам,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0193,has_name_GID-2,toktok: Chicken's House | Night || overture: Chickens HOUSE,Chicken's House | Night,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0194,has_name_GID-2,toktok: Dino Chicken | SUIS || overture: Dino Chicken 1/SUIS/,Dino Chicken | SUIS,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0195,has_name_GID-2,toktok: HIDE Japanese Restaurant || overture: Japanese Restaurant HIDE,HIDE Japanese Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0196,has_name_GID-2,toktok: HanaMasa Chinese Restaurant | Night || overture: Hanamasa,HanaMasa Chinese Restaurant | Night,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0197,has_name_GID-2,toktok: Kentavr Restaurant || overture: Kentavr Vip Karaoke,Kentavr Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0199,has_name_GID-2,toktok: Mangos chicken || overture: Mangos Chicken ,Mangos chicken,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0200,has_name_GID-2,toktok: Route22 restaurant || overture: Route 22 Restaurant and Wine Lounge,Route22 restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0201,has_name_GID-2,toktok: Ruby Room | УИД || overture: Ruby Room UB,Ruby Room | УИД,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0202,has_name_GID-2,toktok: Silver Fish Chinese restaurant | night || overture: Silver Fish Restaurant,Silver Fish Chinese restaurant | night,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0203,has_name_GID-2,toktok: Yu Long | Баянбүрд || overture: Yu Long Chinese Restaurant,Yu Long | Баянбүрд,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0204,has_name_GID-2,toktok: Берлин зоог | Теди || overture: Berlin Burger - Чингэлтэй Дүүрэг,Берлин зоог | Теди,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0205,has_name_GID-2,toktok: Ajisen Ramen | Gegeenten || overture: 𝐀𝐣𝐢𝐬𝐞𝐧 𝐑𝐚𝐦𝐞𝐧 𝐌𝐨𝐧𝐠𝐨𝐥𝐢𝐚,Ajisen Ramen | Gegeenten,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0207,has_name_GID-2,toktok: Asian Wok | Night || overture: Asian Wok,Asian Wok | Night,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0208,has_name_GID-2,toktok: Better | 120 || overture: Better,Better | 120,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0209,has_name_GID-2,toktok: Blue bull hot pot restaurant || overture: Blue Bull Hotpot Restaurant,Blue bull hot pot restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0210,has_name_GID-2,toktok: Bluefin Sushi bar || overture: Bluefin Sushi Restaurant,Bluefin Sushi bar,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0211,has_name_GID-2,toktok: Burger king | Зайсан || overture: Burger King,Burger king | Зайсан,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0212,has_name_GID-2,toktok: Burger king | Яармаг Номин || overture: Burger King,Burger king | Яармаг Номин,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0213,has_name_GID-2,toktok: COFFEE ESPERANTO || overture: Coffee Esperanto Mongolia,COFFEE ESPERANTO,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0214,has_name_GID-2,toktok: Family Kitchen || overture: Family Kitchen Mongolia,Family Kitchen,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0215,has_name_GID-2,toktok: Gusto | HUD || overture: Gusto restaurant,Gusto | HUD,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0216,has_name_GID-2,toktok: Kebab & Curry Indian restaurant || overture: Kebab&Curry,Kebab & Curry Indian restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0217,has_name_GID-2,toktok: Khangarden Restaurant || overture: Khan Garden,Khangarden Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0218,has_name_GID-2,toktok: Los Bandidos restaurant || overture: Los Bandidos,Los Bandidos restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0219,has_name_GID-2,toktok: Lotteria | Зайсан || overture: Lotteria Zaisan Hill,Lotteria | Зайсан,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0220,has_name_GID-2,toktok: River Bakery || overture: River Bakery Kitchen,River Bakery,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0220,has_website_GID-34126,overture: http://www.river.mn/ || agent: http://river.mn/,https://river.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0221,has_name_GID-2,toktok: Sura Korean Restaurant | Наадам центр || overture: Sura Korean Restaurant,Sura Korean Restaurant | Наадам центр,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0222,has_name_GID-2,toktok: Swagat Restaurant | HUD || overture: Swagat Zaisan Indian Restaurant - Энэтхэг ресторан,Swagat Restaurant | HUD,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0223,has_name_GID-2,toktok: The Broski | St || overture: The Broski,The Broski | St,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0224,has_name_GID-2,toktok: The Bull restaurant | Наадам центр || overture: The Bull Hot Pot Restaurant,The Bull restaurant | Наадам центр,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0225,has_name_GID-2,toktok: Cup chicken | UID || overture: Cup Chicken,Cup chicken | UID,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0226,has_name_GID-2,toktok: Delhi Darbar || overture: Delhi Darbar Indian Restaurant,Delhi Darbar,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0227,has_name_GID-2,toktok: Enbarr Smokehouse || overture: Smokehouse Restaurant,Enbarr Smokehouse,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0228,has_name_GID-2,toktok: Foody | Shangrilla || overture: FOODY Mongolia,Foody | Shangrilla,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0229,has_name_GID-2,toktok: Gangnam Korean Restaurant || overture: Kangnam Korean Restaurant,Gangnam Korean Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0230,has_name_GID-2,toktok: Jade Lounge || overture: Jade Palace Restaurant,Jade Lounge,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0231,has_name_GID-2,toktok: Lotus tang | Central park || overture: Lotus Tang - Hot Pot Restaurant - Central Park,Lotus tang | Central park,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0232,has_name_GID-2,toktok: Ruby Room | Shangri-La || overture: Ruby Room,Ruby Room | Shangri-La,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0234,has_name_GID-2,toktok: Yello Box || overture: YelloBox,Yello Box,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0235,has_name_GID-2,toktok: Zoma || overture: Zoma Kitchen & Bar,Zoma,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0068,has_website_GID-34126,overture: http://www.pizzahut.mn/ || agent: https://www.pizzahut.mn/,https://pizzahut.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0149,has_name_GID-2,osm: Tom N Toms || overture: Tom N Toms GB Plaza,Tom N Toms,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0083,has_website_GID-34126,osm: https://www.caffebene.mn/ || overture: https://caffebene.mn/ || agent: https://caffebene.mn/,https://caffebene.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0084,has_website_GID-34126,osm: https://www.caffebene.mn/ || overture: http://www.caffebene.mn/ || agent: https://caffebene.mn/,https://caffebene.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0043,has_website_GID-34126,overture: http://www.pizzahut.mn/ || agent: https://www.pizzahut.mn/,https://pizzahut.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0177,has_name_GID-2,osm: Хар бургер үйлдвэр || overture: Black Burger,Хар бургер үйлдвэр,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0177,has_website_GID-34126,osm: http://blackburger.mn/ || overture: http://www.blackburger.mn/ || agent: http://blackburger.mn/,https://blackburger.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0121,has_name_GID-2,osm: Daifuji Japanese Restaurant || overture: Daifuji Japan Foods,Daifuji Japanese Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0145,has_name_GID-2,osm: Silk Road Bar & Grill || overture: Silk Road Restaurant,Silk Road Bar & Grill,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0156,has_name_GID-2,osm: Veranda Restaurant || overture: Veranda,Veranda Restaurant,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0161,has_name_GID-2,osm: numur || overture: Café numur,numur,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0096,has_name_GID-2,osm: Terrazza || overture: TERRAZZA restaurant,Terrazza,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0170,has_name_GID-2,osm: Ле Бистрот Францайс || overture: Le Bistrot Francais,Ле Бистрот Францайс,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0130,has_name_GID-2,osm: Long Angeles || overture: Los Angeles Restaurant,Long Angeles,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0167,has_name_GID-2,osm: Дeли дарбар энэтхэг || overture: Delhi Darbar,Дeли дарбар энэтхэг,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0173,has_name_GID-2,osm: Пицца хат || overture: Pizza Hut,Пицца хат,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0173,has_establishmentType_GID-31834,osm: https://schema.org/FastFoodRestaurant || overture: UKC-22077,https://schema.org/FastFoodRestaurant,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0144,has_name_GID-2,osm: Shibuya || overture: Shibuya Teppanyaki,Shibuya,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0151,has_name_GID-2,osm: Tomodachi Street Food || overture: Tomodachi Asian Street Food Restaurant,Tomodachi Street Food,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0152,has_name_GID-2,osm: Tso Tso's Trattoria || overture: Trattoria,Tso Tso's Trattoria,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0162,has_name_GID-2,osm: the Coffee bean & tea leaf кофе шоф || overture: The Coffee Bean & Tea Leaf (NaranMall),the Coffee bean & tea leaf кофе шоф,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0135,has_name_GID-2,osm: Muchik Cafe Bistro || overture: Muchik,Muchik Cafe Bistro,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0135,has_establishmentType_GID-31834,osm: UKC-15465 || overture: UKC-22077,UKC-15465,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0045,has_name_GID-2,osm: Tom'n Toms || overture: TomnToms coffee - Grand plaza,Tom'n Toms,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0113,has_name_GID-2,osm: Caffe Ti-amo || overture: Caffe Ti Amo,Caffe Ti-amo,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0086,has_name_GID-2,osm: Double shot coffee & cocktail || overture: Double SHOT Coffee & Cocktail,Double shot coffee & cocktail,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0071,has_name_GID-2,osm: Tuul cafe || overture: Tuul Restaurant,Tuul cafe,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0071,has_establishmentType_GID-31834,osm: UKC-15465 || overture: UKC-22077,UKC-15465,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0051,has_name_GID-2,osm: Broadway || overture: Broadway 40,Broadway,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0165,has_name_GID-2,osm: Баянгол ресторан || overture: Bayangol Restaurant,Баянгол ресторан,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0046,has_name_GID-2,osm: Tsahar || overture: Tsahar restoran,Tsahar,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0166,has_name_GID-2,osm: Вива төв || overture: Viva Center,Вива төв,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0066,has_name_GID-2,osm: Narya || overture: Nayra Cafe,Narya,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0131,has_name_GID-2,osm: Lord Lounge || overture: ONES Digital Ordering System,Lord Lounge,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0117,has_name_GID-2,osm: City || overture: City Foods,City,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0117,has_establishmentType_GID-31834,osm: UKC-22077 || overture: https://schema.org/FastFoodRestaurant,UKC-22077,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0608,has_website_GID-34126,osm: https://www.roc.mn || agent: https://roc.mn/,https://roc.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-1161,has_website_GID-34126,overture: http://roc.mn/ || agent: https://roc.mn/,https://roc.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0871,has_website_GID-34126,overture: http://worldwine.mn/ || agent: https://worldwine.mn/,https://worldwine.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-1360,has_website_GID-34126,overture: http://www.greeno.mn/ || agent: https://www.greeno.mn/,https://greeno.mn,union after normalisation (duplicates removed)
+FoodEstablishment,UBFF-E-0041,has_name_GID-2,osm: Mlounge || overture: MLounge,Mlounge,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0148,has_name_GID-2,osm: The Bull || overture: The Bull Hot Pot Restaurant,The Bull,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0133,has_name_GID-2,osm: Mandala VIP Lounge || overture: Mandala vip lounge,Mandala VIP Lounge,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0038,has_name_GID-2,osm: Gobi Cave || overture: Gobi Cave Turkish Restaurant,Gobi Cave,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0109,has_name_GID-2,osm: CORK Wine & Kitchen || overture: CORK Wine and Kitchen,CORK Wine & Kitchen,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0090,has_name_GID-2,osm: Marshal Coffee Lounge || overture: Marshal Restaurant & Lounge,Marshal Coffee Lounge,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0090,has_establishmentType_GID-31834,osm: UKC-15465 || overture: UKC-22077,UKC-15465,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0058,has_name_GID-2,osm: Coffee shop || overture: Centrál Kávézó Coffee Shop,Coffee shop,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0147,has_name_GID-2,osm: The Bull || overture: The Bull - Huuhdiin 100,The Bull,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0077,has_name_GID-2,osm: Рэдбүл Ресторан Лоунж || overture: Red Bull Restaurant,Рэдбүл Ресторан Лоунж,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0103,has_name_GID-2,osm: Юна || overture: Yuna,Юна,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0179,has_name_GID-2,osm: Юна || overture: Yuna Korean Restaurant Natur,Юна,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0134,has_name_GID-2,osm: Mille's Espresso || overture: Millie's Espresso,Mille's Espresso,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0134,has_establishmentType_GID-31834,osm: UKC-15465 || overture: UKC-22077,UKC-15465,priority osm > overture; max 1
+FoodEstablishment,UBFF-E-0160,has_name_GID-2,osm: kb tea house || overture: KBteahouse,kb tea house,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0142,has_name_GID-2,osm: Rosewood || overture: Rosewood Kitchen + Enoteca,Rosewood,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0106,has_name_GID-2,osm: Arig Anya || overture: Arig Anya Blue-sky branch,Arig Anya,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0065,has_name_GID-2,osm: Muse coffe shop || overture: MUSE coffee shop,Muse coffe shop,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0063,has_name_GID-2,osm: Momo || overture: Momo Hot Pot,Momo,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0093,has_name_GID-2,osm: Rio Grande || overture: Rio Garden Lounge,Rio Grande,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0136,has_name_GID-2,osm: Nitro-B || overture: Nitro B coffee,Nitro-B,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0171,has_name_GID-2,osm: Могшидонна || overture: mukshidonna,Могшидонна,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0123,has_name_GID-2,osm: G Coffee House || overture: G Coffee Shop,G Coffee House,priority toktok > osm > overture; other names dropped
+FoodEstablishment,UBFF-E-0959,has_website_GID-34126,overture: http://www.kfcmongolia.com || agent: https://www.kfcmongolia.com/,https://kfcmongolia.com,union after normalisation (duplicates removed)
+Address,A-UBFF-E-0001,location,"toktok: 47.92268,106.883593 || osm: 47.922631,106.8837238 || overture: 47.9226307,106.8836238","toktok (others at osm: 11 m, overture: 6 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0002,location,"toktok: 47.92343,106.888649 || osm: 47.9234889,106.8884652 || overture: 47.9234854,106.8886095","toktok (others at osm: 15 m, overture: 7 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0003,location,"toktok: 47.913968,106.8934391 || osm: 47.9137081,106.8932658 || overture: 47.913613,106.893226","toktok (others at osm: 32 m, overture: 43 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0004,location,"toktok: 47.9197647,106.9157052 || osm: 47.9191331,106.9157268 || overture: 47.9192026,106.9157322","toktok (others at osm: 70 m, overture: 63 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0005,location,"toktok: 47.9203321,106.9066234 || osm: 47.9200951,106.9067117 || overture: 47.920159,106.90616","toktok (others at osm: 27 m, overture: 40 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0006,location,"toktok: 47.9215642,106.9063832 || osm: 47.9217771,106.9065423 || overture: 47.9215963,106.9063979","toktok (others at osm: 26 m, overture: 4 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0007,location,"toktok: 47.922416,106.904446 || osm: 47.9234992,106.9017306 || overture: 47.923371,106.9016636","toktok (others at osm: 235 m, overture: 233 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0008,location,"toktok: 47.9223099,106.9096112 || osm: 47.9223585,106.9091851 || osm: 47.9223527,106.9093632 || overture: 47.922095,106.909335","toktok (others at osm: 32 m, osm: 19 m, overture: 32 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0009,location,"toktok: 47.8865931,106.9111562 || osm: 47.8863958,106.9115019 || overture: 47.8861976,106.9111965","toktok (others at osm: 34 m, overture: 44 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0010,location,"toktok: 47.9044186,106.9111776 || osm: 47.905154,106.9114329 || overture: 47.9049185,106.9118999","toktok (others at osm: 84 m, overture: 77 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0011,location,"toktok: 47.9181109,106.9201684 || osm: 47.9179831,106.91966 || overture: 47.9179257,106.9197442","toktok (others at osm: 40 m, overture: 38 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0012,location,"toktok: 47.9149039,106.9199538 || osm: 47.9150923,106.9200291 || osm: 47.9150563,106.9197763 || overture: 47.9149576,106.920089","toktok (others at osm: 22 m, osm: 21 m, overture: 12 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0013,location,"toktok: 47.916138,106.916325 || osm: 47.9159669,106.9163161 || overture: 47.916287,106.916498","toktok (others at osm: 19 m, overture: 21 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0014,location,"toktok: 47.918417,106.92505 || osm: 47.9183163,106.9251441 || overture: 47.9182691,106.9250715","toktok (others at osm: 13 m, overture: 17 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0015,location,"toktok: 47.9147123,106.9071791 || osm: 47.9142151,106.9064219 || overture: 47.9141567,106.9063513","toktok (others at osm: 79 m, overture: 87 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0016,location,"toktok: 47.9137677,106.9212412 || osm: 47.9135269,106.921248 || overture: 47.9138831,106.921554","toktok (others at osm: 27 m, overture: 27 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0017,location,"toktok: 47.9150765,106.9197393 || osm: 47.91502,106.9196788 || overture: 47.9149812,106.9197856","toktok (others at osm: 8 m, overture: 11 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0018,location,"toktok: 47.9142999,106.907208 || osm: 47.9142551,106.9071891 || overture: 47.91427,106.9070743","toktok (others at osm: 5 m, overture: 11 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0019,location,"toktok: 47.9151915,106.9070792 || osm: 47.9152255,106.9070546 || overture: 47.9152112,106.9070804","toktok (others at osm: 4 m, overture: 2 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0020,location,"toktok: 47.9147026,106.9071436 || osm: 47.9147534,106.9071514 || overture: 47.9150693,106.9070698","toktok (others at osm: 6 m, overture: 41 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0021,location,"toktok: 47.925804,106.9161129 || osm: 47.9257474,106.9153742 || overture: 47.9257817,106.9159982","toktok (others at osm: 55 m, overture: 9 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0022,location,"toktok: 47.9187149,106.9208121 || osm: 47.9203026,106.9217288 || overture: 47.9202172,106.9216901","toktok (others at osm: 189 m, overture: 179 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0023,location,"toktok: 47.9276014,106.9171858 || osm: 47.927572,106.917224 || overture: 47.9276344,106.9172121","toktok (others at osm: 4 m, overture: 4 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0024,location,"toktok: 47.9135952,106.9040537 || osm: 47.9135911,106.9042093 || overture: 47.9138467,106.9041186","toktok (others at osm: 12 m, overture: 28 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0025,location,"toktok: 47.9260916,106.9191384 || osm: 47.9261111,106.9191166 || overture: 47.9261091,106.9192516","toktok (others at osm: 3 m, overture: 9 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0026,location,"toktok: 47.9167159,106.919868 || osm: 47.9166139,106.9199054 || overture: 47.9164919,106.9199817","toktok (others at osm: 12 m, overture: 26 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0027,location,"toktok: 47.922163,106.921695 || osm: 47.9222642,106.9218761 || overture: 47.9220493,106.9217351","toktok (others at osm: 18 m, overture: 13 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0028,location,"toktok: 47.9145731,106.9282794 || toktok: 47.9145012,106.9283223 || osm: 47.9145066,106.9283245 || overture: 47.9145012,106.9277859","toktok (others at toktok: 9 m, osm: 8 m, overture: 38 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0029,location,"toktok: 47.9151501,106.9071197 || osm: 47.9153116,106.9070378 || overture: 47.9153575,106.9069774","toktok (others at osm: 19 m, overture: 25 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0030,location,"toktok: 47.9139259,106.9087529 || osm: 47.9140565,106.9088208 || overture: 47.9141169,106.9086961","toktok (others at osm: 15 m, overture: 22 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0031,location,"toktok: 47.9142855,106.9071865 || osm: 47.9143231,106.9071769 || overture: 47.9143419,106.9067436","toktok (others at osm: 4 m, overture: 34 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0032,location,"toktok: 47.910402,106.9168636 || osm: 47.9104524,106.9169712 || overture: 47.9104443,106.9170373","toktok (others at osm: 10 m, overture: 14 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0033,location,"toktok: 47.912574,106.9236016 || osm: 47.9127919,106.9230963 || overture: 47.9126692,106.9233144","toktok (others at osm: 45 m, overture: 24 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0034,location,"toktok: 47.9144005,106.9075942 || osm: 47.9140842,106.9075638 || overture: 47.9141285,106.9075378","toktok (others at osm: 35 m, overture: 31 m)",priority toktok > osm > overture
+Address,A-UBFF-E-0038,location,"osm: 47.9213889,106.8901504 || overture: 47.9213104,106.8902012",osm (others at overture: 10 m),priority toktok > osm > overture
+Address,A-UBFF-E-0039,location,"osm: 47.9236502,106.8828425 || overture: 47.9236356,106.882792",osm (others at overture: 4 m),priority toktok > osm > overture
+Address,A-UBFF-E-0041,location,"osm: 47.915218,106.8867368 || overture: 47.9151509,106.886782",osm (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0043,location,"osm: 47.9233,106.8852703 || overture: 47.9232199,106.8851738",osm (others at overture: 11 m),priority toktok > osm > overture
+Address,A-UBFF-E-0045,location,"osm: 47.9140719,106.8908908 || overture: 47.914081,106.890967",osm (others at overture: 6 m),priority toktok > osm > overture
+Address,A-UBFF-E-0046,location,"osm: 47.9123802,106.8847412 || overture: 47.912477,106.8847786",osm (others at overture: 11 m),priority toktok > osm > overture
+Address,A-UBFF-E-0051,location,"osm: 47.9166812,106.9091127 || overture: 47.916605,106.909033",osm (others at overture: 10 m),priority toktok > osm > overture
+Address,A-UBFF-E-0058,location,"osm: 47.9188018,106.9132677 || overture: 47.9187996,106.9133379",osm (others at overture: 5 m),priority toktok > osm > overture
+Address,A-UBFF-E-0063,location,"osm: 47.916556,106.9082338 || overture: 47.9166297,106.9080019",osm (others at overture: 19 m),priority toktok > osm > overture
+Address,A-UBFF-E-0065,location,"osm: 47.9222987,106.9149836 || overture: 47.922422,106.9150113",osm (others at overture: 14 m),priority toktok > osm > overture
+Address,A-UBFF-E-0066,location,"osm: 47.920025,106.9074861 || overture: 47.9198663,106.9076279",osm (others at overture: 21 m),priority toktok > osm > overture
+Address,A-UBFF-E-0068,location,"osm: 47.919768,106.914154 || overture: 47.9197835,106.9146215",osm (others at overture: 35 m),priority toktok > osm > overture
+Address,A-UBFF-E-0071,location,"osm: 47.9199795,106.9078548 || overture: 47.9200508,106.9078779",osm (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0077,location,"osm: 47.9229572,106.9132735 || overture: 47.9229067,106.9132322",osm (others at overture: 6 m),priority toktok > osm > overture
+Address,A-UBFF-E-0082,location,"osm: 47.8986381,106.8974268 || overture: 47.8984631,106.897434",osm (others at overture: 19 m),priority toktok > osm > overture
+Address,A-UBFF-E-0083,location,"osm: 47.8986068,106.8959987 || overture: 47.8987098,106.896018",osm (others at overture: 12 m),priority toktok > osm > overture
+Address,A-UBFF-E-0084,location,"osm: 47.9026877,106.9128255 || overture: 47.9027258,106.9123641",osm (others at overture: 35 m),priority toktok > osm > overture
+Address,A-UBFF-E-0086,location,"osm: 47.9041663,106.9118724 || overture: 47.904059,106.911517",osm (others at overture: 29 m),priority toktok > osm > overture
+Address,A-UBFF-E-0090,location,"osm: 47.8929429,106.935926 || overture: 47.8933604,106.9337604",osm (others at overture: 168 m),priority toktok > osm > overture
+Address,A-UBFF-E-0093,location,"osm: 47.8887283,106.9124844 || overture: 47.8887152,106.9125237",osm (others at overture: 3 m),priority toktok > osm > overture
+Address,A-UBFF-E-0095,location,"osm: 47.8870039,106.9151003 || overture: 47.886936,106.915005",osm (others at overture: 10 m),priority toktok > osm > overture
+Address,A-UBFF-E-0096,location,"osm: 47.8873163,106.9160725 || overture: 47.8872118,106.9161558",osm (others at overture: 13 m),priority toktok > osm > overture
+Address,A-UBFF-E-0103,location,"osm: 47.9040557,106.9252999 || overture: 47.904243,106.925589",osm (others at overture: 30 m),priority toktok > osm > overture
+Address,A-UBFF-E-0106,location,"osm: 47.916274,106.9193266 || overture: 47.916196,106.919392",osm (others at overture: 10 m),priority toktok > osm > overture
+Address,A-UBFF-E-0108,location,"osm: 47.920798,106.922872 || overture: 47.92078,106.922986",osm (others at overture: 9 m),priority toktok > osm > overture
+Address,A-UBFF-E-0109,location,"osm: 47.9127257,106.9230902 || overture: 47.9126113,106.9233156",osm (others at overture: 21 m),priority toktok > osm > overture
+Address,A-UBFF-E-0110,location,"osm: 47.9209639,106.9228236 || overture: 47.9206562,106.9227648",osm (others at overture: 34 m),priority toktok > osm > overture
+Address,A-UBFF-E-0113,location,"osm: 47.9130217,106.9037063 || overture: 47.9130187,106.9036716",osm (others at overture: 3 m),priority toktok > osm > overture
+Address,A-UBFF-E-0117,location,"osm: 47.9160852,106.9163341 || overture: 47.9170392,106.9161212",osm (others at overture: 107 m),priority toktok > osm > overture
+Address,A-UBFF-E-0121,location,"osm: 47.923701,106.917903 || overture: 47.9221497,106.9193698",osm (others at overture: 204 m),priority toktok > osm > overture
+Address,A-UBFF-E-0123,location,"osm: 47.9113499,106.9060457 || overture: 47.9113512,106.9059552",osm (others at overture: 7 m),priority toktok > osm > overture
+Address,A-UBFF-E-0126,location,"osm: 47.9140924,106.9150208 || overture: 47.9141404,106.9150941",osm (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0127,location,"osm: 47.9209813,106.9192889 || overture: 47.9210232,106.9190833",osm (others at overture: 16 m),priority toktok > osm > overture
+Address,A-UBFF-E-0130,location,"osm: 47.9129769,106.9023656 || overture: 47.9130318,106.9026865",osm (others at overture: 25 m),priority toktok > osm > overture
+Address,A-UBFF-E-0131,location,"osm: 47.9271053,106.9174062 || overture: 47.9271888,106.9176403",osm (others at overture: 20 m),priority toktok > osm > overture
+Address,A-UBFF-E-0133,location,"osm: 47.9133038,106.9290063 || overture: 47.913071,106.9285414",osm (others at overture: 43 m),priority toktok > osm > overture
+Address,A-UBFF-E-0134,location,"osm: 47.9143811,106.917892 || overture: 47.9143444,106.9178506",osm (others at overture: 5 m),priority toktok > osm > overture
+Address,A-UBFF-E-0135,location,"osm: 47.9121858,106.9277474 || overture: 47.9124683,106.92782",osm (others at overture: 32 m),priority toktok > osm > overture
+Address,A-UBFF-E-0136,location,"osm: 47.9158675,106.9178352 || overture: 47.9157955,106.9179797",osm (others at overture: 13 m),priority toktok > osm > overture
+Address,A-UBFF-E-0139,location,"osm: 47.9144319,106.9071499 || overture: 47.9144476,106.9072139",osm (others at overture: 5 m),priority toktok > osm > overture
+Address,A-UBFF-E-0142,location,"osm: 47.9139165,106.909963 || overture: 47.914276,106.909826",osm (others at overture: 41 m),priority toktok > osm > overture
+Address,A-UBFF-E-0144,location,"osm: 47.9129703,106.8997124 || overture: 47.9129167,106.900059",osm (others at overture: 27 m),priority toktok > osm > overture
+Address,A-UBFF-E-0145,location,"osm: 47.9151933,106.9174944 || overture: 47.9152005,106.9173411",osm (others at overture: 11 m),priority toktok > osm > overture
+Address,A-UBFF-E-0147,location,"osm: 47.912974,106.902253 || overture: 47.913095,106.902662",osm (others at overture: 33 m),priority toktok > osm > overture
+Address,A-UBFF-E-0148,location,"osm: 47.9219159,106.9215971 || overture: 47.9221244,106.9218914",osm (others at overture: 32 m),priority toktok > osm > overture
+Address,A-UBFF-E-0149,location,"osm: 47.9226964,106.9306874 || overture: 47.922826,106.930265",osm (others at overture: 35 m),priority toktok > osm > overture
+Address,A-UBFF-E-0151,location,"osm: 47.9140389,106.9072524 || overture: 47.9140789,106.90731",osm (others at overture: 6 m),priority toktok > osm > overture
+Address,A-UBFF-E-0152,location,"osm: 47.9135288,106.9238161 || overture: 47.913267,106.923939",osm (others at overture: 31 m),priority toktok > osm > overture
+Address,A-UBFF-E-0156,location,"osm: 47.9152046,106.9173948 || overture: 47.915208,106.9174195",osm (others at overture: 2 m),priority toktok > osm > overture
+Address,A-UBFF-E-0160,location,"osm: 47.916102,106.90747 || overture: 47.9160937,106.9075366",osm (others at overture: 5 m),priority toktok > osm > overture
+Address,A-UBFF-E-0161,location,"osm: 47.9160768,106.9071336 || overture: 47.91611,106.90761",osm (others at overture: 36 m),priority toktok > osm > overture
+Address,A-UBFF-E-0162,location,"osm: 47.9129435,106.8996094 || overture: 47.9129016,106.8995342",osm (others at overture: 7 m),priority toktok > osm > overture
+Address,A-UBFF-E-0165,location,"osm: 47.9123155,106.9138261 || overture: 47.9121981,106.9140168",osm (others at overture: 19 m),priority toktok > osm > overture
+Address,A-UBFF-E-0166,location,"osm: 47.9308429,106.9188137 || overture: 47.9306869,106.9203186",osm (others at overture: 113 m),priority toktok > osm > overture
+Address,A-UBFF-E-0167,location,"osm: 47.9145306,106.9072031 || overture: 47.9132365,106.9080919",osm (others at overture: 158 m),priority toktok > osm > overture
+Address,A-UBFF-E-0170,location,"osm: 47.9231506,106.9181094 || overture: 47.9230643,106.9180595",osm (others at overture: 10 m),priority toktok > osm > overture
+Address,A-UBFF-E-0171,location,"osm: 47.9151294,106.906217 || overture: 47.915203,106.906227",osm (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0173,location,"osm: 47.9124839,106.9268405 || overture: 47.912591,106.926852",osm (others at overture: 12 m),priority toktok > osm > overture
+Address,A-UBFF-E-0177,location,"osm: 47.92032,106.9215716 || overture: 47.92028,106.921487",osm (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0179,location,"osm: 47.9124818,106.9268068 || overture: 47.912698,106.9269386",osm (others at overture: 26 m),priority toktok > osm > overture
+Address,A-UBFF-E-0181,location,"toktok: 47.9206994,106.9118857 || osm: 47.9210063,106.9115869",toktok (others at osm: 41 m),priority toktok > osm > overture
+Address,A-UBFF-E-0182,location,"toktok: 47.8865931,106.9111347 || osm: 47.8870029,106.9114722",toktok (others at osm: 52 m),priority toktok > osm > overture
+Address,A-UBFF-E-0183,location,"toktok: 47.9131637,106.9044185 || osm: 47.9130948,106.9038536",toktok (others at osm: 43 m),priority toktok > osm > overture
+Address,A-UBFF-E-0184,location,"toktok: 47.9187581,106.9227648 || osm: 47.9187463,106.9223053",toktok (others at osm: 34 m),priority toktok > osm > overture
+Address,A-UBFF-E-0185,location,"toktok: 47.914914,106.871988 || overture: 47.915063,106.8729374",toktok (others at overture: 73 m),priority toktok > osm > overture
+Address,A-UBFF-E-0186,location,"toktok: 47.9185502,106.8797902 || overture: 47.9189947,106.8795377",toktok (others at overture: 53 m),priority toktok > osm > overture
+Address,A-UBFF-E-0187,location,"toktok: 47.9149075,106.8769178 || overture: 47.9150999,106.8768673",toktok (others at overture: 22 m),priority toktok > osm > overture
+Address,A-UBFF-E-0188,location,"toktok: 47.9153066,106.8918014 || overture: 47.9153768,106.891671",toktok (others at overture: 12 m),priority toktok > osm > overture
+Address,A-UBFF-E-0189,location,"toktok: 47.9054687,106.906178 || overture: 47.9053912,106.9061401",toktok (others at overture: 9 m),priority toktok > osm > overture
+Address,A-UBFF-E-0190,location,"toktok: 47.9142855,106.8800426 || overture: 47.914406,106.880054",toktok (others at overture: 13 m),priority toktok > osm > overture
+Address,A-UBFF-E-0191,location,"toktok: 47.913063,106.8844843 || overture: 47.912976,106.884278",toktok (others at overture: 18 m),priority toktok > osm > overture
+Address,A-UBFF-E-0192,location,"toktok: 47.9097697,106.8878551 || overture: 47.9098199,106.8882871",toktok (others at overture: 33 m),priority toktok > osm > overture
+Address,A-UBFF-E-0193,location,"toktok: 47.9247873,106.9021694 || overture: 47.9247987,106.9023828",toktok (others at overture: 16 m),priority toktok > osm > overture
+Address,A-UBFF-E-0194,location,"toktok: 47.9266221,106.9114036 || overture: 47.926149,106.913421",toktok (others at overture: 159 m),priority toktok > osm > overture
+Address,A-UBFF-E-0195,location,"toktok: 47.9189162,106.9150829 || overture: 47.9189397,106.915",toktok (others at overture: 7 m),priority toktok > osm > overture
+Address,A-UBFF-E-0196,location,"toktok: 47.9222072,106.9015067 || overture: 47.9217975,106.9004858",toktok (others at overture: 89 m),priority toktok > osm > overture
+Address,A-UBFF-E-0197,location,"toktok: 47.9257681,106.8962163 || overture: 47.9259207,106.89608",toktok (others at overture: 20 m),priority toktok > osm > overture
+Address,A-UBFF-E-0198,location,"toktok: 47.9224393,106.9098687 || overture: 47.9225522,106.9098087",toktok (others at overture: 13 m),priority toktok > osm > overture
+Address,A-UBFF-E-0199,location,"toktok: 47.9168885,106.9115639 || overture: 47.9171964,106.9115853",toktok (others at overture: 34 m),priority toktok > osm > overture
+Address,A-UBFF-E-0200,location,"toktok: 47.9196928,106.9143963 || overture: 47.9198056,106.9141549",toktok (others at overture: 22 m),priority toktok > osm > overture
+Address,A-UBFF-E-0201,location,"toktok: 47.9183541,106.9062983 || overture: 47.9181609,106.9064073",toktok (others at overture: 23 m),priority toktok > osm > overture
+Address,A-UBFF-E-0202,location,"toktok: 47.9237278,106.9006927 || overture: 47.9237577,106.90079",toktok (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0203,location,"toktok: 47.9242173,106.9008263 || overture: 47.9249212,106.9009551",toktok (others at overture: 79 m),priority toktok > osm > overture
+Address,A-UBFF-E-0204,location,"toktok: 47.921629,106.906821 || overture: 47.92188,106.906512",toktok (others at overture: 36 m),priority toktok > osm > overture
+Address,A-UBFF-E-0205,location,"toktok: 47.897715,106.9090533 || overture: 47.8972034,106.9086004",toktok (others at overture: 66 m),priority toktok > osm > overture
+Address,A-UBFF-E-0206,location,"toktok: 47.8975279,106.9090962 || overture: 47.8965042,106.908739",toktok (others at overture: 117 m),priority toktok > osm > overture
+Address,A-UBFF-E-0207,location,"toktok: 47.895311,106.93368 || overture: 47.8947209,106.9328617",toktok (others at overture: 90 m),priority toktok > osm > overture
+Address,A-UBFF-E-0208,location,"toktok: 47.9026924,106.9093966 || overture: 47.9026235,106.909409",toktok (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0209,location,"toktok: 47.8693839,106.821683 || overture: 47.8696294,106.822579",toktok (others at overture: 72 m),priority toktok > osm > overture
+Address,A-UBFF-E-0210,location,"toktok: 47.8924349,106.9082809 || overture: 47.8925043,106.9085035",toktok (others at overture: 18 m),priority toktok > osm > overture
+Address,A-UBFF-E-0211,location,"toktok: 47.8877402,106.9096873 || overture: 47.8879744,106.9094986",toktok (others at overture: 30 m),priority toktok > osm > overture
+Address,A-UBFF-E-0212,location,"toktok: 47.8740079,106.838007 || overture: 47.8740515,106.837864",toktok (others at overture: 12 m),priority toktok > osm > overture
+Address,A-UBFF-E-0213,location,"toktok: 47.9038432,106.9107914 || overture: 47.903824,106.910673",toktok (others at overture: 9 m),priority toktok > osm > overture
+Address,A-UBFF-E-0214,location,"toktok: 47.8784335,106.8510533 || overture: 47.878465,106.851563",toktok (others at overture: 38 m),priority toktok > osm > overture
+Address,A-UBFF-E-0215,location,"toktok: 47.8986645,106.8953419 || overture: 47.8987646,106.8949394",toktok (others at overture: 32 m),priority toktok > osm > overture
+Address,A-UBFF-E-0216,location,"toktok: 47.903872,106.9108558 || overture: 47.9038238,106.9111247",toktok (others at overture: 21 m),priority toktok > osm > overture
+Address,A-UBFF-E-0217,location,"toktok: 47.9031411,106.909858 || overture: 47.9031369,106.9100755",toktok (others at overture: 16 m),priority toktok > osm > overture
+Address,A-UBFF-E-0218,location,"toktok: 47.887255,106.9156194 || overture: 47.887238,106.916287",toktok (others at overture: 50 m),priority toktok > osm > overture
+Address,A-UBFF-E-0219,location,"toktok: 47.8858152,106.9158006 || overture: 47.885883,106.91585",toktok (others at overture: 8 m),priority toktok > osm > overture
+Address,A-UBFF-E-0220,location,"toktok: 47.8902946,106.9297171 || overture: 47.8904101,106.929314",toktok (others at overture: 33 m),priority toktok > osm > overture
+Address,A-UBFF-E-0221,location,"toktok: 47.9022663,106.9110972 || overture: 47.9023505,106.9113138",toktok (others at overture: 19 m),priority toktok > osm > overture
+Address,A-UBFF-E-0222,location,"toktok: 47.88796,106.9052768 || overture: 47.8884551,106.9050027",toktok (others at overture: 59 m),priority toktok > osm > overture
+Address,A-UBFF-E-0223,location,"toktok: 47.9007504,106.9041181 || overture: 47.9003246,106.9039849",toktok (others at overture: 48 m),priority toktok > osm > overture
+Address,A-UBFF-E-0224,location,"toktok: 47.9033382,106.9119896 || overture: 47.9032024,106.9124031",toktok (others at overture: 34 m),priority toktok > osm > overture
+Address,A-UBFF-E-0225,location,"toktok: 47.9147123,106.9071791 || overture: 47.9146242,106.9072268",toktok (others at overture: 10 m),priority toktok > osm > overture
+Address,A-UBFF-E-0226,location,"toktok: 47.9213321,106.9194388 || overture: 47.9212846,106.9193384",toktok (others at overture: 9 m),priority toktok > osm > overture
+Address,A-UBFF-E-0227,location,"toktok: 47.914947,106.9256401 || overture: 47.913408,106.92387",toktok (others at overture: 216 m),priority toktok > osm > overture
+Address,A-UBFF-E-0228,location,"toktok: 47.9129479,106.9202113 || overture: 47.9128653,106.921252",toktok (others at overture: 78 m),priority toktok > osm > overture
+Address,A-UBFF-E-0229,location,"toktok: 47.9234746,106.9181085 || overture: 47.9233548,106.9180387",toktok (others at overture: 14 m),priority toktok > osm > overture
+Address,A-UBFF-E-0230,location,"toktok: 47.9158962,106.9198894 || overture: 47.9164624,106.9186901",toktok (others at overture: 109 m),priority toktok > osm > overture
+Address,A-UBFF-E-0231,location,"toktok: 47.9135376,106.915555 || overture: 47.9133664,106.9157806",toktok (others at overture: 25 m),priority toktok > osm > overture
+Address,A-UBFF-E-0232,location,"toktok: 47.9137246,106.921649 || overture: 47.9138864,106.921715",toktok (others at overture: 19 m),priority toktok > osm > overture
+Address,A-UBFF-E-0233,location,"toktok: 47.9098413,106.8958139 || overture: 47.9098243,106.895732",toktok (others at overture: 6 m),priority toktok > osm > overture
+Address,A-UBFF-E-0234,location,"toktok: 47.9212746,106.9217348 || overture: 47.9210408,106.9219856",toktok (others at overture: 32 m),priority toktok > osm > overture
+Address,A-UBFF-E-0235,location,"toktok: 47.9158387,106.9192243 || overture: 47.9159373,106.9189128",toktok (others at overture: 26 m),priority toktok > osm > overture
+OpeningHours,UBFF-E-0011,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
+OpeningHours,UBFF-E-0012,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 14 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
+OpeningHours,UBFF-E-0033,has_openingHours_GID-80505,agent-branch: 6 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
+OpeningHours,UBFF-E-0038,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
+OpeningHours,UBFF-E-0083,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
+OpeningHours,UBFF-E-0148,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
+OpeningHours,UBFF-E-0735,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 6 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)

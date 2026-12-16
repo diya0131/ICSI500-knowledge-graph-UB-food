@@ -1,0 +1,211 @@
+@prefix et: <http://knowdive.disi.unitn.it/etype#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix shp: <http://knowdive.disi.unitn.it/ubff/shapes#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+shp:AddressShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_streetAddress_GID-45807 ],
+        [ sh:datatype xsd:float ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_longitude_GID-46270 ],
+        [ sh:class et:District_GID-46045 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_locatedInDistrict_GID-93733 ],
+        [ sh:datatype xsd:float ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_latitude_GID-46263 ] ;
+    sh:targetClass et:Address_GID-45803 .
+
+shp:BrandShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_wikidataId_GID-39085 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ],
+        [ sh:class et:FoodEstablishment_KGE24-UBFF-0016 ;
+            sh:minCount 1 ;
+            sh:path et:has_branch_GID-45385 ] ;
+    sh:targetClass et:Brand_GID-43714 .
+
+shp:CuisineShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_wikidataId_GID-39085 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ] ;
+    sh:targetClass et:Cuisine_GID-40725 .
+
+shp:DeliveryPlatformShape a sh:NodeShape ;
+    sh:property [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ],
+        [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_platformUrl_GID-34123 ] ;
+    sh:targetClass et:DeliveryPlatform_KGE24-UBFF-0002 .
+
+shp:DishShape a sh:NodeShape ;
+    sh:property [ sh:class et:Ingredient_GID-42332 ;
+            sh:path et:has_typicallyContains_GID-113311 ],
+        [ sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_description_GID-3 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ],
+        [ sh:class et:Cuisine_GID-40725 ;
+            sh:maxCount 1 ;
+            sh:path et:has_belongsToCuisine_GID-113853 ],
+        [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_wikidataId_GID-39085 ] ;
+    sh:targetClass et:Dish_GID-40660 .
+
+shp:DistrictShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_boundary_GID-73920 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ],
+        [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_wikidataId_GID-39085 ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_districtCode_GID-39085 ] ;
+    sh:targetClass et:District_GID-46045 .
+
+shp:FoodEstablishmentShape a sh:NodeShape ;
+    sh:property [ sh:class et:Rating_GID-31330 ;
+            sh:path et:has_rating_GID-31330 ],
+        [ sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_phone_GID-34494 ],
+        [ sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_socialMediaUrl_GID-34123 ],
+        [ sh:class et:Menu_GID-34804 ;
+            sh:path et:has_offersMenu_GID-111716 ],
+        [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_establishmentType_GID-31834 ],
+        [ sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_dietaryOption_GID-40667 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ],
+        [ sh:class et:DeliveryPlatform_KGE24-UBFF-0002 ;
+            sh:path et:has_listedOnPlatform_GID-112574 ],
+        [ sh:class et:OpeningHours_GID-80505 ;
+            sh:path et:has_openingHours_GID-80505 ],
+        [ sh:class et:Cuisine_GID-40725 ;
+            sh:path et:has_servesCuisine_GID-106074 ],
+        [ sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_website_GID-34126 ],
+        [ sh:class et:District_GID-46045 ;
+            sh:path et:has_deliversToDistrict_GID-107470 ],
+        [ sh:class et:Address_GID-45803 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_address_GID-45803 ] ;
+    sh:targetClass et:FoodEstablishment_KGE24-UBFF-0016 .
+
+shp:IngredientCategoryShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_wikidataId_GID-39085 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ] ;
+    sh:targetClass et:IngredientCategory_KGE24-UBFF-0001 .
+
+shp:IngredientShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_wikidataId_GID-39085 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ],
+        [ sh:class et:IngredientCategory_KGE24-UBFF-0001 ;
+            sh:path et:has_ingredientCategory_GID-31828 ] ;
+    sh:targetClass et:Ingredient_GID-42332 .
+
+shp:MenuItemShape a sh:NodeShape ;
+    sh:property [ sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_description_GID-3 ],
+        [ sh:class et:Ingredient_GID-42332 ;
+            sh:path et:has_recipeIngredient_GID-42332 ],
+        [ sh:datatype xsd:int ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_price_GID-70571 ],
+        [ sh:class et:Dish_GID-40660 ;
+            sh:path et:has_correspondsToDish_GID-113444 ],
+        [ sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_name_GID-2 ] ;
+    sh:targetClass et:MenuItem_KGE24-UBFF-0018 .
+
+shp:MenuShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_source_GID-35781 ],
+        [ sh:datatype xsd:dateTime ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_retrievalDate_GID-80741 ],
+        [ sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_language_GID-33764 ],
+        [ sh:class et:MenuItem_KGE24-UBFF-0018 ;
+            sh:minCount 1 ;
+            sh:path et:has_menuItem_GID-19608 ] ;
+    sh:targetClass et:Menu_GID-34804 .
+
+shp:OpeningHoursShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_opens_GID-112360 ],
+        [ sh:datatype xsd:boolean ;
+            sh:maxCount 1 ;
+            sh:path et:has_closesNextDay_KGE24-UBFF-0008 ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_source_GID-35781 ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_dayOfWeek_GID-80754 ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_closes_GID-112361 ] ;
+    sh:targetClass et:OpeningHours_GID-80505 .
+
+shp:RatingShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:float ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_ratingValue_GID-31336 ],
+        [ sh:datatype xsd:int ;
+            sh:maxCount 1 ;
+            sh:path et:has_reviewCount_GID-72085 ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
+            sh:path et:has_source_GID-35781 ],
+        [ sh:datatype xsd:dateTime ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path et:has_retrievalDate_GID-80741 ] ;
+    sh:targetClass et:Rating_GID-31330 .
+

@@ -1,0 +1,12 @@
+id,value
+Q10990,meat
+Q11004,vegetable
+Q12117,cereal
+Q185217,dairy product
+Q192935,seafood
+Q2596997,condiment
+Q3314483,fruit
+Q42962,oil
+Q93189,egg as food
+UBFF-C-001,"other (water, sugar, yeast, tea, broth, generic ingredient)"
+UBFF-C-002,composite (a dish used as ingredient; see dishes.csv)

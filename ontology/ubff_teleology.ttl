@@ -1,0 +1,729 @@
+@prefix : <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:conceptId a owl:AnnotationProperty ;
+    rdfs:comment "ConceptID of the concept in the project language resource (UKC-<id>, a vocabulary IRI, or KGE24-UBFF-<n>)"@en .
+
+:isEtype a owl:AnnotationProperty .
+
+<http://knowdive.disi.unitn.it/ubff/teleology> a owl:Ontology ;
+    rdfs:label "UB Food Finder KG - teleology"@en ;
+    rdfs:comment "Teleology: only the leaf entity types for which the project has data; the general types are dropped and their purpose-specific properties are added to the leaf types."@en .
+
+:has_address_GID-45803 a owl:ObjectProperty ;
+    rdfs:label "has_address_GID-45803"@en,
+        "хаяг"@mn ;
+    :conceptId "UKC-45004" ;
+    rdfs:comment "the place where a person or organization can be found or communicated with"@en,
+        "хүн, байгууллагын байршилын байгаа газрын мэдээлэл"@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range :Address_GID-45803 ;
+    rdfs:seeAlso schema:address .
+
+:has_belongsToCuisine_GID-113853 a owl:ObjectProperty ;
+    rdfs:label "has_belongsToCuisine_GID-113853"@en,
+        "хамаарах"@mn ;
+    :conceptId "UKC-106102" ;
+    rdfs:comment "be classified with"@en,
+        "Тодорхой анги, ангилалд зөв хамаарах."@mn ;
+    rdfs:domain :Dish_GID-40660 ;
+    rdfs:range :Cuisine_GID-40725 .
+
+:has_boundary_GID-73920 a owl:DatatypeProperty ;
+    rdfs:label "has_boundary_GID-73920"@en,
+        "хил хязгаар"@mn ;
+    :conceptId "UKC-66229" ;
+    rdfs:comment "a line determining the limits of an area"@en,
+        "Газар нутгийн хязгаарыг тогтоох шугам."@mn ;
+    rdfs:domain :District_GID-46045 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:geo .
+
+:has_branch_GID-45385 a owl:ObjectProperty ;
+    rdfs:label "has_branch_GID-45385"@en,
+        "салбартай"@mn ;
+    :conceptId "UKC-44590" ;
+    rdfs:comment "Links a restaurant brand or chain to one of its physical branch establishments."@en,
+        "Брэнд буюу сүлжээг түүний нэг салбар хоолны газартай холбоно."@mn ;
+    rdfs:domain :Brand_GID-43714 ;
+    rdfs:range :FoodEstablishment_KGE24-UBFF-0016 .
+
+:has_closesNextDay_KGE24-UBFF-0008 a owl:DatatypeProperty ;
+    rdfs:label "has_closesNextDay_KGE24-UBFF-0008"@en,
+        "маргааш нь хаадаг"@mn ;
+    :conceptId "KGE24-UBFF-0008" ;
+    rdfs:comment "Flag indicating that the closing time falls after midnight on the next calendar day."@en,
+        "Хаах цаг шөнө дундаас хойш, дараагийн өдөрт ордог эсэхийг заана."@mn ;
+    rdfs:domain :OpeningHours_GID-80505 ;
+    rdfs:range xsd:boolean .
+
+:has_closes_GID-112361 a owl:DatatypeProperty ;
+    rdfs:label "has_closes_GID-112361"@en,
+        "хаах"@mn ;
+    :conceptId "UKC-104610" ;
+    rdfs:comment "cease to operate or cause to cease operating"@en,
+        "Үйл ажиллагаа зогсох, эсвэл зогсоох."@mn ;
+    rdfs:domain :OpeningHours_GID-80505 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:closes .
+
+:has_correspondsToDish_GID-113444 a owl:ObjectProperty ;
+    rdfs:label "has_correspondsToDish_GID-113444"@en,
+        "тохирох"@mn ;
+    :conceptId "UKC-105693" ;
+    rdfs:comment "be compatible, similar or consistent; coincide in their characteristics"@en,
+        "Шинж чанараараа нийцэх, давхцах."@mn ;
+    rdfs:domain :MenuItem_KGE24-UBFF-0018 ;
+    rdfs:range :Dish_GID-40660 .
+
+:has_dayOfWeek_GID-80754 a owl:DatatypeProperty ;
+    rdfs:label "has_dayOfWeek_GID-80754"@en,
+        "гараг"@mn ;
+    :conceptId "UKC-73028" ;
+    rdfs:comment "any one of the seven days in a week"@en,
+        "Долоо хоногийн долоон өдрийн аль нэг."@mn ;
+    rdfs:domain :OpeningHours_GID-80505 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:dayOfWeek .
+
+:has_deliversToDistrict_GID-107470 a owl:ObjectProperty ;
+    rdfs:label "has_deliversToDistrict_GID-107470"@en,
+        "хүргэх"@mn ;
+    :conceptId "UKC-99719" ;
+    rdfs:comment "bring to a destination, make a delivery"@en,
+        "Очих газарт нь хүргэх, хүргэлт хийх."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range :District_GID-46045 ;
+    rdfs:seeAlso schema:areaServed .
+
+:has_dietaryOption_GID-40667 a owl:DatatypeProperty ;
+    rdfs:label "has_dietaryOption_GID-40667"@en ;
+    :conceptId "UKC-39997" ;
+    rdfs:comment "a prescribed selection of foods"@en ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:suitableForDiet .
+
+:has_districtCode_GID-39085 a owl:DatatypeProperty ;
+    rdfs:label "has_districtCode_GID-39085"@en,
+        "дүүргийн код"@mn ;
+    :conceptId "UKC-38423" ;
+    rdfs:comment "Standardized short code identifying an Ulaanbaatar district."@en,
+        "Улаанбаатарын дүүргийн товч код (СБД, ЧД, БГД, ХУД)."@mn ;
+    rdfs:domain :District_GID-46045 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:identifier .
+
+:has_establishmentType_GID-31834 a owl:DatatypeProperty ;
+    rdfs:label "has_establishmentType_GID-31834"@en,
+        "газрын төрөл"@mn ;
+    :conceptId "UKC-31362" ;
+    rdfs:comment "Category of food establishment (restaurant, cafe, or fast-food outlet)."@en,
+        "Хоолны газрын төрөл: ресторан, кафе эсвэл түргэн хоолны газар."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:additionalType .
+
+:has_ingredientCategory_GID-31828 a owl:ObjectProperty ;
+    rdfs:label "has_ingredientCategory_GID-31828"@en,
+        "ангилалд багтдаг"@mn ;
+    :conceptId "UKC-31356" ;
+    rdfs:comment "Assigns an ingredient to a food/dietary category (e.g., meat, dairy, vegetable, grain)."@en,
+        "Орцыг хүнсний ангилалд (мах, сүүн бүтээгдэхүүн г.м.) хамааруулна."@mn ;
+    rdfs:domain :Ingredient_GID-42332 ;
+    rdfs:range :IngredientCategory_KGE24-UBFF-0001 .
+
+:has_language_GID-33764 a owl:DatatypeProperty ;
+    rdfs:label "has_language_GID-33764"@en,
+        "хэл"@mn ;
+    :conceptId "UKC-33289" ;
+    rdfs:comment "a systematic means of communicating by the use of sounds or conventional symbols"@en,
+        "дуу чимээ эсвэл уламжлалт тэмдэг хэрэглэх замаар системтэйгээр харилцах арга хэрэгсэл"@mn ;
+    rdfs:domain :Menu_GID-34804 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:inLanguage .
+
+:has_latitude_GID-46263 a owl:DatatypeProperty ;
+    rdfs:label "has_latitude_GID-46263"@en,
+        "өргөрөг"@mn ;
+    :conceptId "UKC-45423" ;
+    rdfs:comment "the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself"@en,
+        "огторгуйн биетийн экватор болон экватортой параллель огторгуйн биетийг тойрсон хуурмаг шулуун хоорондох өнцгөн зай"@mn ;
+    rdfs:domain :Address_GID-45803 ;
+    rdfs:range xsd:float ;
+    rdfs:seeAlso schema:latitude .
+
+:has_listedOnPlatform_GID-112574 a owl:ObjectProperty ;
+    rdfs:label "has_listedOnPlatform_GID-112574"@en,
+        "жагсаалтад орох"@mn ;
+    :conceptId "UKC-104823" ;
+    rdfs:comment "include in a list"@en,
+        "Жагсаалтад багтах, оруулах."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range :DeliveryPlatform_KGE24-UBFF-0002 .
+
+:has_locatedInDistrict_GID-93733 a owl:ObjectProperty ;
+    rdfs:label "has_locatedInDistrict_GID-93733"@en,
+        "байрладаг"@mn ;
+    :conceptId "UKC-85982" ;
+    rdfs:comment "situated in a particular spot or position"@en,
+        "Тодорхой газар, байрлалд оршдог."@mn ;
+    rdfs:domain :Address_GID-45803 ;
+    rdfs:range :District_GID-46045 ;
+    rdfs:seeAlso schema:containedInPlace .
+
+:has_longitude_GID-46270 a owl:DatatypeProperty ;
+    rdfs:label "has_longitude_GID-46270"@en,
+        "уртраг"@mn ;
+    :conceptId "UKC-45429" ;
+    rdfs:comment "the angular distance between a point on any meridian and the prime meridian at Greenwich"@en,
+        "аливаа голч дээрх цэг болон Грийнвич дээрх анхдагч голчийн хоорондох өнцгөн зай"@mn ;
+    rdfs:domain :Address_GID-45803 ;
+    rdfs:range xsd:float ;
+    rdfs:seeAlso schema:longitude .
+
+:has_menuItem_GID-19608 a owl:ObjectProperty ;
+    rdfs:label "has_menuItem_GID-19608"@en,
+        "цэсэнд багтдаг"@mn ;
+    :conceptId "UKC-19229" ;
+    rdfs:comment "A food or drink item contained in a menu or menu section."@en,
+        "Цэс эсвэл цэсний хэсэгт багтсан хоол эсвэл ундаа."@mn ;
+    rdfs:domain :Menu_GID-34804 ;
+    rdfs:range :MenuItem_KGE24-UBFF-0018 ;
+    rdfs:seeAlso schema:hasMenuItem .
+
+:has_offersMenu_GID-111716 a owl:ObjectProperty ;
+    rdfs:label "has_offersMenu_GID-111716"@en,
+        "санал болгох"@mn ;
+    :conceptId "UKC-103965" ;
+    rdfs:comment "make available or accessible, provide or furnish"@en,
+        "Бэлэн, хүртээмжтэй болгох, хангах."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range :Menu_GID-34804 ;
+    rdfs:seeAlso schema:hasMenu .
+
+:has_openingHours_GID-80505 a owl:ObjectProperty ;
+    rdfs:label "has_openingHours_GID-80505"@en,
+        "ажиллах цагтай"@mn ;
+    :conceptId "UKC-72812" ;
+    rdfs:comment "The opening hours of a certain place."@en,
+        "Тодорхой газрын ажиллах цаг."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range :OpeningHours_GID-80505 ;
+    rdfs:seeAlso schema:openingHoursSpecification .
+
+:has_opens_GID-112360 a owl:DatatypeProperty ;
+    rdfs:label "has_opens_GID-112360"@en,
+        "нээх"@mn ;
+    :conceptId "UKC-104609" ;
+    rdfs:comment "start to operate or function or cause to start operating or functioning"@en,
+        "Үйл ажиллагаа эхлэх, эсвэл эхлүүлэх."@mn ;
+    rdfs:domain :OpeningHours_GID-80505 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:opens .
+
+:has_phone_GID-34494 a owl:DatatypeProperty ;
+    rdfs:label "has_phone_GID-34494"@en,
+        "утасны дугаар"@mn ;
+    :conceptId "UKC-34007" ;
+    rdfs:comment "the number is used in calling a particular telephone"@en,
+        "дуудлага хийхэд хэрэглэгддэг тогтмол байдаг утасны дугаар"@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:telephone .
+
+:has_platformUrl_GID-34123 a owl:DatatypeProperty ;
+    rdfs:label "has_platformUrl_GID-34123"@en,
+        "платформын вэб хаяг"@mn ;
+    :conceptId "UKC-33647" ;
+    rdfs:comment "URL of the item."@en,
+        "Тухайн зүйлийн URL хаяг."@mn ;
+    rdfs:domain :DeliveryPlatform_KGE24-UBFF-0002 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:url .
+
+:has_price_GID-70571 a owl:DatatypeProperty ;
+    rdfs:label "has_price_GID-70571"@en,
+        "үнэ"@mn ;
+    :conceptId "UKC-62880" ;
+    rdfs:comment "the amount of money needed to purchase something"@en,
+        "Аливаа зүйлийг худалдаж авахад шаардлагатай мөнгөний хэмжээ."@mn ;
+    rdfs:domain :MenuItem_KGE24-UBFF-0018 ;
+    rdfs:range xsd:int ;
+    rdfs:seeAlso schema:price .
+
+:has_ratingValue_GID-31336 a owl:DatatypeProperty ;
+    rdfs:label "has_ratingValue_GID-31336"@en,
+        "дүн"@mn ;
+    :conceptId "UKC-30864" ;
+    rdfs:comment "a number or letter indicating quality (especially of a student's performance)"@en,
+        "Чанарыг илэрхийлэх тоо эсвэл үсэг."@mn ;
+    rdfs:domain :Rating_GID-31330 ;
+    rdfs:range xsd:float ;
+    rdfs:seeAlso schema:ratingValue .
+
+:has_rating_GID-31330 a owl:ObjectProperty ;
+    rdfs:label "has_rating_GID-31330"@en,
+        "үнэлгээ"@mn ;
+    :conceptId "UKC-30858" ;
+    rdfs:comment "an appraisal of the value of something"@en,
+        "Аливаа зүйлийн үнэ цэнийн үнэлгээ."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range :Rating_GID-31330 ;
+    rdfs:seeAlso schema:aggregateRating .
+
+:has_recipeIngredient_GID-42332 a owl:ObjectProperty ;
+    rdfs:label "has_recipeIngredient_GID-42332"@en,
+        "орц"@mn ;
+    :conceptId "UKC-41662" ;
+    rdfs:comment "food that is a component of a mixture in cooking"@en,
+        "Хоол хийхэд хольцын бүрэлдэхүүн болох хүнс."@mn ;
+    rdfs:domain :MenuItem_KGE24-UBFF-0018 ;
+    rdfs:range :Ingredient_GID-42332 ;
+    rdfs:seeAlso schema:recipeIngredient .
+
+:has_reviewCount_GID-72085 a owl:DatatypeProperty ;
+    rdfs:label "has_reviewCount_GID-72085"@en,
+        "сэтгэгдлийн тоо"@mn ;
+    :conceptId "UKC-64394" ;
+    rdfs:comment "The count of total number of reviews."@en,
+        "Сэтгэгдлийн нийт тоо."@mn ;
+    rdfs:domain :Rating_GID-31330 ;
+    rdfs:range xsd:int ;
+    rdfs:seeAlso schema:reviewCount .
+
+:has_servesCuisine_GID-106074 a owl:ObjectProperty ;
+    rdfs:label "has_servesCuisine_GID-106074"@en,
+        "хоолоор үйлчлэх"@mn ;
+    :conceptId "UKC-98323" ;
+    rdfs:comment "provide (usually but not necessarily food)"@en,
+        "(Ихэвчлэн хоол) өгөх, хангах."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range :Cuisine_GID-40725 ;
+    rdfs:seeAlso schema:servesCuisine .
+
+:has_socialMediaUrl_GID-34123 a owl:DatatypeProperty ;
+    rdfs:label "has_socialMediaUrl_GID-34123"@en,
+        "сошиал хаяг"@mn ;
+    :conceptId "UKC-33647" ;
+    rdfs:comment "Public social media profile URL (e.g., Facebook, Instagram)."@en,
+        "Хоолны газар, брэндийн нийгмийн сүлжээн дэх хуудасны хаяг (Facebook, Instagram)."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:sameAs .
+
+:has_streetAddress_GID-45807 a owl:DatatypeProperty ;
+    rdfs:label "has_streetAddress_GID-45807"@en,
+        "гудамжны хаяг"@mn ;
+    :conceptId "UKC-45008" ;
+    rdfs:comment "The street address. For example, 1600 Amphitheatre Pkwy."@en,
+        "Гудамжны хаяг. Жишээ нь, 1600 Amphitheatre Pkwy."@mn ;
+    rdfs:domain :Address_GID-45803 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:streetAddress .
+
+:has_typicallyContains_GID-113311 a owl:ObjectProperty ;
+    rdfs:label "has_typicallyContains_GID-113311"@en,
+        "агуулах"@mn ;
+    :conceptId "UKC-105560" ;
+    rdfs:comment "include or contain; have as a component"@en,
+        "Бүрэлдэхүүн хэсэг болгон агуулах."@mn ;
+    rdfs:domain :Dish_GID-40660 ;
+    rdfs:range :Ingredient_GID-42332 .
+
+:has_website_GID-34126 a owl:DatatypeProperty ;
+    rdfs:label "has_website_GID-34126"@en,
+        "вэбсайт"@mn ;
+    :conceptId "UKC-33650" ;
+    rdfs:comment "a computer connected to the internet that maintains a series of web pages on the World Wide Web"@en,
+        "Интернэтэд холбогдсон, вэб хуудсуудыг агуулдаг компьютер буюу сайт."@mn ;
+    rdfs:domain :FoodEstablishment_KGE24-UBFF-0016 ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:url .
+
+:has_description_GID-3 a owl:DatatypeProperty ;
+    rdfs:label "has_description_GID-3"@en,
+        "тайлбар"@mn ;
+    :conceptId "UKC-3" ;
+    rdfs:comment "a statement that represents something in words"@en,
+        "ямар нэгэн юмыг үгээр илэрхийлсэн тодорхойлолт"@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( :Dish_GID-40660 :MenuItem_KGE24-UBFF-0018 ) ] ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:description .
+
+:has_retrievalDate_GID-80741 a owl:DatatypeProperty ;
+    rdfs:label "has_retrievalDate_GID-80741"@en,
+        "татсан огноо"@mn ;
+    :conceptId "UKC-73018" ;
+    rdfs:comment "Date on which the snapshot data was collected from the source."@en,
+        "Эх сурвалжаас өгөгдлийг цуглуулсан огноо."@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( :Menu_GID-34804 :Rating_GID-31330 ) ] ;
+    rdfs:range xsd:dateTime ;
+    rdfs:seeAlso schema:dateModified .
+
+:Brand_GID-43714 a owl:Class ;
+    rdfs:label "Brand_GID-43714"@en,
+        "сүлжээ"@mn ;
+    :conceptId "UKC-42927" ;
+    :isEtype true ;
+    rdfs:comment "a number of similar establishments (stores or restaurants or banks or hotels or theaters) under one ownership"@en,
+        "Нэг эзэмшлийн дор ажилладаг ижил төрлийн дэлгүүр, ресторан, банк, зочид буудлын бүлэг."@mn ;
+    rdfs:seeAlso schema:Brand ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_wikidataId_GID-39085 ],
+        [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty :has_branch_GID-45385 ;
+            owl:someValuesFrom :FoodEstablishment_KGE24-UBFF-0016 ],
+        :Entity_GID_1 .
+
+:has_source_GID-35781 a owl:DatatypeProperty ;
+    rdfs:label "has_source_GID-35781"@en,
+        "эх сурвалж"@mn ;
+    :conceptId "UKC-35156" ;
+    rdfs:comment "a document (or organization) from which information is obtained"@en,
+        "Мэдээлэл авсан баримт бичиг эсвэл байгууллага."@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( :Menu_GID-34804 :OpeningHours_GID-80505 :Rating_GID-31330 ) ] ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:provider .
+
+:DeliveryPlatform_KGE24-UBFF-0002 a owl:Class ;
+    rdfs:label "DeliveryPlatform_KGE24-UBFF-0002"@en,
+        "хүргэлтийн платформ"@mn ;
+    :conceptId "KGE24-UBFF-0002" ;
+    :isEtype true ;
+    rdfs:comment "An online platform through which food establishments receive orders and deliver food (e.g., TokTok)."@en,
+        "Хоолны газрууд захиалга хүлээн авч, хоол хүргэдэг онлайн үйлчилгээ (жишээ нь TokTok)."@mn ;
+    rdfs:seeAlso schema:Organization ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_platformUrl_GID-34123 ],
+        :Entity_GID_1 .
+
+:IngredientCategory_KGE24-UBFF-0001 a owl:Class ;
+    rdfs:label "IngredientCategory_KGE24-UBFF-0001"@en,
+        "орцны ангилал"@mn ;
+    :conceptId "KGE24-UBFF-0001" ;
+    :isEtype true ;
+    rdfs:comment "A taxonomic grouping used to classify ingredients (e.g., meat, dairy, vegetable, grain)."@en,
+        "Орцыг ангилах бүлэг (жишээ нь мах, сүүн бүтээгдэхүүн, хүнсний ногоо)."@mn ;
+    rdfs:seeAlso schema:CategoryCode ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_wikidataId_GID-39085 ],
+        [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        :Entity_GID_1 .
+
+:Address_GID-45803 a owl:Class ;
+    rdfs:label "Address_GID-45803"@en,
+        "хаяг"@mn ;
+    :conceptId "UKC-45004" ;
+    :isEtype true ;
+    rdfs:comment "the place where a person or organization can be found or communicated with"@en,
+        "хүн, байгууллагын байршилын байгаа газрын мэдээлэл"@mn ;
+    rdfs:seeAlso schema:PostalAddress ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onDataRange xsd:float ;
+            owl:onProperty :has_longitude_GID-46270 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:float ;
+            owl:onProperty :has_latitude_GID-46263 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass :District_GID-46045 ;
+            owl:onProperty :has_locatedInDistrict_GID-93733 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_streetAddress_GID-45807 ],
+        :Entity_GID_1 .
+
+:Cuisine_GID-40725 a owl:Class ;
+    rdfs:label "Cuisine_GID-40725"@en,
+        "хоолны төрөл"@mn ;
+    :conceptId "UKC-40055" ;
+    :isEtype true ;
+    rdfs:comment "the practice or manner of preparing food or the food so prepared"@en,
+        "Хоол бэлтгэх арга барил, эсвэл ийм аргаар бэлтгэсэн хоол."@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_wikidataId_GID-39085 ],
+        :Entity_GID_1 .
+
+:Menu_GID-34804 a owl:Class ;
+    rdfs:label "Menu_GID-34804"@en,
+        "хоолны цэс"@mn ;
+    :conceptId "UKC-34190" ;
+    :isEtype true ;
+    rdfs:comment "a list of dishes available at a restaurant"@en,
+        "Хоолны газарт захиалж болох хоол, ундааны жагсаалт."@mn ;
+    rdfs:seeAlso schema:Menu ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :has_menuItem_GID-19608 ;
+            owl:someValuesFrom :MenuItem_KGE24-UBFF-0018 ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:dateTime ;
+            owl:onProperty :has_retrievalDate_GID-80741 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_source_GID-35781 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty :has_language_GID-33764 ],
+        :Entity_GID_1 .
+
+:Rating_GID-31330 a owl:Class ;
+    rdfs:label "Rating_GID-31330"@en,
+        "үнэлгээ"@mn ;
+    :conceptId "UKC-30858" ;
+    :isEtype true ;
+    rdfs:comment "an appraisal of the value of something"@en,
+        "Аливаа зүйлийн үнэ цэнийн үнэлгээ."@mn ;
+    rdfs:seeAlso schema:AggregateRating ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_source_GID-35781 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:int ;
+            owl:onProperty :has_reviewCount_GID-72085 ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:float ;
+            owl:onProperty :has_ratingValue_GID-31336 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:dateTime ;
+            owl:onProperty :has_retrievalDate_GID-80741 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        :Entity_GID_1 .
+
+:has_wikidataId_GID-39085 a owl:DatatypeProperty ;
+    rdfs:label "has_wikidataId_GID-39085"@en,
+        "Wikidata дугаар"@mn ;
+    :conceptId "UKC-38423" ;
+    rdfs:comment "External Wikidata Q-identifier used for cross-source linking."@en,
+        "Wikidata дахь Q-ээр эхэлсэн таних дугаар."@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( :Brand_GID-43714 :Cuisine_GID-40725 :Dish_GID-40660 :District_GID-46045 :IngredientCategory_KGE24-UBFF-0001 :Ingredient_GID-42332 ) ] ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:sameAs .
+
+:Dish_GID-40660 a owl:Class ;
+    rdfs:label "Dish_GID-40660"@en,
+        "хоол"@mn ;
+    :conceptId "UKC-39990" ;
+    :isEtype true ;
+    rdfs:comment "a particular item of prepared food"@en,
+        "Бэлтгэсэн хоолны тодорхой нэг зүйл (жишээ нь бууз, хуушуур)."@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom :Ingredient_GID-42332 ;
+            owl:onProperty :has_typicallyContains_GID-113311 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :Cuisine_GID-40725 ;
+            owl:onProperty :has_belongsToCuisine_GID-113853 ],
+        [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty :has_description_GID-3 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_wikidataId_GID-39085 ],
+        :Entity_GID_1 .
+
+:Ingredient_GID-42332 a owl:Class ;
+    rdfs:label "Ingredient_GID-42332"@en,
+        "орц"@mn ;
+    :conceptId "UKC-41662" ;
+    :isEtype true ;
+    rdfs:comment "food that is a component of a mixture in cooking"@en,
+        "Хоол хийхэд хольцын бүрэлдэхүүн болох хүнс."@mn ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :IngredientCategory_KGE24-UBFF-0001 ;
+            owl:onProperty :has_ingredientCategory_GID-31828 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_wikidataId_GID-39085 ],
+        :Entity_GID_1 .
+
+:MenuItem_KGE24-UBFF-0018 a owl:Class ;
+    rdfs:label "MenuItem_KGE24-UBFF-0018"@en,
+        "цэсний хоол"@mn ;
+    :conceptId "KGE24-UBFF-0018" ;
+    :isEtype true ;
+    rdfs:comment "A food or drink item listed in a menu or menu section."@en,
+        "Цэс эсвэл цэсний хэсэгт бичигдсэн хоол эсвэл ундаа."@mn ;
+    rdfs:seeAlso schema:MenuItem ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onDataRange xsd:int ;
+            owl:onProperty :has_price_GID-70571 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :Dish_GID-40660 ;
+            owl:onProperty :has_correspondsToDish_GID-113444 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty :has_description_GID-3 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :Ingredient_GID-42332 ;
+            owl:onProperty :has_recipeIngredient_GID-42332 ],
+        :Entity_GID_1 .
+
+:OpeningHours_GID-80505 a owl:Class ;
+    rdfs:label "OpeningHours_GID-80505"@en,
+        "ажиллах цаг"@mn ;
+    :conceptId "UKC-72812" ;
+    :isEtype true ;
+    rdfs:comment "A structured value providing information about the opening hours of a place or a certain service inside a place."@en,
+        "Газар эсвэл түүний доторх тодорхой үйлчилгээний ажиллах цагийн тухай мэдээлэл өгдөг бүтэцтэй утга."@mn ;
+    rdfs:seeAlso schema:OpeningHoursSpecification ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:boolean ;
+            owl:onProperty :has_closesNextDay_KGE24-UBFF-0008 ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_source_GID-35781 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_dayOfWeek_GID-80754 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_closes_GID-112361 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_opens_GID-112360 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        :Entity_GID_1 .
+
+:District_GID-46045 a owl:Class ;
+    rdfs:label "District_GID-46045"@en,
+        "дүүрэг"@mn ;
+    :conceptId "UKC-45222" ;
+    :isEtype true ;
+    rdfs:comment "a region marked off for administrative or other purposes"@en,
+        "засаг захиргааны болон бусад зорилгоор заагласан бүс нутаг"@mn ;
+    rdfs:seeAlso schema:AdministrativeArea ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_districtCode_GID-39085 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_wikidataId_GID-39085 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_boundary_GID-73920 ],
+        :Entity_GID_1 .
+
+:has_name_GID-2 a owl:DatatypeProperty ;
+    rdfs:label "has_name_GID-2"@en,
+        "нэр"@mn ;
+    :conceptId "UKC-2" ;
+    rdfs:comment "a language unit by which a person or thing is known"@en,
+        "хүн эсвэл зүйлийг нэрлэдэг хэлний нэгж"@mn ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( :Brand_GID-43714 :Cuisine_GID-40725 :DeliveryPlatform_KGE24-UBFF-0002 :Dish_GID-40660 :District_GID-46045 :FoodEstablishment_KGE24-UBFF-0016 :IngredientCategory_KGE24-UBFF-0001 :Ingredient_GID-42332 :MenuItem_KGE24-UBFF-0018 ) ] ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso schema:name .
+
+:Entity_GID_1 a owl:Class ;
+    rdfs:label "Entity_GID_1"@en ;
+    :conceptId "UKC-1" .
+
+:FoodEstablishment_KGE24-UBFF-0016 a owl:Class ;
+    rdfs:label "FoodEstablishment_KGE24-UBFF-0016"@en,
+        "хоолны газар"@mn ;
+    :conceptId "KGE24-UBFF-0016" ;
+    :isEtype true ;
+    rdfs:comment "A food-related business."@en,
+        "Хоол хүнстэй холбоотой бизнес."@mn ;
+    rdfs:seeAlso schema:FoodEstablishment ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :has_name_GID-2 ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty :has_phone_GID-34494 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :Menu_GID-34804 ;
+            owl:onProperty :has_offersMenu_GID-111716 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :DeliveryPlatform_KGE24-UBFF-0002 ;
+            owl:onProperty :has_listedOnPlatform_GID-112574 ],
+        [ a owl:Restriction ;
+            owl:onClass :Address_GID-45803 ;
+            owl:onProperty :has_address_GID-45803 ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty :has_website_GID-34126 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :District_GID-46045 ;
+            owl:onProperty :has_deliversToDistrict_GID-107470 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty :has_socialMediaUrl_GID-34123 ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty :has_establishmentType_GID-31834 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :Rating_GID-31330 ;
+            owl:onProperty :has_rating_GID-31330 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty :has_dietaryOption_GID-40667 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :OpeningHours_GID-80505 ;
+            owl:onProperty :has_openingHours_GID-80505 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom :Cuisine_GID-40725 ;
+            owl:onProperty :has_servesCuisine_GID-106074 ],
+        :Entity_GID_1 .
+

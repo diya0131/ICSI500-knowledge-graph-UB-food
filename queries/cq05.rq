@@ -1,0 +1,12 @@
+# CQ5 What is buuz usually made of?
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT ?answer ?label WHERE {
+  dish:Q519753 et:has_typicallyContains_GID-113311 ?answer .
+  ?answer et:has_name_GID-2 ?label . FILTER(lang(?label) = "en")
+} ORDER BY ?label

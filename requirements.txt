@@ -1,0 +1,4 @@
+rdflib==7.6.0
+morph-kgc==2.8.1
+pyshacl==0.40.2
+pyoxigraph==0.3.22

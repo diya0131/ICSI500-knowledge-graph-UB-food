@@ -1,0 +1,680 @@
+id,value
+B-ajisenramen,Ajisen Ramen
+B-arigato,Arigato
+B-asianarestaurant,Asiana restaurant
+B-asianhotpotrestaurant,Asian Hot Pot Restaurant
+B-asianwok,Asian Wok
+B-axisrestaurant,Axis Restaurant
+B-ayanchinrestaurant,Ayanchin Restaurant
+B-better,Better
+B-bluebullhotpotrestaurant,Blue bull hot pot restaurant
+B-bluefincuisinedart,Bluefin Cuisine D' Art
+B-bluefinsushibar,Bluefin Sushi bar
+B-brightkoreanrestaurant,Bright korean restaurant
+B-broadway,Broadway
+B-bskoreanrestaurant,BS Korean Restaurant
+B-burgerking,Burger king
+B-cafebene,Caffe Bene
+B-chatime,Chatime
+B-chickenboxkoreanfood,Chicken box Korean food
+B-chickenhousemongolia,Chicken house Mongolia
+B-chickenshouse,Chicken's House
+B-chilishabushabu,Chili Shabu Shabu
+B-chinatemple,China Temple
+B-choijintemplepесторан,Choijin Temple Pесторан
+B-coffeeesperanto,COFFEE ESPERANTO
+B-coffeefellowshotel,Coffee Fellows Hotel
+B-colakebab,Cola Kebab
+B-cosyclubulaanbaatar,Cosy Club Ulaanbaatar
+B-cruxchineserestaurant,CRUX CHINESE RESTAURANT
+B-cupchicken,Cup chicken
+B-daochineserestaurant,Dao Chinese restaurant
+B-delhidarbar,Delhi Darbar
+B-dinochicken,Dino Chicken
+B-doubleshotrestaurant,Double shot restaurant
+B-easyfood,Easy Food
+B-enbarrsmokehouse,Enbarr Smokehouse
+B-familykitchen,Family Kitchen
+B-foody,Foody
+B-gangnamkoreanrestaurant,Gangnam Korean Restaurant
+B-grandcrownrestaurantpub,Grand Crown Restaurant & Pub
+B-greenohealthfoodcafe,Greeno Health Food Cafe
+B-gusto,Gusto
+B-hachisushibar,Hachi Sushi Bar
+B-hanamasachineserestaurant,HanaMasa Chinese Restaurant
+B-hancookrestaurant,Hancook Restaurant
+B-hansangrestaurant,Hansang Restaurant
+B-hardrockcafe,Hard Rock Cafe
+B-hashtag,Hashtag
+B-hidejapaneserestaurant,HIDE Japanese Restaurant
+B-inde,INDE
+B-itaewonpocha,Itaewon Pocha
+B-jadelounge,Jade Lounge
+B-karahouse,KaraHouse
+B-kasenramenrestaurant,Kasen Ramen Restaurant
+B-kebabcurryindianrestaurant,Kebab & Curry Indian restaurant
+B-kentavrrestaurant,Kentavr Restaurant
+B-kfc,KFC
+B-khangardenrestaurant,Khangarden Restaurant
+B-khurdcoffeeandlounge,Khurd Coffee and Lounge
+B-khurdkorean,Khurd Korean
+B-khurdkoreanrestaurant,Khurd Korean Restaurant
+B-khurdlounge,Khurd Lounge
+B-kimdogghouse,Kimdogg HOUSE
+B-koraebul,Koraebul
+B-londonpub,London Pub
+B-losbandidosrestaurant,Los Bandidos restaurant
+B-lotteria,Lotteria
+B-lotustang,Lotus tang
+B-mangoschicken,Mangos chicken
+B-maxburger,Max burger
+B-meatmekoreanrestaurant,Meat me Korean Restaurant
+B-mikosushihouse,Miko Sushi House
+B-modernnomads,Modern nomads
+B-momohotpot,Momo Hot Pot
+B-momohotpotrestaurant,Momo Hot Pot restaurant
+B-momstouch,Mom's Touch
+B-mrling,Mr.Ling
+B-nagomi,Nagomi
+B-namaste,Namaste
+B-nasapizza,Nasa pizza
+B-pandarestaurant,Panda Restaurant
+B-paninihouse,Panini House
+B-pelicanachicken,Pelicana chicken
+B-pizzahut,Pizza Hut
+B-redfinseafoodgrill,Redfin Seafood & Grill
+B-riverbakery,River Bakery
+B-route22restaurant,Route22 restaurant
+B-rubyroom,Ruby Room
+B-sanpuchineserestaurant,Sanpu Chinese Restaurant
+B-seoulclub,Seoul Club
+B-sichuansignature,Sichuan Signature
+B-silverfishchineserestaurant,Silver Fish Chinese restaurant
+B-sogdukoreanrestaurant,Sogdu Korean Restaurant
+B-sonskalbi,SON'S KALBI
+B-sooporkkoreanrestaurant,Soopork Korean Restaurant
+B-sunnysidesaladbarcafe,Sunnyside Salad Bar & Cafe
+B-surakoreanrestaurant,Sura Korean Restaurant
+B-sushihero,Sushi Hero
+B-sushiherorestaurant,SUSHI HERO Restaurant
+B-swagat,Swagat
+B-swagatrestaurant,Swagat Restaurant
+B-templerestaurant,Temple restaurant
+B-thebroski,The Broski
+B-thebullrestaurant,The Bull restaurant
+B-thecoffeebeantealeaf,The Coffee Bean & Tea Leaf
+B-timeoutrestaurant,Time Out Restaurant
+B-tokyoonigiri,Tokyo Onigiri
+B-tomntoms,Tom N Toms
+B-uulzbar,Uulzbar
+B-velumiererestaurant,Velumiere restaurant
+B-wangfuchinese,Wang fu Chinese
+B-wooden20,Wooden 2.0
+B-yellobox,Yello Box
+B-yoshinoya,Yoshinoya
+B-yulong,Yu Long
+B-zenkoreanrestaurant,ZEN Korean Restaurant
+B-zoma,Zoma
+B-берлинзоог,Берлин зоог
+B-бесбармакказахресторан,Бесбармак Казах Ресторан
+B-бесхалалфүүд,БЕС ХАЛАЛ ФҮҮД
+B-бээжинресторан,БЭЭЖИН РЕСТОРАН
+B-жиббаб,Жиббаб
+B-жигнүүрбууз,Жигнүүр Бууз
+B-зочинкафе,Зочин кафе
+B-зочинмонголзоог,Зочин Монгол Зоог
+B-индээнэтхэгресторан,Индэ Энэтхэг Ресторан
+B-колакебаб,Кола кебаб
+B-мангалтүрк,Мангал Түрк
+B-мандухаусресторан,Манду хаус ресторан
+B-ноенпицца,Ноён пицца
+B-оирхонгалтогоо,Ойрхон Галтогоо
+B-ордухятадресторан,Орду Хятад ресторан
+B-саммикалби,Самми калби
+B-саммикалби3,Самми калби 3
+B-сөүлресторан,Сөүл ресторан
+B-такэсанмисорамэн,Такэсан мисо рамэн
+B-тенинкалби,Тенин калби
+B-умамияпонхоолныресторан,Умами япон хоолны ресторан
+B-харбин,Харбин
+B-хуашин,Хуашин
+B-чонсасолонгосхоолныресторан,Чонса солонгос хоолны ресторан
+B-яармагбоулингареналоунж,ЯАРМАГ БОУЛИНГ АРЕНА ЛОУНЖ
+TokTok,TokTok
+agent-item-UBFF-E-0021-001,Эспрессо
+agent-item-UBFF-E-0021-002,Американо
+agent-item-UBFF-E-0021-003,Капучинно
+agent-item-UBFF-E-0021-004,Латте
+agent-item-UBFF-E-0021-005,Ногоон цай
+agent-item-UBFF-E-0021-006,Сүүтэй цай /монгол/
+agent-item-UBFF-E-0021-007,Ice latte
+agent-item-UBFF-E-0021-008,Цэвэр жүүс (250мл)
+agent-item-UBFF-E-0021-009,"Байгалийн ус /0,5л/"
+agent-item-UBFF-E-0021-010,Ундаа
+agent-item-UBFF-E-0021-011,Халуун цайны коктейль
+agent-item-UBFF-E-0021-012,Чонон хармагтай цай
+agent-item-UBFF-E-0021-013,Монгол тарагтай хүйтэн ундаа
+agent-item-UBFF-E-0021-014,Хүйтэн цайны коктейль
+agent-item-UBFF-E-0021-015,Монгол үндэстний коктейль
+agent-item-UBFF-E-0021-016,Сүүн шейк
+agent-item-UBFF-E-0021-017,01 Жимстэй салат
+agent-item-UBFF-E-0021-018,"02 Өрөм, чацарганатай шинэ ногооны салат"
+agent-item-UBFF-E-0021-019,03 Нийслэл салат
+agent-item-UBFF-E-0021-020,04 Аньстай байцааны салат
+agent-item-UBFF-E-0021-021,05 Модерн Номадс зууш
+agent-item-UBFF-E-0021-022,06 Гүзээний салат
+agent-item-UBFF-E-0021-023,07 Таван төө
+agent-item-UBFF-E-0021-024,08 Таван хошуу
+agent-item-UBFF-E-0021-025,09 Баян бүрд
+agent-item-UBFF-E-0021-026,10 Студио салат
+agent-item-UBFF-E-0021-027,11 Цезарь салат
+agent-item-UBFF-E-0021-028,12 Үдмэг
+agent-item-UBFF-E-0021-029,13 Битүү шөл
+agent-item-UBFF-E-0021-030,14 Эмээгийн банштай цай
+agent-item-UBFF-E-0021-031,"15 Хонины толгойн мах, буузтай өтгөн шөл"
+agent-item-UBFF-E-0021-032,16 Сүмбэлзүүр хүйцаа
+agent-item-UBFF-E-0021-033,17 Их тамир
+agent-item-UBFF-E-0021-034,18 Борц хөмүүлтэй гурилтай шөл
+agent-item-UBFF-E-0021-035,19 Чадал
+agent-item-UBFF-E-0021-036,20 Салбадай шөл
+agent-item-UBFF-E-0021-037,21 Мөөгтэй хар шөл
+agent-item-UBFF-E-0021-038,22 Хулууны зутан шөл
+agent-item-UBFF-E-0021-039,23 Ногоон цэцэгт байцааны зутан шөл
+agent-item-UBFF-E-0021-040,24 Бүсгүйчүүд шөл
+agent-item-UBFF-E-0021-041,25 Монгол стейк
+agent-item-UBFF-E-0021-042,26 Хонины шарсан мах
+agent-item-UBFF-E-0021-043,27 Шарсан үхрийн хэл
+agent-item-UBFF-E-0021-044,28 Үхрийн хавирга
+agent-item-UBFF-E-0021-045,29 Сүүлэнхүү
+agent-item-UBFF-E-0021-046,30 Үхэрчин
+agent-item-UBFF-E-0021-047,"31 Мантуутай, шарсан үхрийн өвчүү"
+agent-item-UBFF-E-0021-048,32 Борцтой будаатай хуурга
+agent-item-UBFF-E-0021-049,33 Хаан тахиа
+agent-item-UBFF-E-0021-050,34 Доргио тахиа
+agent-item-UBFF-E-0021-051,35 Номадс бууз
+agent-item-UBFF-E-0021-052,36 Наадам хуушуур
+agent-item-UBFF-E-0021-053,37 Бор халтар бууз
+agent-item-UBFF-E-0021-054,38 Хуймаг
+agent-item-UBFF-E-0021-055,39 Номадс хуушуур
+agent-item-UBFF-E-0021-056,40 Таван цулын хуушуур
+agent-item-UBFF-E-0021-057,41 Ногоотой хуушуур
+agent-item-UBFF-E-0021-058,42 Залхуу бууз
+agent-item-UBFF-E-0021-059,43 Япон жуулчин
+agent-item-UBFF-E-0021-060,44 Үхрийн өвчүүний махтай цуйван
+agent-item-UBFF-E-0021-061,"45 Хавирга, гурвалдайтай цуйван"
+agent-item-UBFF-E-0021-062,46 Хаадын зоог
+agent-item-UBFF-E-0021-063,47 Баян Монгол
+agent-item-UBFF-E-0021-064,48 Номадс грилл махан цуглуулга
+agent-item-UBFF-E-0021-065,49 Хоньчин
+agent-item-UBFF-E-0021-066,50 Хүйхтэй хорхог
+agent-item-UBFF-E-0021-067,52 Үхрийн годонтой хуурга
+agent-item-UBFF-E-0021-068,53 Буузны цуглуулга
+agent-item-UBFF-E-0021-069,54 Хуушуурны цуглуулга
+agent-item-UBFF-E-0021-070,55 Грилл ногооны цуглуулга
+agent-item-UBFF-E-0021-071,56 Амталсан будаа
+agent-item-UBFF-E-0021-072,57 Будаа
+agent-item-UBFF-E-0021-073,58 Данхтай цай
+agent-item-UBFF-E-0021-074,59 Аягатай цай
+agent-item-UBFF-E-0021-075,"60 Монгол боорцог, гамбир цуглуулга"
+agent-item-UBFF-E-0021-076,61 Монгол амттаны цуглуулга
+agent-item-UBFF-E-0021-077,62 Мон хур
+agent-item-UBFF-E-0021-078,63 Шоколадтай бяслагтай бялуу
+agent-item-UBFF-E-0021-079,64 Бяслагтай бялуу
+agent-item-UBFF-E-0083-001,Americano
+agent-item-UBFF-E-0083-002,Espresso
+agent-item-UBFF-E-0083-003,Espresso Con Panna
+agent-item-UBFF-E-0083-004,Espresso Macchiato
+agent-item-UBFF-E-0083-005,Affogato (Chocolate / Vanilla)
+agent-item-UBFF-E-0083-006,Caffe Latte
+agent-item-UBFF-E-0083-007,Cappuccino
+agent-item-UBFF-E-0083-008,Caramel Macchiato
+agent-item-UBFF-E-0083-009,Caffe Mocha
+agent-item-UBFF-E-0083-010,White Mocha
+agent-item-UBFF-E-0083-011,Vanilla Latte
+agent-item-UBFF-E-0083-012,Black Sugar Latte
+agent-item-UBFF-E-0083-013,Matcha Green Tea
+agent-item-UBFF-E-0083-014,Real Chocolate
+agent-item-UBFF-E-0083-015,Oreo
+agent-item-UBFF-E-0083-016,Milk
+agent-item-UBFF-E-0083-017,Green Tea
+agent-item-UBFF-E-0083-018,Honey Rose
+agent-item-UBFF-E-0083-019,Passion Fruit
+agent-item-UBFF-E-0083-020,Caramel Frappe
+agent-item-UBFF-E-0083-021,Mocha Frappe
+agent-item-UBFF-E-0083-022,Oreo Frappe
+agent-item-UBFF-E-0083-023,Yogurt Shake Plain
+agent-item-UBFF-E-0083-024,Strawberry Yogurt Shake
+agent-item-UBFF-E-0083-025,Mango Yogurt Shake
+agent-item-UBFF-E-0083-026,Kiwi Juice
+agent-item-UBFF-E-0083-027,100% Freshly Squeezed Orange Juice
+agent-item-UBFF-E-0083-028,Taro Bubble
+agent-item-UBFF-E-0083-029,Mango Pop Bubble
+agent-item-UBFF-E-0083-030,Gelato Single scoop
+agent-item-UBFF-E-0083-031,Gelato Double
+agent-item-UBFF-E-0083-032,Chicken Cheese Panini
+agent-item-UBFF-E-0083-033,Bacon Cheese Panini
+agent-item-UBFF-E-0083-034,Chicken Ham Cheese Panini
+agent-item-UBFF-E-0083-035,Waffle (Plain / Walnut)
+agent-item-UBFF-E-0083-036,Gelato Waffle (Plain / Walnut)
+agent-item-UBFF-E-0083-037,Blueberry Creamcheese Waffle (Plain / Walnut)
+agent-item-UBFF-E-0083-038,Cheese Cake
+agent-item-UBFF-E-0083-039,Red Velvet Cake
+agent-item-UBFF-E-0083-040,Carrot Cake
+agent-item-UBFF-E-0083-041,Tiramisu Cake
+agent-item-UBFF-E-0083-042,Berry Mousse Cake
+agent-item-UBFF-E-0084-001,Americano
+agent-item-UBFF-E-0084-002,Espresso
+agent-item-UBFF-E-0084-003,Espresso Con Panna
+agent-item-UBFF-E-0084-004,Espresso Macchiato
+agent-item-UBFF-E-0084-005,Affogato (Chocolate / Vanilla)
+agent-item-UBFF-E-0084-006,Caffe Latte
+agent-item-UBFF-E-0084-007,Cappuccino
+agent-item-UBFF-E-0084-008,Caramel Macchiato
+agent-item-UBFF-E-0084-009,Caffe Mocha
+agent-item-UBFF-E-0084-010,White Mocha
+agent-item-UBFF-E-0084-011,Vanilla Latte
+agent-item-UBFF-E-0084-012,Black Sugar Latte
+agent-item-UBFF-E-0084-013,Matcha Green Tea
+agent-item-UBFF-E-0084-014,Real Chocolate
+agent-item-UBFF-E-0084-015,Oreo
+agent-item-UBFF-E-0084-016,Milk
+agent-item-UBFF-E-0084-017,Green Tea
+agent-item-UBFF-E-0084-018,Honey Rose
+agent-item-UBFF-E-0084-019,Passion Fruit
+agent-item-UBFF-E-0084-020,Caramel Frappe
+agent-item-UBFF-E-0084-021,Mocha Frappe
+agent-item-UBFF-E-0084-022,Oreo Frappe
+agent-item-UBFF-E-0084-023,Yogurt Shake Plain
+agent-item-UBFF-E-0084-024,Strawberry Yogurt Shake
+agent-item-UBFF-E-0084-025,Mango Yogurt Shake
+agent-item-UBFF-E-0084-026,Kiwi Juice
+agent-item-UBFF-E-0084-027,100% Freshly Squeezed Orange Juice
+agent-item-UBFF-E-0084-028,Taro Bubble
+agent-item-UBFF-E-0084-029,Mango Pop Bubble
+agent-item-UBFF-E-0084-030,Gelato Single scoop
+agent-item-UBFF-E-0084-031,Gelato Double
+agent-item-UBFF-E-0084-032,Chicken Cheese Panini
+agent-item-UBFF-E-0084-033,Bacon Cheese Panini
+agent-item-UBFF-E-0084-034,Chicken Ham Cheese Panini
+agent-item-UBFF-E-0084-035,Waffle (Plain / Walnut)
+agent-item-UBFF-E-0084-036,Gelato Waffle (Plain / Walnut)
+agent-item-UBFF-E-0084-037,Blueberry Creamcheese Waffle (Plain / Walnut)
+agent-item-UBFF-E-0084-038,Cheese Cake
+agent-item-UBFF-E-0084-039,Red Velvet Cake
+agent-item-UBFF-E-0084-040,Carrot Cake
+agent-item-UBFF-E-0084-041,Tiramisu Cake
+agent-item-UBFF-E-0084-042,Berry Mousse Cake
+agent-item-UBFF-E-0941-001,FRIED LAMB HEAD / ХОНИНЫ ШАРСАН ТОЛГОЙ
+agent-item-UBFF-E-0941-002,BORGIO DRAUGHT 500ml / Alc 5.5%
+agent-item-UBFF-E-0941-003,BEEF SIRLOIN STEAK with BLACK PEPPER SAUCE / ГРИЛЛДЭЖ ШАРСАН ҮХРИЙН НУРУУНЫ МАХ
+agent-item-UBFF-E-0941-004,CREAMY SPAGHETTI CARBONARA / ГАХАЙН УТСАН МАХ БОЛОН ШПАГЕТТИ ГОЙМОН
+agent-item-UBFF-E-1063-001,Pure Vanilla Latte
+agent-item-UBFF-E-1063-002,Dubai Chocolate Latte
+agent-item-UBFF-E-1063-003,Sakura Bloom Soda
+agent-item-UBFF-E-1063-004,Perfume Lemon Tea
+agent-item-UBFF-E-1063-005,Jasmine Grape Smoothie
+agent-item-UBFF-E-1063-006,Americano
+agent-item-UBFF-E-1063-007,Espresso
+agent-item-UBFF-E-1063-008,Espresso Con Panna
+agent-item-UBFF-E-1063-009,Espresso Macchiato
+agent-item-UBFF-E-1063-010,Affogato (Chocolate / Vanilla)
+agent-item-UBFF-E-1063-011,Caffe Latte
+agent-item-UBFF-E-1063-012,Cappuccino
+agent-item-UBFF-E-1063-013,Caramel Macchiato
+agent-item-UBFF-E-1063-014,Caffe Mocha
+agent-item-UBFF-E-1063-015,White Mocha
+agent-item-UBFF-E-1063-016,Vanilla Latte
+agent-item-UBFF-E-1063-017,Black Sugar Latte
+agent-item-UBFF-E-1063-018,Matcha Green Tea
+agent-item-UBFF-E-1063-019,Real Chocolate
+agent-item-UBFF-E-1063-020,Oreo
+agent-item-UBFF-E-1063-021,Milk
+agent-item-UBFF-E-1063-022,Matcha Green Tea Cheese
+agent-item-UBFF-E-1063-023,Caramel Dessert
+agent-item-UBFF-E-1063-024,Chocolate Dessert
+agent-item-UBFF-E-1063-025,Green Tea
+agent-item-UBFF-E-1063-026,Black Tea (English Breakfast / Earl Grey)
+agent-item-UBFF-E-1063-027,Pineapple Blueberry
+agent-item-UBFF-E-1063-028,Honey Rose
+agent-item-UBFF-E-1063-029,Carrot Orange
+agent-item-UBFF-E-1063-030,Sunrise
+agent-item-UBFF-E-1063-031,Passion Fruit
+agent-item-UBFF-E-1063-032,Espresso Choco Chip
+agent-item-UBFF-E-1063-033,Caramel
+agent-item-UBFF-E-1063-034,Mocha
+agent-item-UBFF-E-1063-035,White Mocha
+agent-item-UBFF-E-1063-036,Matcha Green Tea Cream
+agent-item-UBFF-E-1063-037,Choco Chip
+agent-item-UBFF-E-1063-038,Oreo
+agent-item-UBFF-E-1063-039,Plain
+agent-item-UBFF-E-1063-040,Strawberry
+agent-item-UBFF-E-1063-041,Blueberry
+agent-item-UBFF-E-1063-042,Mango
+agent-item-UBFF-E-1063-043,Matcha Green Tea Mango
+agent-item-UBFF-E-1063-044,Golden Medalist
+agent-item-UBFF-E-1063-045,Piña Colada
+agent-item-UBFF-E-1063-046,Caramel Cold Brew Cocktail
+agent-item-UBFF-E-1063-047,Citrus Cold Brew Cocktail
+agent-item-UBFF-E-1063-048,Kiwi
+agent-item-UBFF-E-1063-049,100% Freshly Squeezed Orange Juice
+agent-item-UBFF-E-1063-050,Black Sugar
+agent-item-UBFF-E-1063-051,Taro
+agent-item-UBFF-E-1063-052,Oreo
+agent-item-UBFF-E-1063-053,Cold Brew Caramel
+agent-item-UBFF-E-1063-054,Mango Pop
+agent-item-UBFF-E-1063-055,Strawberry
+agent-item-UBFF-E-1063-056,Chicken Cheese Panini
+agent-item-UBFF-E-1063-057,Bacon Cheese Panini
+agent-item-UBFF-E-1063-058,Chicken Ham Cheese Panini
+agent-item-UBFF-E-1063-059,Waffle (Plain / Walnut)
+agent-item-UBFF-E-1063-060,Gelato Waffle (Plain / Walnut)
+agent-item-UBFF-E-1063-061,Blueberry Creamcheese Waffle (Plain / Walnut)
+agent-item-UBFF-E-1063-062,Cheese Cake
+agent-item-UBFF-E-1063-063,Red Velvet Cake
+agent-item-UBFF-E-1063-064,Carrot Cake
+agent-item-UBFF-E-1063-065,Tiramisu Cake
+agent-item-UBFF-E-1063-066,Berry Mousse Cake
+agent-item-UBFF-E-1065-001,Americano
+agent-item-UBFF-E-1065-002,Espresso
+agent-item-UBFF-E-1065-003,Espresso Con Panna
+agent-item-UBFF-E-1065-004,Espresso Macchiato
+agent-item-UBFF-E-1065-005,Affogato (Chocolate / Vanilla)
+agent-item-UBFF-E-1065-006,Caffe Latte
+agent-item-UBFF-E-1065-007,Cappuccino
+agent-item-UBFF-E-1065-008,Caramel Macchiato
+agent-item-UBFF-E-1065-009,Caffe Mocha
+agent-item-UBFF-E-1065-010,White Mocha
+agent-item-UBFF-E-1065-011,Vanilla Latte
+agent-item-UBFF-E-1065-012,Black Sugar Latte
+agent-item-UBFF-E-1065-013,Matcha Green Tea Latte
+agent-item-UBFF-E-1065-014,Green Tea
+agent-item-UBFF-E-1065-015,Black Tea (English Breakfast / Earl Grey)
+agent-item-UBFF-E-1065-016,Espresso Choco Chip Frappuccino
+agent-item-UBFF-E-1065-017,Caramel Frappuccino
+agent-item-UBFF-E-1103-001,ROASTED RED PEPPER & POTATO SOUP
+agent-item-UBFF-E-1103-002,UDON SOUP (Choice of beef or chicken)
+agent-item-UBFF-E-1103-003,HAM & CHEESE PLATTER /2 PERSON/
+agent-item-UBFF-E-1103-004,MIXED BRUSCHETTA PLATTER /2 PERSON/
+agent-item-UBFF-E-1103-005,PAN-SEARED TUNA SALAD
+agent-item-UBFF-E-1103-006,SHRIMP SAGANAKI
+agent-item-UBFF-E-1103-007,BEEF STEAK SALAD with balsamic dressing
+agent-item-UBFF-E-1103-008,APRICOT & PROSCIUTTO SALAD with blue cheese
+agent-item-UBFF-E-1103-009,CHICKEN CARBONARA PASTA
+agent-item-UBFF-E-1103-010,CREAMY SALMON PASTA
+agent-item-UBFF-E-1103-011,SPICY TUNA RIGATONI
+agent-item-UBFF-E-1103-012,GLUTEN-FREE PENNE with Creamy Tomato Sauce
+agent-item-UBFF-E-1103-013,PARMA HAM TRUFFLE OIL PIZZA
+agent-item-UBFF-E-1103-014,PEPPERONI PIZZA
+agent-item-UBFF-E-1103-015,QUATTRO STAGIONI PIZZA
+agent-item-UBFF-E-1103-016,CHICKEN PIZZA
+agent-item-UBFF-E-1103-017,GARDEN PIZZA
+agent-item-UBFF-E-1103-018,BOURBON GLAZED SALMON with shrimp and mashed potato
+agent-item-UBFF-E-1103-019,CHICKEN BALLOTINE with Creamy Mushroom Sauce
+agent-item-UBFF-E-1103-020,MONGOLIAN PRIMEAT SIRLOIN STEAK with Horseradish Sauce & Grilled Vegetables
+agent-item-UBFF-E-1103-021,LEMON GARLIC BUTTER LAMB CHOPS with mint sauce and vegetables
+agent-item-UBFF-E-1103-022,FLANK STEAK WITH CHIMICHURRI SAUCE with steamed eggpland and mashed potatoes
+agent-item-UBFF-E-1103-023,"LAMB BARBEQUE SKEWERS with salad leaves, potato wedges and bread"
+agent-item-UBFF-E-1103-024,"PORK BARBEQUE SKEWERS with salad leaves, potato wedges and bread"
+agent-item-UBFF-E-1103-025,CREAMY MUSHROOM RISOTTO AND GRILLED PRIMEAT BEEF STEAK
+agent-item-UBFF-E-1103-026,CURD AND RICE SOUP with beef ribs
+agent-item-UBFF-E-1103-027,BONE MARROW SOUP with hulled barley
+agent-item-UBFF-E-1103-028,MONGOLIAN STIR-FRIED NOODLES (Цуйван)
+agent-item-UBFF-E-1103-029,FRIED MEAT DUMPLINGS (Хуушуур)
+agent-item-UBFF-E-1103-030,PAN- FRIED MUTTON LIVER (Шарсан элэг)
+agent-item-UBFF-E-1103-031,CRÈME BRÛLÉE
+agent-item-UBFF-E-1103-032,CREPE SUZETTE with vanilla ice cream
+agent-item-UBFF-E-1103-033,CHOCOLATE LAVA CAKE WITH VANILLA ICE CREAM
+agent-item-UBFF-E-1103-034,OREO CHEESECAKE WITH WILD BERRIES
+agent-item-UBFF-E-1103-035,GLUTEN FREE OPERA CAKE with fresh fruits
+agent-item-UBFF-E-1144-001,Thigh Burger (Гуяны Махан Бургер)
+agent-item-UBFF-E-1144-002,Thigh Flex Burger (Давхар Гуяны Махан Бургер)
+agent-item-UBFF-E-1144-003,Soy Garlic Thigh Burger (Сой Сармис Гуяны Махан Бургер)
+agent-item-UBFF-E-1144-004,Sweet & Spicy Burger (Чихэрлэг Халуун Ногоотой Бургер)
+agent-item-UBFF-E-1144-005,Ham Cheese Fillet Burger (Хиам Бяслагт Цээж Махан Бургер)
+agent-item-UBFF-E-1144-006,Deep Cheese Burger (Баялаг Бяслагт Бургер)
+agent-item-UBFF-E-1144-007,Fillet Burger (Цээж Махан Бургер)
+agent-item-UBFF-E-1144-008,White Garlic Burger (Цагаан Сармис Бургер)
+agent-item-UBFF-E-1144-009,Garlic BBQ Burger (Сармис Барбекью Бургер)
+agent-item-UBFF-E-1144-010,Texas BBQ Burger (Техас Барбекью Бургер)
+agent-item-UBFF-E-1144-011,Thigh Burger Set (Гуяны Махан Бургер Багц)
+agent-item-UBFF-E-1144-012,Thigh Flex Burger Set (Давхар Гуяны Махан Бургер Багц)
+agent-item-UBFF-E-1144-013,Soy Garlic Thigh Burger Set (Сой Сармис Гуяны Махан Бургер Багц)
+agent-item-UBFF-E-1144-014,Sweet & Spicy Burger Set (Чихэрлэг Халуун Ногоотой Бургер Багц)
+agent-item-UBFF-E-1144-015,Ham Cheese Fillet Burger Set (Хиам Бяслагт Цээж Махан Бургер Багц)
+agent-item-UBFF-E-1144-016,Deep Cheese Burger Set (Баялаг Бяслагт Бургер Багц)
+agent-item-UBFF-E-1144-017,Fillet Burger Set (Цээж Махан Бургер Багц)
+agent-item-UBFF-E-1144-018,White Garlic Burger Set (Цагаан Сармис Бургер Багц)
+agent-item-UBFF-E-1144-019,Garlic BBQ Burger Set (Сармис Барбекью Бургер Багц)
+agent-item-UBFF-E-1144-020,Texas BBQ Burger Set (Техас Барбекью Бургер Багц)
+agent-item-UBFF-E-1144-021,Original Fried Chicken (Оригинал Шарсан Тахиа)
+agent-item-UBFF-E-1144-022,Soy Garlic Chicken (Сой Сармис Шарсан Тахиа)
+agent-item-UBFF-E-1144-023,Sweet & Spicy Fried Chicken (Чихэрлэг Халуун Ногоотой Шарсан Тахиа)
+agent-item-UBFF-E-1144-024,Soy Garlic Thigh Boneless Chicken (S) (Сой Сармис Ясгүй Шарсан Тахиа (S))
+agent-item-UBFF-E-1144-025,Soy Garlic Thigh Boneless Chicken (L) (Сой Сармис Ясгүй Шарсан Тахиа (L))
+agent-item-UBFF-E-1144-026,Sweet & Spicy Thigh Boneless Chicken (S) (Чихэрлэг Халуун Ногоотой Ясгүй Шарсан Тахиа (S))
+agent-item-UBFF-E-1144-027,Sweet & Spicy Thigh Boneless Chicken (L) (Чихэрлэг Халуун Ногоотой Ясгүй Шарсан Тахиа (L))
+agent-item-UBFF-E-1144-028,Chicken Wings Original (S) (Оригинал Шарсан Далавч (S))
+agent-item-UBFF-E-1144-029,Chicken Wings Original (L) (Оригинал Шарсан Далавч (L))
+agent-item-UBFF-E-1144-030,Sweet & Spicy Wings (S) (Чихэрлэг Халуун Ногоотой Шарсан Далавч (S))
+agent-item-UBFF-E-1144-031,Sweet & Spicy Wings (L) (Чихэрлэг Халуун Ногоотой Шарсан Далавч (L))
+agent-item-UBFF-E-1144-032,Soy Garlic Wings (S) (Сой Сармис Шарсан Далавч (S))
+agent-item-UBFF-E-1144-033,Soy Garlic Wings (L) (Сой Сармис Шарсан Далавч (L))
+agent-item-UBFF-E-1144-034,Real Bulgogi Pizza (M) (Булгоги Пицца (M))
+agent-item-UBFF-E-1144-035,Real Bulgogi Pizza (L) (Булгоги Пицца (L))
+agent-item-UBFF-E-1144-036,Sweet Potato Pizza (M) (Амтат Төмстэй Пицца (M))
+agent-item-UBFF-E-1144-037,Sweet Potato Pizza (L) (Амтат Төмстэй Пицца (L))
+agent-item-UBFF-E-1144-038,Pepperoni Pizza (M) (Пепперони Пицца (M))
+agent-item-UBFF-E-1144-039,Pepperoni Pizza (L) (Пепперони Пицца (L))
+agent-item-UBFF-E-1144-040,Combination Pizza (M) (Холимог Пицца (M))
+agent-item-UBFF-E-1144-041,Combination Pizza (L) (Холимог Пицца (L))
+agent-item-UBFF-E-1144-042,Thigh Pizza (M) (Гуяны Махан Пицца (M))
+agent-item-UBFF-E-1144-043,Thigh Pizza (L) (Гуяны Махан Пицца (L))
+agent-item-UBFF-E-1144-044,Wow Meat Pizza (M) (Вов Махтай Пицца (M))
+agent-item-UBFF-E-1144-045,Wow Meat Pizza (L) (Вов Махтай Пицца (L))
+agent-item-UBFF-E-1144-046,Cajun French Fries (Кажун Шарсан Төмс)
+agent-item-UBFF-E-1144-047,Cheese French Fries (Бяслагт Шарсан Төмс)
+agent-item-UBFF-E-1144-048,Chicken Nugget (S) (Наггет (S))
+agent-item-UBFF-E-1144-049,Chicken Nugget (L) (Наггет (L))
+agent-item-UBFF-E-1144-050,Tender (S) (Тахианы Гол Мах (S))
+agent-item-UBFF-E-1144-051,Tender (M) (Тахианы Гол Мах (M))
+agent-item-UBFF-E-1144-052,Tender (L) (Тахианы Гол Мах (L))
+agent-item-UBFF-E-1144-053,Coca-Cola (S) (Кока-Кола (S))
+agent-item-UBFF-E-1144-054,Sprite (S) (Спрайт (S))
+agent-item-UBFF-E-1144-055,Fanta (S) (Фанта (S))
+agent-item-UBFF-E-1144-056,Coca-Cola (L) (Кока-Кола (L))
+agent-item-UBFF-E-1144-057,Sprite (L) (Спрайт (L))
+agent-item-UBFF-E-1144-058,Fanta (L) (Фанта (L))
+agent-item-UBFF-E-1144-059,Fuze Tea Lemon (Фүз Цай Нимбэг)
+agent-item-UBFF-E-1144-060,Fuze Tea Mango (Фүз Цай Манго)
+agent-item-UBFF-E-1144-061,Fuze Tea Apple (Фүз Цай Алим)
+agent-item-UBFF-E-1144-062,Fuze Tea Mint (Фүз Цай Мята)
+agent-item-UBFF-E-1144-063,Fuze Tea Black Tea (Фүз Хар Цай)
+agent-item-UBFF-E-1144-064,Bonaqua (Ус)
+agent-item-UBFF-E-1145-001,Гуяны Махан Бургер Thigh Burger
+agent-item-UBFF-E-1145-002,Давхар Гуяны Махан Бургер Thigh Flex Burger
+agent-item-UBFF-E-1145-003,Сой Сармис Гуяны Махан Бургер Soy Garlic Thigh Burger
+agent-item-UBFF-E-1145-004,Чихэрлэг Халуун Ногоотой Бургер Sweet & Spicy Burger
+agent-item-UBFF-E-1145-005,Хиам Бяслагт Цээж Махан Бургер Ham Cheese Fillet Burger
+agent-item-UBFF-E-1145-006,Баялаг Бяслагт Бургер Deep Cheese Burger
+agent-item-UBFF-E-1145-007,Цээж Махан Бургер Fillet Burger
+agent-item-UBFF-E-1145-008,Цагаан Сармис Бургер White Garlic Burger
+agent-item-UBFF-E-1145-009,Сармис Барбекью Бургер Garlic BBQ Burger
+agent-item-UBFF-E-1145-010,Техас Барбекью Бургер Texas BBQ Burger
+agent-item-UBFF-E-1145-011,Гуяны Махан Бургер Багц Thigh Burger Set
+agent-item-UBFF-E-1145-012,Давхар Гуяны Махан Бургер Багц Thigh Flex Burger Set
+agent-item-UBFF-E-1145-013,Сой Сармис Гуяны Махан Бургер Багц Soy Garlic Thigh Burger Set
+agent-item-UBFF-E-1145-014,Чихэрлэг Халуун Ногоотой Бургер Багц Sweet & Spicy Burger Set
+agent-item-UBFF-E-1145-015,Хиам Бяслагт Цээж Махан Бургер Багц Ham Cheese Fillet Burger Set
+agent-item-UBFF-E-1145-016,Баялаг Бяслагт Бургер Багц Deep Cheese Burger Set
+agent-item-UBFF-E-1145-017,Цээж Махан Бургер Багц Fillet Burger Set
+agent-item-UBFF-E-1145-018,Цагаан Сармис Бургер Багц White Garlic Burger Set
+agent-item-UBFF-E-1145-019,Сармис Барбекью Бургер Багц Garlic BBQ Burger Set
+agent-item-UBFF-E-1145-020,Техас Барбекью Бургер Багц Texas BBQ Burger Set
+agent-item-UBFF-E-1145-021,Оригинал Шарсан Тахиа Original Fried Chicken
+agent-item-UBFF-E-1145-022,Сой Сармис Шарсан Тахиа Soy Garlic Chicken
+agent-item-UBFF-E-1145-023,Чихэрлэг Халуун Ногоотой Шарсан Тахиа Sweet & Spicy Fried Chicken
+agent-item-UBFF-E-1145-024,Сой Сармис Ясгүй Шарсан Тахиа (S) Soy Garlic Thigh Boneless Chicken (S)
+agent-item-UBFF-E-1145-025,Сой Сармис Ясгүй Шарсан Тахиа (L) Soy Garlic Thigh Boneless Chicken (L)
+agent-item-UBFF-E-1145-026,Чихэрлэг Халуун Ногоотой Ясгүй Шарсан Тахиа (S) Sweet & Spicy Thigh Boneless Chicken (S)
+agent-item-UBFF-E-1145-027,Чихэрлэг Халуун Ногоотой Ясгүй Шарсан Тахиа (L) Sweet & Spicy Thigh Boneless Chicken (L)
+agent-item-UBFF-E-1145-028,Оригинал Шарсан Далавч (S) Chicken Wings Original (S)
+agent-item-UBFF-E-1145-029,Оригинал Шарсан Далавч (L) Chicken Wings Original (L)
+agent-item-UBFF-E-1145-030,Чихэрлэг Халуун Ногоотой Шарсан Далавч (S) Sweet & Spicy Wings (S)
+agent-item-UBFF-E-1145-031,Чихэрлэг Халуун Ногоотой Шарсан Далавч (L) Sweet & Spicy Wings (L)
+agent-item-UBFF-E-1145-032,Сой Сармис Шарсан Далавч (S) Soy Garlic Wings (S)
+agent-item-UBFF-E-1145-033,Сой Сармис Шарсан Далавч (L) Soy Garlic Wings (L)
+agent-item-UBFF-E-1145-034,Булгоги Пицца (M) Real Bulgogi Pizza (M)
+agent-item-UBFF-E-1145-035,Булгоги Пицца (L) Real Bulgogi Pizza (L)
+agent-item-UBFF-E-1145-036,Амтат Төмстэй Пицца (M) Sweet Potato Pizza (M)
+agent-item-UBFF-E-1145-037,Амтат Төмстэй Пицца (L) Sweet Potato Pizza (L)
+agent-item-UBFF-E-1145-038,Пепперони Пицца (M) Pepperoni Pizza (M)
+agent-item-UBFF-E-1145-039,Пепперони Пицца (L) Pepperoni Pizza (L)
+agent-item-UBFF-E-1145-040,Холимог Пицца (M) Combination Pizza (M)
+agent-item-UBFF-E-1145-041,Холимог Пицца (L) Combination Pizza (L)
+agent-item-UBFF-E-1145-042,Гуяны Махан Пицца (M) Thigh Pizza (M)
+agent-item-UBFF-E-1145-043,Гуяны Махан Пицца (L) Thigh Pizza (L)
+agent-item-UBFF-E-1145-044,Вов Махтай Пицца (M) Wow Meat Pizza (M)
+agent-item-UBFF-E-1145-045,Вов Махтай Пицца (L) Wow Meat Pizza (L)
+agent-item-UBFF-E-1145-046,Кажун Шарсан Төмс Cajun French Fries
+agent-item-UBFF-E-1145-047,Бяслагт Шарсан Төмс Cheese French Fries
+agent-item-UBFF-E-1145-048,Наггет (S) Chicken Nugget (S)
+agent-item-UBFF-E-1145-049,Наггет (L) Chicken Nugget (L)
+agent-item-UBFF-E-1145-050,Тахианы Гол Мах (S) Tender (S)
+agent-item-UBFF-E-1145-051,Тахианы Гол Мах (M) Tender (M)
+agent-item-UBFF-E-1145-052,Тахианы Гол Мах (L) Tender (L)
+agent-item-UBFF-E-1145-053,Кока-Кола (S) Coca-Cola (S)
+agent-item-UBFF-E-1145-054,Спрайт (S) Sprite (S)
+agent-item-UBFF-E-1145-055,Фанта (S) Fanta (S)
+agent-item-UBFF-E-1145-056,Кока-Кола (L) Coca-Cola (L)
+agent-item-UBFF-E-1145-057,Спрайт (L) Sprite (L)
+agent-item-UBFF-E-1145-058,Фанта (L) Fanta (L)
+agent-item-UBFF-E-1145-059,Фүз Цай Нимбэг Fuze Tea Lemon
+agent-item-UBFF-E-1145-060,Фүз Цай Манго Fuze Tea Mango
+agent-item-UBFF-E-1145-061,Фүз Цай Алим Fuze Tea Apple
+agent-item-UBFF-E-1145-062,Фүз Цай Мята Fuze Tea Mint
+agent-item-UBFF-E-1145-063,Фүз Хар Цай Fuze Tea Black Tea
+agent-item-UBFF-E-1145-064,Ус Bonaqua
+agent-item-UBFF-E-1146-001,Thigh Burger (Гуяны Махан Бургер)
+agent-item-UBFF-E-1146-002,Thigh Flex Burger (Давхар Гуяны Махан Бургер)
+agent-item-UBFF-E-1146-003,Soy Garlic Thigh Burger (Сой Сармис Гуяны Махан Бургер)
+agent-item-UBFF-E-1146-004,Sweet & Spicy Burger (Чихэрлэг Халуун Ногоотой Бургер)
+agent-item-UBFF-E-1146-005,Ham Cheese Fillet Burger (Хиам Бяслагт Цээж Махан Бургер)
+agent-item-UBFF-E-1146-006,Deep Cheese Burger (Баялаг Бяслагт Бургер)
+agent-item-UBFF-E-1146-007,Fillet Burger (Цээж Махан Бургер)
+agent-item-UBFF-E-1146-008,White Garlic Burger (Цагаан Сармис Бургер)
+agent-item-UBFF-E-1146-009,Garlic BBQ Burger (Сармис Барбекью Бургер)
+agent-item-UBFF-E-1146-010,Texas BBQ Burger (Техас Барбекью Бургер)
+agent-item-UBFF-E-1146-011,Thigh Burger Set (Гуяны Махан Бургер Багц)
+agent-item-UBFF-E-1146-012,Thigh Flex Burger Set (Давхар Гуяны Махан Бургер Багц)
+agent-item-UBFF-E-1146-013,Soy Garlic Thigh Burger Set (Сой Сармис Гуяны Махан Бургер Багц)
+agent-item-UBFF-E-1146-014,Sweet & Spicy Burger Set (Чихэрлэг Халуун Ногоотой Бургер Багц)
+agent-item-UBFF-E-1146-015,Ham Cheese Fillet Burger Set (Хиам Бяслагт Цээж Махан Бургер Багц)
+agent-item-UBFF-E-1146-016,Deep Cheese Burger Set (Баялаг Бяслагт Бургер Багц)
+agent-item-UBFF-E-1146-017,Fillet Burger Set (Цээж Махан Бургер Багц)
+agent-item-UBFF-E-1146-018,White Garlic Burger Set (Цагаан Сармис Бургер Багц)
+agent-item-UBFF-E-1146-019,Garlic BBQ Burger Set (Сармис Барбекью Бургер Багц)
+agent-item-UBFF-E-1146-020,Texas BBQ Burger Set (Техас Барбекью Бургер Багц)
+agent-item-UBFF-E-1146-021,Original Fried Chicken (Оригинал Шарсан Тахиа)
+agent-item-UBFF-E-1146-022,Soy Garlic Chicken (Сой Сармис Шарсан Тахиа)
+agent-item-UBFF-E-1146-023,Sweet & Spicy Fried Chicken (Чихэрлэг Халуун Ногоотой Шарсан Тахиа)
+agent-item-UBFF-E-1146-024,Soy Garlic Thigh Boneless Chicken (S) (Сой Сармис Ясгүй Шарсан Тахиа (S))
+agent-item-UBFF-E-1146-025,Soy Garlic Thigh Boneless Chicken (L) (Сой Сармис Ясгүй Шарсан Тахиа (L))
+agent-item-UBFF-E-1146-026,Sweet & Spicy Thigh Boneless Chicken (S) (Чихэрлэг Халуун Ногоотой Ясгүй Шарсан Тахиа (S))
+agent-item-UBFF-E-1146-027,Sweet & Spicy Thigh Boneless Chicken (L) (Чихэрлэг Халуун Ногоотой Ясгүй Шарсан Тахиа (L))
+agent-item-UBFF-E-1146-028,Chicken Wings Original (S) (Оригинал Шарсан Далавч (S))
+agent-item-UBFF-E-1146-029,Chicken Wings Original (L) (Оригинал Шарсан Далавч (L))
+agent-item-UBFF-E-1146-030,Sweet & Spicy Wings (S) (Чихэрлэг Халуун Ногоотой Шарсан Далавч (S))
+agent-item-UBFF-E-1146-031,Sweet & Spicy Wings (L) (Чихэрлэг Халуун Ногоотой Шарсан Далавч (L))
+agent-item-UBFF-E-1146-032,Soy Garlic Wings (S) (Сой Сармис Шарсан Далавч (S))
+agent-item-UBFF-E-1146-033,Soy Garlic Wings (L) (Сой Сармис Шарсан Далавч (L))
+agent-item-UBFF-E-1146-034,Cajun French Fries (Кажун Шарсан Төмс)
+agent-item-UBFF-E-1146-035,Cheese French Fries (Бяслагт Шарсан Төмс)
+agent-item-UBFF-E-1146-036,Chicken Nugget (S) (Наггет (S))
+agent-item-UBFF-E-1146-037,Chicken Nugget (L) (Наггет (L))
+agent-item-UBFF-E-1146-038,Tender (S) (Тахианы Гол Мах (S))
+agent-item-UBFF-E-1146-039,Tender (M) (Тахианы Гол Мах (M))
+agent-item-UBFF-E-1146-040,Tender (L) (Тахианы Гол Мах (L))
+agent-item-UBFF-E-1146-041,Coca-Cola (S) (Кока-Кола (S))
+agent-item-UBFF-E-1146-042,Sprite (S) (Спрайт (S))
+agent-item-UBFF-E-1146-043,Fanta (S) (Фанта (S))
+agent-item-UBFF-E-1146-044,Coca-Cola (L) (Кока-Кола (L))
+agent-item-UBFF-E-1146-045,Sprite (L) (Спрайт (L))
+agent-item-UBFF-E-1146-046,Fanta (L) (Фанта (L))
+agent-item-UBFF-E-1146-047,Fuze Tea Lemon (Фүз Цай Нимбэг)
+agent-item-UBFF-E-1146-048,Fuze Tea Mango (Фүз Цай Манго)
+agent-item-UBFF-E-1146-049,Fuze Tea Apple (Фүз Цай Алим)
+agent-item-UBFF-E-1146-050,Fuze Tea Mint (Фүз Цай Мята)
+agent-item-UBFF-E-1146-051,Fuze Tea Black Tea (Фүз Хар Цай)
+agent-item-UBFF-E-1146-052,Bonaqua (Ус)
+agent-item-UBFF-E-1221-001,САЙРОН (Sirlion) 100гр
+agent-item-UBFF-E-1221-002,РИБҮШИН (Spencer roll) 100гр
+agent-item-UBFF-E-1221-003,ЗАБҮТОН (Chuck eye roll) 100гр
+agent-item-UBFF-E-1221-004,РООС (Round) 100гр
+agent-item-UBFF-E-1221-005,КАЛБИ (Chuck rib) 100гр
+agent-item-UBFF-E-1440-001,Амталсан үхрийн хэл
+agent-item-UBFF-E-1440-002,Үхрийн амталсан мах
+agent-item-UBFF-E-1440-003,Гахайн шийр
+agent-item-UBFF-E-1440-004,Хар өндөгтэй дүпү
+agent-item-UBFF-E-1440-005,Шарсан самар
+agent-item-UBFF-E-1440-006,Амталсан огурцы
+agent-item-UBFF-E-1440-007,Халуун ногоотой гүзээ
+agent-item-UBFF-E-1440-008,Халуун ногоотой амталсан ногоотой гэдэс
+agent-item-UBFF-E-1440-009,Амталсан далайн байцаа
+agent-item-UBFF-E-1440-010,Амталсан бор гурил
+agent-item-UBFF-E-1440-011,Амталсан хар мөөг
+agent-item-UBFF-E-1440-012,Шарсан бүтэн тахиа
+agent-item-UBFF-E-1440-013,Ногооны цуглуулга
+agent-item-UBFF-E-1440-014,Жимсний салат
+agent-item-UBFF-E-1440-015,Амталсан нарийн төмс
+agent-item-UBFF-E-1563-001,Uruhan Coffee
+agent-item-UBFF-E-1563-002,Espresso
+agent-item-UBFF-E-1563-003,Americano
+agent-item-UBFF-E-1563-004,Espresso Con Panna
+agent-item-UBFF-E-1563-005,Caffe Latte
+agent-item-UBFF-E-1563-006,Cappuccino
+agent-item-UBFF-E-1563-007,Non-dairy Latte
+agent-item-UBFF-E-1563-008,Caramel Latte
+agent-item-UBFF-E-1563-009,Hazelnut Latte
+agent-item-UBFF-E-1563-010,Vanilla Latte
+agent-item-UBFF-E-1563-011,Mocha
+agent-item-UBFF-E-1563-012,Caramel Macchiato
+agent-item-UBFF-E-1563-013,Orange Espresso
+agent-item-UBFF-E-1563-014,Chemex
+agent-item-UBFF-E-1563-015,V60 Pour Over
+agent-item-UBFF-E-1563-016,Syphon
+agent-item-UBFF-E-1563-017,Energy Ball
+agent-item-UBFF-E-1563-018,Cookie
+agent-item-UBFF-E-1563-019,Moon Cake
+agent-item-UBFF-E-1563-020,Waffle
+agent-item-UBFF-E-1563-021,Affogato
+agent-item-UBFF-E-1563-022,Matcha
+agent-item-UBFF-E-1563-023,Rainbow
+agent-item-UBFF-E-1563-024,Chocolate
+agent-item-UBFF-E-1563-025,Honey Milk
+agent-item-UBFF-E-1563-026,Chocolate Latte
+agent-item-UBFF-E-1563-027,Matcha Latte
+agent-item-UBFF-E-1563-028,Mango Tea
+agent-item-UBFF-E-1563-029,Peach Tea
+agent-item-UBFF-E-1563-030,Ceylon Tea
+agent-item-UBFF-E-1563-031,Spice Tea
+agent-item-UBFF-E-1563-032,Flavored Sodas
+agent-item-UBFF-E-1563-033,Water/Sparkling
+agent-item-UBFF-E-1563-034,Juice
+agent-item-UBFF-E-1563-035,Bickford's Sodas
+agent-item-UBFF-E-1563-036,Ocean Blue Ade
+agent-item-UBFF-E-1563-037,Old Time Ade
+agent-item-UBFF-E-1563-038,Pink Lemonade
+agent-item-UBFF-E-1563-039,Green Tea Ade
+agent-item-UBFF-E-1563-040,Uruhan Smoothie
+agent-item-UBFF-E-1563-041,Kiwi Smoothie
+agent-item-UBFF-E-1563-042,Mango Smoothie
+agent-item-UBFF-E-1563-043,Strawberry Smoothie
+agent-item-UBFF-E-1563-044,Peach Smoothie
+agent-item-UBFF-E-1563-045,Passion Fruit Smoothie
+agent-item-UBFF-E-1563-046,Uruhan Milk Shake
+agent-item-UBFF-E-1563-047,Strawberry Yoghurt Shake
+agent-item-UBFF-E-1563-048,Banana Caramel Milk Shake
+agent-item-UBFF-E-1563-049,Oreo Milk Shake
+agent-item-UBFF-E-1563-050,Chocolate Milk Shake
+agent-item-UBFF-E-1563-051,Matcha Milk Shake
+agent-item-UBFF-E-1563-052,Mint Chocolate Milk Shake

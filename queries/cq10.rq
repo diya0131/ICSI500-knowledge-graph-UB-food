@@ -1,0 +1,15 @@
+# CQ10 Which places that make buuz can deliver to Chingeltei district through TokTok?
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT DISTINCT ?answer ?label WHERE {
+  ?place et:has_listedOnPlatform_GID-112574 platform:TokTok ; et:has_deliversToDistrict_GID-107470 district:CHD .
+  ?place et:has_offersMenu_GID-111716/et:has_menuItem_GID-19608 ?item .
+  ?item et:has_correspondsToDish_GID-113444 dish:Q519753 .
+  ?place et:has_name_GID-2 ?name . FILTER(lang(?name) = "")
+  BIND(?place AS ?answer) BIND(?name AS ?label)
+} ORDER BY ?label

@@ -1,0 +1,28 @@
+# CQ6 Where can I try tsuivan, and which branch of that restaurant is closest to me?
+# me = Sükhbaatar Square (47.9188, 106.9176). For every restaurant (a brand, or a place with no brand) with a
+# branch that serves tsuivan, the branch serving it that is closest to me (equirectangular distance).
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT ?answer ?label WHERE {
+  { SELECT ?grp (MIN(?d2) AS ?best) (COUNT(DISTINCT ?p2) AS ?n) WHERE {
+      ?p2 et:has_offersMenu_GID-111716/et:has_menuItem_GID-19608/et:has_correspondsToDish_GID-113444 dish:Q21658410 ;
+          et:has_address_GID-45803 ?a2 .
+      ?a2 et:has_latitude_GID-46263 ?lat ; et:has_longitude_GID-46270 ?lon .
+      BIND(((?lat - 47.9188) * 110.574) * ((?lat - 47.9188) * 110.574) + ((?lon - 106.9176) * 74.58) * ((?lon - 106.9176) * 74.58) AS ?d2)
+      OPTIONAL { ?b2 et:has_branch_GID-45385 ?p2 }
+      BIND(COALESCE(?b2, ?p2) AS ?grp)
+    } GROUP BY ?grp }
+  ?place et:has_offersMenu_GID-111716/et:has_menuItem_GID-19608/et:has_correspondsToDish_GID-113444 dish:Q21658410 ;
+         et:has_address_GID-45803 ?a .
+  ?a et:has_latitude_GID-46263 ?lat ; et:has_longitude_GID-46270 ?lon .
+  OPTIONAL { ?b et:has_branch_GID-45385 ?place }
+  FILTER(COALESCE(?b, ?place) = ?grp && ((?lat - 47.9188) * 110.574) * ((?lat - 47.9188) * 110.574) + ((?lon - 106.9176) * 74.58) * ((?lon - 106.9176) * 74.58) = ?best)
+  ?place et:has_name_GID-2 ?name . FILTER(lang(?name) = "")
+  BIND(?place AS ?answer)
+  BIND(CONCAT(?name, IF(?n > 1, CONCAT(" (closest of ", STR(?n), " branches with tsuivan)"), "")) AS ?label)
+} ORDER BY ?best

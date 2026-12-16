@@ -1,0 +1,27 @@
+# CQ11 What meat-free food can I get delivered to Bayangol district, and how much does it cost?
+# meat-free (approximation): the item's dish has typical ingredients, none of them meat or seafood,
+# and the item's own name has no meat word
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT DISTINCT ?answer ?label WHERE {
+  ?place et:has_listedOnPlatform_GID-112574 platform:TokTok ; et:has_deliversToDistrict_GID-107470 district:BGD .
+  ?place et:has_offersMenu_GID-111716/et:has_menuItem_GID-19608 ?item .
+  ?item et:has_correspondsToDish_GID-113444 ?d .
+  ?d et:has_typicallyContains_GID-113311 ?anyIng .
+  # the dish has no meat/seafood ingredient, also one level down (an ingredient that is itself a dish)
+  FILTER NOT EXISTS { ?d et:has_typicallyContains_GID-113311/et:has_ingredientCategory_GID-31828 ?cat .
+                      FILTER(?cat IN (ingcat:Q10990, ingcat:Q192935)) }
+  FILTER NOT EXISTS { ?d et:has_typicallyContains_GID-113311 ?i . ?i et:has_name_GID-2 ?in .
+                      ?d2 a et:Dish_GID-40660 ; et:has_name_GID-2 ?dn ;
+                          et:has_typicallyContains_GID-113311/et:has_ingredientCategory_GID-31828 ?cat2 .
+                      FILTER(?d2 != ?d && lcase(str(?in)) = lcase(str(?dn)) && ?cat2 IN (ingcat:Q10990, ingcat:Q192935)) }
+  # the item's own name has no meat word
+  FILTER NOT EXISTS { ?item et:has_name_GID-2 ?mn . FILTER regex(str(?mn), "(meat|beef|pork|chicken|lamb|mutton|bacon|(^|[^a-z])ham([^a-z]|$)|pepperoni|sausage|salami|fish|shrimp|prawn|tuna|salmon|seafood|duck|turkey|wing|rib|steak|bulgogi|katsu|мах|үхр|гахай|тахиа|хонин|хонь|бекон|хиам|загас|сам хорхой|далайн|нугас|далавч|хавирга)", "i") }
+  ?item et:has_price_GID-70571 ?price ; et:has_name_GID-2 ?iname .
+  BIND(?item AS ?answer) BIND(CONCAT(str(?iname), " ", str(?price), "₮") AS ?label)
+} ORDER BY ?price

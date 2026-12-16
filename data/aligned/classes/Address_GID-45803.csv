@@ -1,0 +1,578 @@
+id,has_latitude_GID-46263,has_longitude_GID-46270,has_streetAddress_GID-45807,_source,_source_id
+A-UBFF-E-0001-toktok,47.92268,106.883593,"БГД, 18-р хороо, Гэр Март Дэлгүүр Ger Mart Delguur",toktok,AEA1wXkBCp9seQZHxOmj
+A-UBFF-E-0001-osm,47.922631,106.8837238,,osm,node/3913455477
+A-UBFF-E-0001-overture,47.9226307,106.8836238,"Чингэлтэй дүүрэг, Жуулчны гудамж, НАЗО Тауэр",overture,c78596d0-9a49-4959-b7ce-1b94623280d4
+A-UBFF-E-0002-toktok,47.92343,106.888649,"БГД, 15-р хороо, Burger king Berlin зоог",toktok,NphpeHwBF1u4GSiArXlJ
+A-UBFF-E-0002-osm,47.9234889,106.8884652,,osm,node/3900025306
+A-UBFF-E-0002-overture,47.9234854,106.8886095,"Улаанбаатар хот, Баянгол дүүрэг 15-р хороо ЭӨЧ гудамж, Макс төв ахуй үйлчилгээ, Билэг их дэлгүүрийн урд байрлалтай.",overture,d32dcac4-8a0b-4e25-898f-875e0ed569ad
+A-UBFF-E-0003-toktok,47.913968,106.8934391,"БГД, 2-р хороо, 65-1-р байр 65-1-R Bair",toktok,JxM1wXkBEqB__v5RbdgE
+A-UBFF-E-0003-osm,47.9137081,106.8932658,,osm,node/2321950637
+A-UBFF-E-0003-overture,47.913613,106.893226,,overture,b6f214d0-bb3d-4508-9ef4-c937dd74f259
+A-UBFF-E-0004-toktok,47.9197647,106.9157052,"ЧД, 1-р хороо, Хас банк",toktok,iBM3wXkBEqB__v5RDdhA
+A-UBFF-E-0004-osm,47.9191331,106.9157268,,osm,node/2293321275
+A-UBFF-E-0004-overture,47.9192026,106.9157322,Чингэлтэй дүүрэг 2-р хороо,overture,6dcc71c7-ff9b-4237-8c07-76ef0b86b926
+A-UBFF-E-0005-toktok,47.9203321,106.9066234,"ЧД, 1-р хороо, Броудвэй Тэди Салбар Broadway Tedy Salbar",toktok,NhM1wXkBEqB__v5RrNgG
+A-UBFF-E-0005-osm,47.9200951,106.9067117,,osm,node/2321808641
+A-UBFF-E-0005-overture,47.920159,106.90616,Урт Цагаан,overture,ba890ed7-a74e-4ed2-9f34-6b233a252212
+A-UBFF-E-0006-toktok,47.9215642,106.9063832,"ЧД, 1-р хороо, Бэрлин Бургер Төв Berlin Burger Tuv",toktok,bphweHwBF1u4GSiA6Hnb
+A-UBFF-E-0006-osm,47.9217771,106.9065423,,osm,node/4677282500
+A-UBFF-E-0006-overture,47.9215963,106.9063979,"Улаанбаатар хот, Чингэлтэй дүүрэг дөрөвдүгээр хороо, Чингэлтэй дүүрэг автобусны буудал чанх урд байрлалтай.",overture,638c45ac-4e7f-47f9-9bb7-0c63c5c4f336
+A-UBFF-E-0007-toktok,47.922416,106.904446,"ЧД, 5-р хороо, Викториа Төв Victory Center",toktok,qM-p_Z0B_DFcVpKa9_C-
+A-UBFF-E-0007-osm,47.9234992,106.9017306,,osm,node/4420347265
+A-UBFF-E-0007-overture,47.923371,106.9016636,,overture,1e391873-8897-433b-a30f-ea5b2fddeb65
+A-UBFF-E-0008-toktok,47.9223099,106.9096112,"ЧД, 4-р хороо, Хүнсний нэгдүгээр дэлгүүр",toktok,9kGriXoBCp9seQZHO0yJ
+A-UBFF-E-0008-osm,47.9223585,106.9091851,,osm,node/2321491014
+A-UBFF-E-0008-osm,47.9223527,106.9093632,,osm,node/2520777873
+A-UBFF-E-0008-overture,47.922095,106.909335,,overture,b9414249-ba05-4d42-a904-de57f218c130
+A-UBFF-E-0009-toktok,47.8865931,106.9111562,"ХУД, 11-р хороо, Будда Вэста 804-р байр Budda vista 804-r bair",toktok,tkF0VnoBCp9seQZH2jCR
+A-UBFF-E-0009-osm,47.8863958,106.9115019,,osm,node/3279726202
+A-UBFF-E-0009-overture,47.8861976,106.9111965,Buddha Vista,overture,e459febd-56cf-4743-895c-865724be5717
+A-UBFF-E-0010-toktok,47.9044186,106.9111776,"ХУД, 1-р хороо, Висдом паб караоке Wisdom pub karaoke",toktok,3cBmS5kBUuAMVmgQqSmt
+A-UBFF-E-0010-osm,47.905154,106.9114329,,osm,node/4559957690
+A-UBFF-E-0010-overture,47.9049185,106.9118999,Chinggis avenue,overture,4da5e0a0-693f-41cf-a90c-3f83fb713d56
+A-UBFF-E-0011-toktok,47.9181109,106.9201684,"СБД, 8-р хороо, Централ Тауэр Central Tower",toktok,ZZR-4nsB6O6jHfuWSw6U
+A-UBFF-E-0011-osm,47.9179831,106.91966,,osm,node/6066771481
+A-UBFF-E-0011-overture,47.9179257,106.9197442,"Sukhbaatar St SBD-8, Central Tower 3rd floor 2",overture,e3f8f093-2ee9-4100-9a18-e60939c611bd
+A-UBFF-E-0012-toktok,47.9149039,106.9199538,"СБД, 1-р хороо, Центриум оффис Centrium office",toktok,kBM3wXkBEqB__v5RK9i-
+A-UBFF-E-0012-osm,47.9150923,106.9200291,,osm,node/5733425521
+A-UBFF-E-0012-osm,47.9150563,106.9197763,,osm,node/5742726121
+A-UBFF-E-0012-overture,47.9149576,106.920089,"Olympic Street 12-1 DB Office Building, Olympic Street, 1 khoroo, Sukhbaatar district",overture,7b1f82ba-b1fb-46fa-b87e-35ea9e8c5df0
+A-UBFF-E-0013-toktok,47.916138,106.916325,"СБД, 1-р хороо, Арт галерей монголын урчуудын эвлэл Art gallery mongoliin urchuudiin evlel",toktok,DHW3hJ0BA6_Zux_hMUh-
+A-UBFF-E-0013-osm,47.9159669,106.9163161,,osm,node/4310331989
+A-UBFF-E-0013-overture,47.916287,106.916498,Chinggis Avenue 1,overture,87dd3244-0e2f-4fa7-94a7-ae232bce4650
+A-UBFF-E-0014-toktok,47.918417,106.92505,"СБД, 8-р хороо, Макс Худалдааны Төв Maks Hudaldaanii Tuv",toktok,DJRueHwB6O6jHfuWxT1O
+A-UBFF-E-0014-osm,47.9183163,106.9251441,,osm,node/2280812914
+A-UBFF-E-0014-overture,47.9182691,106.9250715,"Улаанбаатар хот, Сүхбаатар дүүргийн 8-р хороо, Энх Тайвны Өргөн Чөлөөгийн 56-р байр буюу Монгол Улсын Багшийн их сургуулийн автобусны буудлын чанх ард байрлалтай.",overture,d80540d0-2c49-4881-b918-d81c675289af
+A-UBFF-E-0015-toktok,47.9147123,106.9071791,"СБД, 4-р хороо, 47-р байр, 47-r Bair",toktok,xTj51J4BsEVY-4DJoe9P
+A-UBFF-E-0015-osm,47.9142151,106.9064219,,osm,node/3900962218
+A-UBFF-E-0015-overture,47.9141567,106.9063513,"Apartment, #21",overture,7fbf86b5-4cff-4619-bc10-8d2ecd8dc28a
+A-UBFF-E-0016-toktok,47.9137677,106.9212412,"СБД, 1-р хороо, Шангри-Ла оффис",toktok,HhQ6WHoBEqB__v5RYhag
+A-UBFF-E-0016-osm,47.9135269,106.921248,,osm,node/6066772586
+A-UBFF-E-0016-overture,47.9138831,106.921554,"3rd floor, Shangri-la Mall",overture,fd9dd1b1-dbca-4e06-bd82-ff5d3dbc07e5
+A-UBFF-E-0017-toktok,47.9150765,106.9197393,"СБД, 1-р хороо, Центриум оффис Centrium office",toktok,AhM0wXkBEqB__v5RwtjV
+A-UBFF-E-0017-osm,47.91502,106.9196788,,osm,node/5248484023
+A-UBFF-E-0017-overture,47.9149812,106.9197856,Olympic Street Centrum tower #102,overture,712a52c4-5616-49e7-ad09-cd54c6b3b9c2
+A-UBFF-E-0018-toktok,47.9142999,106.907208,"СБД, 2-р хороо, Гюсто ресторан Guesto restorant",toktok,6t6e3IUBJKAT7wMW8KGr
+A-UBFF-E-0018-osm,47.9142551,106.9071891,,osm,node/3900872956
+A-UBFF-E-0018-overture,47.91427,106.9070743,Fountain Street,overture,7d732f39-b48a-4bfe-9400-5efe74f2f95e
+A-UBFF-E-0019-toktok,47.9151915,106.9070792,"СБД, 4-р хороо, В-пойнт супермаркет",toktok,00A1wXkBCp9seQZHCugf
+A-UBFF-E-0019-osm,47.9152255,106.9070546,,osm,node/3674735926
+A-UBFF-E-0019-overture,47.9152112,106.9070804,"O'Cha Green Tea & Book Cafe, Хичээнгүй Сайд Цэрэндоржийн Гудамж 44-10",overture,29cf2ced-0ca6-4264-ada3-409d6634dce3
+A-UBFF-E-0020-toktok,47.9147026,106.9071436,"СБД, 4-р хороо, 47-р байр, 47-r Bair",toktok,QxM1wXkBEqB__v5R1dih
+A-UBFF-E-0020-osm,47.9147534,106.9071514,,osm,node/3674772625
+A-UBFF-E-0020-overture,47.9150693,106.9070698,СБД 4-р хороо УИД-ийн зүүн урд талд,overture,09b71151-62f4-42ea-bfbc-09b3d68aa18c
+A-UBFF-E-0021-toktok,47.925804,106.9161129,"СБД, Бага тойруу, Хүүхдийн Урлан бүтээх төвийн замын урд талд",toktok,5G-GXI8Bx93-1bHIOKWJ
+A-UBFF-E-0021-osm,47.9257474,106.9153742,,osm,node/2520523187
+A-UBFF-E-0021-overture,47.9257817,106.9159982,"Хүүхдийн урлан бүтээх төв, Metro mall-н урд, Бага тойруу",overture,5cf1745d-0dc2-45f0-a14c-e19deef8fe41
+A-UBFF-E-0022-toktok,47.9187149,106.9208121,"СБД, Амарын гудамж, Соёлын төв өргөөний ард",toktok,um-RXI8Bx93-1bHIFKhy
+A-UBFF-E-0022-osm,47.9203026,106.9217288,,osm,way/244790560
+A-UBFF-E-0022-overture,47.9202172,106.9216901,"Хүүхдийн урлан бүтээх төв, Metro mall-н урд, Бага тойруу, Ulaanbaatarc",overture,ebe5520f-a6e9-4e9e-89e7-9560faa8b6cb
+A-UBFF-E-0023-toktok,47.9276014,106.9171858,"СБД, 6-р хороо, Саяннекс Даатгал Synnex Daatgal",toktok,VRM2wXkBEqB__v5RJNgh
+A-UBFF-E-0023-osm,47.927572,106.917224,,osm,node/2522918668
+A-UBFF-E-0023-overture,47.9276344,106.9172121,,overture,8029d598-86f4-4dbc-bee5-0d69fea42b85
+A-UBFF-E-0024-toktok,47.9135952,106.9040537,"СБД, 4-р хороо, Хаан банк төв салбар Khaan Bank Tuv Salbar",toktok,57cXSoYBxD6gZGjevU7C
+A-UBFF-E-0024-osm,47.9135911,106.9042093,,osm,node/4029445095
+A-UBFF-E-0024-overture,47.9138467,106.9041186,Seoul St,overture,9c5ec7e9-5c80-49e8-a8a7-f52712d0cd7e
+A-UBFF-E-0025-toktok,47.9260916,106.9191384,"СБД, 6-р хороо, Хатан Сүйх Импекс ХХК Khatan Suih Impex Hhk",toktok,pWhjC4YB5J17nd4S9bMi
+A-UBFF-E-0025-osm,47.9261111,106.9191166,,osm,node/2511182241
+A-UBFF-E-0025-overture,47.9261091,106.9192516,Бага тойрог,overture,ee844109-c542-4ad0-9e6d-7634e16bc4c1
+A-UBFF-E-0026-toktok,47.9167159,106.919868,"СБД, 1-р хороо, Олимпийн гудамж, Гадаад явдлын яамны баруун талд",toktok,jBM3wXkBEqB__v5RHdhv
+A-UBFF-E-0026-osm,47.9166139,106.9199054,,osm,node/13089216342
+A-UBFF-E-0026-overture,47.9164919,106.9199817,Olympic Street 3,overture,404b355d-e5c3-4c40-b157-18b5e8a39a06
+A-UBFF-E-0027-toktok,47.922163,106.921695,"СБД, 8-р хороо, Унгар Элчин Embassy of Hungary",toktok,kRM3wXkBEqB__v5RLdiX
+A-UBFF-E-0027-osm,47.9222642,106.9218761,,osm,node/4299257493
+A-UBFF-E-0027-overture,47.9220493,106.9217351,"J.Sambuu Street 32, Khoroo 8, Bluemon center, Ulaanbaatar 14200 Улаанбаатар",overture,fb97b45a-2dc2-4e39-8256-8486e81b0e95
+A-UBFF-E-0028-toktok,47.9145731,106.9282794,"Шангриллагаас зүүн тийш, 103 түргэн тусламжаас урагшаа Амарбаясгалан зочид буудлын замын урд",toktok,ArZ6CokBJKAT7wMWN-an
+A-UBFF-E-0028-toktok,47.9145012,106.9283223,"Шангриллагаас зүүн тийш, 103 түргэн тусламжаас урагшаа Амарбаясгалан зочид буудлын замын урд",toktok,OEA2wXkBCp9seQZH2elF
+A-UBFF-E-0028-osm,47.9145066,106.9283245,,osm,way/198673992
+A-UBFF-E-0028-overture,47.9145012,106.9277859,Г.Чагдаржав гудамж,overture,4a589c1d-4dd9-45ea-b516-bfe62dc2c186
+A-UBFF-E-0029-toktok,47.9151501,106.9071197,"СБД, 4-р хороо, В-пойнт супермаркет",toktok,VhM2wXkBEqB__v5RJtie
+A-UBFF-E-0029-osm,47.9153116,106.9070378,,osm,node/11066214806
+A-UBFF-E-0029-overture,47.9153575,106.9069774,Сүхбаатар дүүрэг 4-хороо 1-р мянгат 45-1,overture,49165772-6046-49c0-b0a1-fde3a1727a65
+A-UBFF-E-0030-toktok,47.9139259,106.9087529,"СБД, 2-р хороо, Сант асар зочид буудал Sant asar hotel",toktok,294n9osB3zyYcZ-AFO5e
+A-UBFF-E-0030-osm,47.9140565,106.9088208,,osm,node/3886158498
+A-UBFF-E-0030-overture,47.9141169,106.9086961,Seoul St Sant Asar Hotel & Plaza,overture,6da1e268-3b85-4b6f-b43b-147d2e5b9a56
+A-UBFF-E-0031-toktok,47.9142855,106.9071865,"СБД, 2-р хороо, Гюсто ресторан Guesto restorant",toktok,rxwTI50BYQd4S7LSRHOr
+A-UBFF-E-0031-osm,47.9143231,106.9071769,,osm,node/3900873145
+A-UBFF-E-0031-overture,47.9143419,106.9067436,Их дэлгүүрээс цирк орох замд. Цэнддоржийн хөшөөний зүүн талд,overture,10f6abda-d265-4fd8-8b95-3d931463b92b
+A-UBFF-E-0032-toktok,47.910402,106.9168636,"СБД, 1-р хороо, Хүүхдийн парк дотор Сөүл ресторан",toktok,coveUaEB6gLLnW059bRP
+A-UBFF-E-0032-osm,47.9104524,106.9169712,,osm,way/161161961
+A-UBFF-E-0032-overture,47.9104443,106.9170373,14/1,overture,1b882e2e-1131-4339-864e-36ff4d8e51e1
+A-UBFF-E-0033-toktok,47.912574,106.9236016,"СБД, 1-р хороо, Олимп ресиденси Olimp residence",toktok,wfHzkZsBYQd4S7LSc4cB
+A-UBFF-E-0033-osm,47.9127919,106.9230963,,osm,node/7494632585
+A-UBFF-E-0033-overture,47.9126692,106.9233144,,overture,ea0114f1-7892-4a6e-bff6-1bc2adad1345
+A-UBFF-E-0034-toktok,47.9144005,106.9075942,"СБД, 4-р хороо, Эрдэм цэнтр",toktok,ZhM2wXkBEqB__v5RjNij
+A-UBFF-E-0034-osm,47.9140842,106.9075638,,osm,node/3900947956
+A-UBFF-E-0034-overture,47.9141285,106.9075378,Seoul St,overture,fe2b32e0-ce2d-4df3-ac48-63a7b197eb66
+A-UBFF-E-0181-toktok,47.9206994,106.9118857,"ЧД, Бага тойруу, Улаанбаатар банкны урд",toktok,bm-gXI8Bx93-1bHItK1E
+A-UBFF-E-0181-osm,47.9210063,106.9115869,,osm,node/2532391368
+A-UBFF-E-0182-toktok,47.8865931,106.9111347,"ХУД, 11-р хороо, Будда Вэста 802-р байр Budda vista 802-r bair",toktok,8SE7S4oBJKAT7wMWRA1c
+A-UBFF-E-0182-osm,47.8870029,106.9114722,,osm,node/3279726204
+A-UBFF-E-0183-toktok,47.9131637,106.9044185,"СБД, 3-р хороо, Zu club Зү клуб",toktok,D5WUP5QBeB4sjJbmcTFn
+A-UBFF-E-0183-osm,47.9130948,106.9038536,,osm,node/12824972701
+A-UBFF-E-0184-toktok,47.9187581,106.9227648,"СБД, 8-р хороо, Улаанбаатар Зочид Буудал Ulaanbaatar Zochid Buudal",toktok,pmL2LpMBeB4sjJbm13vV
+A-UBFF-E-0184-osm,47.9187463,106.9223053,,osm,node/3617059620
+A-UBFF-E-0185-toktok,47.914914,106.871988,"БГД, 6-р хороо, Сумбэр мөнх хайрхан",toktok,dUx72ooBJKAT7wMW1jN2
+A-UBFF-E-0185-overture,47.915063,106.8729374,"Улаанбаатар хот, Баянгол дүүрэг, Имарт худалдааны төв 3-р давхарт",overture,f7e80912-f61f-421f-99b8-e7305f3fd8f9
+A-UBFF-E-0186-toktok,47.9185502,106.8797902,"БГД, 19-р хороо, Ананд дент шүдний эмнэлэг Medcare emneleg",toktok,4mNtOZ4BTCLWQ1dlzz2e
+A-UBFF-E-0186-overture,47.9189947,106.8795377,"3,4 khoroolol",overture,d4ae0892-bf09-4dc8-9ebf-7f89c562f481
+A-UBFF-E-0187-toktok,47.9149075,106.8769178,"БГД, 2-р хороо, MK Supermarket",toktok,lhM3wXkBEqB__v5RPdiB
+A-UBFF-E-0187-overture,47.9150999,106.8768673,Байр 34,overture,b46066ef-9bc3-4e14-b9d7-cf0c2cf0cc0f
+A-UBFF-E-0188-toktok,47.9153066,106.8918014,"БГД, 16-р хороо, MAXMALL худалдааны төв",toktok,nqY5kIIBG5z4uQJp9Xo-
+A-UBFF-E-0188-overture,47.9153768,106.891671,Amarsanaa Rd,overture,3e144867-9c37-4e9a-a258-98717a8df772
+A-UBFF-E-0189-toktok,47.9054687,106.906178,"Хараагүйчүүдийн зам дагуу, Unisteel төв 10 давхарт",toktok,bXujuZMBeB4sjJbmUgXR
+A-UBFF-E-0189-overture,47.9053912,106.9061401,"Нарны хороолол, Хан-Уул дүүрэг Улаанбаатар Нийслэл",overture,4e75e125-310f-419f-8bf1-12f333d76120
+A-UBFF-E-0190-toktok,47.9142855,106.8800426,"БГД, 4-р хороо, 04-р байр 4-r bair",toktok,O0A2wXkBCp9seQZH4-le
+A-UBFF-E-0190-overture,47.914406,106.880054,Peace Avenue 2-р давхар,overture,96c7ea37-6fbe-4fec-b6c8-5ee3f05ea181
+A-UBFF-E-0191-toktok,47.913063,106.8844843,"БГД, 1-р хороо, Богд Ар хороолол 9а байр Bogd Ar horoolol 9a bair",toktok,bxM2wXkBEqB__v5Ro9jI
+A-UBFF-E-0191-overture,47.912976,106.884278,Bogd-Ar khoroolol,overture,e1421e68-81d0-4bfd-9dfa-851b50f2836c
+A-UBFF-E-0192-toktok,47.9097697,106.8878551,"БГД, 1-р хороо, Премиут Улаанбаатар 136Б байр",toktok,Dq-GpYwBcnbnbMxCEDmc
+A-UBFF-E-0192-overture,47.9098199,106.8882871,"Чингэлтэй дүүрэг 5-р хороо, Их тойруугын гудамж 1",overture,0977a18f-4220-412b-a02b-348d1019c4b5
+A-UBFF-E-0193-toktok,47.9247873,106.9021694,"ЧД, 5-р хороо, Баянбогд Плаза Bayanbogd Plaza",toktok,u1FwHpIBhw9vDQ77dlCj
+A-UBFF-E-0193-overture,47.9247987,106.9023828,chingeltei 5khoroo,overture,a21a0aee-f7ca-448b-85ad-2c0b01e14397
+A-UBFF-E-0194-toktok,47.9266221,106.9114036,"ЧД, 6-р хороо, Сан апартмент байр",toktok,rBLSRpIBk0FBqSu56-y-
+A-UBFF-E-0194-overture,47.926149,106.913421,Бага тойруу ЧД,overture,574607c8-f8a4-4de8-9080-175d9110e66c
+A-UBFF-E-0195-toktok,47.9189162,106.9150829,"ЧД, 1-р хороо, Хотын захиргааны байр",toktok,Pg0KJ5IBk0FBqSu5A-CB
+A-UBFF-E-0195-overture,47.9189397,106.915,"WW98+G34 Jigjidjav St, Ulaanbaatar 15160",overture,d366ac4f-48a0-4614-83b9-dd14369927ce
+A-UBFF-E-0196-toktok,47.9222072,106.9015067,"ЧД, 5-р хороо, Корсан эмнэлэг Korsan clinic",toktok,vqoc_JoBdBezAQdLWhd2
+A-UBFF-E-0196-overture,47.9217975,106.9004858,"Ikh Toiruu-1, Narny titem, Chingeltei district",overture,f5c3e330-0939-4826-80f8-30e1d5ec62a3
+A-UBFF-E-0197-toktok,47.9257681,106.8962163,"ЧД, 8-р хороо, Кентавр зочид буудал",toktok,XRSfUIcBxD6gZGjeRsIZ
+A-UBFF-E-0197-overture,47.9259207,106.89608,,overture,6081a03c-edfb-4df9-be3c-660887484398
+A-UBFF-E-0198-toktok,47.9224393,106.9098687,"ЧД, 4-р хороо, 12-р байр 12-r bair",toktok,-MmomZkBUuAMVmgQtJww
+A-UBFF-E-0198-overture,47.9225522,106.9098087,Хүнсний 1р дэлгүүр,overture,081db3ef-249f-4ad7-9863-29fec99721c3
+A-UBFF-E-0199-toktok,47.9168885,106.9115639,"ЧД, 1-р хороо, Ариг банк",toktok,GtyYLpoBUuAMVmgQ1OLL
+A-UBFF-E-0199-overture,47.9171964,106.9115853,"Ард Кино театрын урд, Цэцэг төвийн эсрэг талд",overture,29bcf772-3784-419f-a972-71476e48458e
+A-UBFF-E-0200-toktok,47.9196928,106.9143963,"ЧД, 1-р хороо, М100-р байр",toktok,TPpiPZ0BdBezAQdLpEtm
+A-UBFF-E-0200-overture,47.9198056,106.9141549,Tourist Street 1st khoroo 15160,overture,07c2bc9e-a037-4393-b6f1-9d9208b203d5
+A-UBFF-E-0201-toktok,47.9183541,106.9062983,"ЧД, 3-р хороо, Урт цагаан, 2р байр",toktok,_EA1wXkBCp9seQZHsujP
+A-UBFF-E-0201-overture,47.9181609,106.9064073,Баруун Сэлбийн гудамж,overture,b0dfa026-7a68-44ca-a1a8-82f9aeeb5acc
+A-UBFF-E-0202-toktok,47.9237278,106.9006927,"ЧД, 5-р хороо, Best Төв Best Center",toktok,D_ok5JsBYQd4S7LSl4AS
+A-UBFF-E-0202-overture,47.9237577,106.90079,"Чингэлтэй дүүрэг, 5-р хороо, Бест центр 2 давхар",overture,a22e46a5-65e7-47ea-9723-5de820b11a86
+A-UBFF-E-0203-toktok,47.9242173,106.9008263,"ЧД, 5-р хороо, Ялалт плаза, Ylalt plaza",toktok,sK-FpYwBcnbnbMxCYjhD
+A-UBFF-E-0203-overture,47.9249212,106.9009551,Premium Palace,overture,2bdf52d7-c89d-433d-b68a-234fe248e89d
+A-UBFF-E-0204-toktok,47.921629,106.906821,"ЧД, 4-р хороо, Мэдээлэл Шуурхай Удирдлага Төв",toktok,xNumuZoBYQd4S7LSz9Kk
+A-UBFF-E-0204-overture,47.92188,106.906512,Chingeltei District Administration,overture,f56b6a60-405e-445f-a8a7-b37e4022900b
+A-UBFF-E-0205-toktok,47.897715,106.9090533,Гэгээнтэн,toktok,NkA2wXkBCp9seQZH0-nR
+A-UBFF-E-0205-overture,47.8972034,106.9086004,"Gegeenten Entertainment Center, 1st Floor",overture,465d6deb-9d31-4843-8dbd-13ce99835103
+A-UBFF-E-0206-toktok,47.8975279,106.9090962,"ХУД, 15-р хороо, Фидиэс таувер Fidies tower",toktok,AkA1wXkBCp9seQZHzOl6
+A-UBFF-E-0206-overture,47.8965042,106.908739,Zaisan St,overture,f7c67dac-29b5-4700-8070-c3d56c258af8
+A-UBFF-E-0207-toktok,47.895311,106.93368,"ХУД, 15-р хороо, Люкс Хаус 3",toktok,GOikiIoBxD6gZGjesfxR
+A-UBFF-E-0207-overture,47.8947209,106.9328617,,overture,bdee70c4-0292-41af-ae7e-b2e3ae535895
+A-UBFF-E-0208-toktok,47.9026924,106.9093966,"ХУД, 1-р хороо, Better ресторан",toktok,Jx_1RYoBJKAT7wMWgjw5
+A-UBFF-E-0208-overture,47.9026235,106.909409,Peace Bridge,overture,30b46267-1ed9-4333-a723-e4bb5a2d088f
+A-UBFF-E-0209-toktok,47.8693839,106.821683,"ХУД, 5-р хороо, Титан барилгын худалдааны төв",toktok,stS3JpwBdBezAQdLChi_
+A-UBFF-E-0209-overture,47.8696294,106.822579,"Хан-уул дүүрэг, Яармаг, 5-р хороо Titan Center-ын 2 давхарт /нисэх явах зам дагуу/",overture,e74bb0ef-3c1e-4de5-8907-de732291b64a
+A-UBFF-E-0210-toktok,47.8924349,106.9082809,"ХУД, 15-р хороо, Б2-12 байр B2-12 bair",toktok,oTITfpUBUuAMVmgQ98-B
+A-UBFF-E-0210-overture,47.8925043,106.9085035,Zaisan Street,overture,8bb6e0d0-bca1-43ad-8688-e9c900b27e62
+A-UBFF-E-0211-toktok,47.8877402,106.9096873,"ХУД, 16-р хороо, 305-р байр 305-R Bair",toktok,05h9eHwBF1u4GSiAR3nZ
+A-UBFF-E-0211-overture,47.8879744,106.9094986,"Улаанбаатар хот, ХУД 11-р хороо Зайсангын гудамж Миний дэлгүүр 1-р давхар",overture,5d508b75-3520-410e-85a1-4885f9a03478
+A-UBFF-E-0212-toktok,47.8740079,106.838007,"ХУД, 4-р хороо, Nomin Motors",toktok,6JspkZoBdBezAQdLCYDK
+A-UBFF-E-0212-overture,47.8740515,106.837864,"Улаанбаатар хот, Хан-Уул дүүрэг 4-р хороо Номин моторс яармаг салбар",overture,3890ba47-9aa6-4048-b8c6-3c1cd6cb9efe
+A-UBFF-E-0213-toktok,47.9038432,106.9107914,"ХУД, 1-р хороо, Esperanto Club",toktok,pVtB-50BTCLWQ1dl3XnR
+A-UBFF-E-0213-overture,47.903824,106.910673,khan-uul 1 khoroo shine-ugluu 23,overture,5519f288-c76b-4aec-b824-2b645d5baa97
+A-UBFF-E-0214-toktok,47.8784335,106.8510533,"ХУД, 4-р хороо, Хүннү молл Hunnu mall",toktok,BEA1wXkBCp9seQZH2el1
+A-UBFF-E-0214-overture,47.878465,106.851563,"Яармагийн зам, Hunnu mall B1",overture,4fac48cd-e325-44a5-ab12-87260607055e
+A-UBFF-E-0215-toktok,47.8986645,106.8953419,"ХУД, 20-р хороо, Голомт банк",toktok,uN6n3IUBJKAT7wMWtqNK
+A-UBFF-E-0215-overture,47.8987646,106.8949394,Fountain Street,overture,82acbc6e-6202-4c6c-862c-62d16298472f
+A-UBFF-E-0216-toktok,47.903872,106.9108558,"120 мянгат, Шинэ өглөө хотхон 23-р байр 1давхарт",toktok,87IYrosBMwgFWp0FEt0H
+A-UBFF-E-0216-overture,47.9038238,106.9111247,"Apartment, Шинэ Дөр Төрх Хотхон 98",overture,66ff106d-d670-4733-9073-e56a5adcb673
+A-UBFF-E-0217-toktok,47.9031411,106.909858,"ХУД, 1-р хороо, Хан гарден ресторан Khan garden restaurant",toktok,084s8Z0B_DFcVpKaLqvv
+A-UBFF-E-0217-overture,47.9031369,106.9100755,"ХУД, 1-р хороо, 120 мянгат, Цэцэрлэгт тоглоомын талбайн чанх хойно",overture,171ba079-541a-4bf2-acb1-e0c1409da311
+A-UBFF-E-0218-toktok,47.887255,106.9156194,"ХУД, 11-р хороо, Зайсан Скуар Zaisan Square",toktok,kxM3wXkBEqB__v5RMtiZ
+A-UBFF-E-0218-overture,47.887238,106.916287,"Zaisan Square Mall, Zaisan Street , 11th Khoroo",overture,68fab828-1acd-41d5-a33f-5ea94e60aaac
+A-UBFF-E-0219-toktok,47.8858152,106.9158006,"ХУД, 11-р хороо, Зайсан хилл комплекс Zaisan hill complex",toktok,VX-bGYUBgwmTPnMiu-37
+A-UBFF-E-0219-overture,47.885883,106.91585,,overture,81f7a299-5f50-41db-9a8e-227fa323d7af
+A-UBFF-E-0220-toktok,47.8902946,106.9297171,"ХУД, 17-р хороо, Ривэр Гардэн 317-р Байр River Garden 317-R Bair",toktok,y-iYiIoBxD6gZGjeffd9
+A-UBFF-E-0220-overture,47.8904101,106.929314,"River Street, River Garden, Khan-Uul district",overture,97d8bce1-a111-48c5-8283-81f2fdbfa6e8
+A-UBFF-E-0221-toktok,47.9022663,106.9110972,"ХУД, 1-р хороо, sura korean restaurant Сура солонгос хоолны газар",toktok,ghM2wXkBEqB__v5R9djh
+A-UBFF-E-0221-overture,47.9023505,106.9113138,"BlueMon Center, behind Urgoo Cinema 2 and in front of MUIS 2.",overture,891a18c1-3452-4042-b7b4-0ffa5dae2dcd
+A-UBFF-E-0222-toktok,47.88796,106.9052768,"ХУД, 11-р хороо, ХААИС хуучин захиргааны байр HAAIS huuchin zahirgaanii bair",toktok,IkA2wXkBCp9seQZHZ-kz
+A-UBFF-E-0222-overture,47.8884551,106.9050027,"11th Khoroo, Zaisan, Khan-Uul District",overture,2efd16a6-5ff9-4e40-8070-27c7339811f0
+A-UBFF-E-0223-toktok,47.9007504,106.9041181,"ХУД, 1-р хороо, 120-н 12-р байр",toktok,e6NSkZQBeB4sjJbmge72
+A-UBFF-E-0223-overture,47.9003246,106.9039849,"Apartment 1, #1",overture,df68a375-2187-41c9-b48c-ca5d45728794
+A-UBFF-E-0224-toktok,47.9033382,106.9119896,"ХУД, 15-р хороо, Наадам центр Naadam center",toktok,EBM1wXkBEqB__v5RDdiT
+A-UBFF-E-0224-overture,47.9032024,106.9124031,Naadam Center,overture,e5e16701-7959-4c02-bf14-35ea201a1ccf
+A-UBFF-E-0225-toktok,47.9147123,106.9071791,"СБД, 4-р хороо, 47-р байр, 47-r Bair",toktok,u1FZHpIBhw9vDQ7710wO
+A-UBFF-E-0225-overture,47.9146242,106.9072268,Seoul St Building,overture,b68c1fa4-e03c-472b-a7dd-7b65211023c9
+A-UBFF-E-0226-toktok,47.9213321,106.9194388,"СБД, 8-р хороо, Пума Импэриал Зочид буудал Puma Imperial Hotel",toktok,WRM2wXkBEqB__v5RM9ih
+A-UBFF-E-0226-overture,47.9212846,106.9193384,コルー 8、ウランバートル,overture,74f0a251-cb77-44de-8f20-beb770bd91f4
+A-UBFF-E-0227-toktok,47.914947,106.9256401,"СБД, 1-р хороо, Мика зочид буудал Mika hotel",toktok,17NM5ZgBUuAMVmgQkXlL
+A-UBFF-E-0227-overture,47.913408,106.92387,а\n,overture,611c6a43-b102-49b1-ba32-b596f009057a
+A-UBFF-E-0228-toktok,47.9129479,106.9202113,"СБД, 1-р хороо, Шангри Ла зочид буудал",toktok,GUA2wXkBCp9seQZHOelX
+A-UBFF-E-0228-overture,47.9128653,106.921252,"СХД, 38-р хороо, Хүнсчидийн гудамж, 107",overture,0bbc46ff-ca8f-4413-a9f4-b8af3d9a7a52
+A-UBFF-E-0229-toktok,47.9234746,106.9181085,"СБД, 6-р хороо, этүгэн зочид буудал Etugen hotel",toktok,gRM2wXkBEqB__v5R8diW
+A-UBFF-E-0229-overture,47.9233548,106.9180387,"СБД, 6-р хороо, Бага Тойруу, МУИС 4-р байрны эсрэг талд",overture,5fb3694a-60fb-4364-87f9-975f68322393
+A-UBFF-E-0230-toktok,47.9158962,106.9198894,"СБД, 1-р хороо, Ая Си Си таувер ICC tower",toktok,Q0A3wXkBCp9seQZHB-kL
+A-UBFF-E-0230-overture,47.9164624,106.9186901,Peace Ave,overture,0f00a503-a308-445b-8805-15cdaf50e610
+A-UBFF-E-0231-toktok,47.9135376,106.915555,"СБД, 1-р хороо, Централ парк Central Park office",toktok,Yhm7BJ0BYQd4S7LSxUeq
+A-UBFF-E-0231-overture,47.9133664,106.9157806,Central Park 5 FL,overture,82483ec2-b1c1-4a1b-aa33-ae585bc2028a
+A-UBFF-E-0232-toktok,47.9137246,106.921649,"СБД, 1-р хороо, Мобиком Шангри Ла Mobicom Shangri-la",toktok,lBM3wXkBEqB__v5RNNiU
+A-UBFF-E-0232-overture,47.9138864,106.921715,"Olympic Street, Unit 401b, 4 th floor Shangri-la Mall",overture,351869e5-8718-4a49-a520-b48a21403657
+A-UBFF-E-0233-toktok,47.9098413,106.8958139,"СБД, 5-р хороо, Time Out Restaurant Pub",toktok,xoC_DIQBJKAT7wMWB5bS
+A-UBFF-E-0233-overture,47.9098243,106.895732,"Undesnii khuuliin gudamj 7-1, P.O-28",overture,9475055c-65a3-4e54-bcc8-b1b67b306760
+A-UBFF-E-0234-toktok,47.9212746,106.9217348,"СБД, 8-р хороо, 8-р хорооны байр",toktok,10GZinoBCp9seQZHIk3F
+A-UBFF-E-0234-overture,47.9210408,106.9219856,"IT Park-ын баруун талд, Нарлаг зочид буудлын 1 давхарт",overture,aef2e435-20f5-4f03-b996-c8cf38855b7b
+A-UBFF-E-0235-toktok,47.9158387,106.9192243,"СБД, 1-р хороо, Мэрү оффис Meru office",toktok,oYZ8ZogBJKAT7wMWp-Jo
+A-UBFF-E-0235-overture,47.9159373,106.9189128,С.Жамъян Гүнгийн Гудамж,overture,0342db97-9e1b-4b1f-84db-7fbc6c298c89
+A-UBFF-E-1621-toktok,47.9197865,106.8911837,"БГД, 16-р хороо, FULL hotel",toktok,lt7UkZ4B_DFcVpKa6_kp
+A-UBFF-E-1622-toktok,47.9197865,106.8911837,"БГД, 16-р хороо, FULL hotel",toktok,fW3XkZ4BTCLWQ1dlV_gY
+A-UBFF-E-1623-toktok,47.9223961,106.8749142,"БГД, 8-р хороо, REMAX Plus in Mongolia",toktok,olFTHpIBhw9vDQ77s0sE
+A-UBFF-E-1624-toktok,47.9183697,106.8837118,"БГД, 33-р хороо, Гранд Хилл Grand hill",toktok,gzJBVZEBhw9vDQ77vXld
+A-UBFF-E-1625-toktok,47.9148089,106.8709196,"БГД, 6-р хороо, 113-р байр",toktok,iCetX4oBJKAT7wMWeZiT
+A-UBFF-E-1626-toktok,47.9130669,106.8922244,"БГД, 3-р хороо, Даян зочид буудал Dane hotel",toktok,SUuQGIQBgwmTPnMiGmP6
+A-UBFF-E-1627-toktok,47.922691,106.884062,"БГД, 18-р хороо, Гурван Билэг Их Дэлгүүр Gurvan Bileg Ikh Delguur",toktok,QEA2wXkBCp9seQZH_OnJ
+A-UBFF-E-1628-toktok,47.923084,106.876227,"БГД, 14-р хороо, Номин их дэлгүүр Nomin ih delguur",toktok,qiDPpo0B_JixO3Cz6cV2
+A-UBFF-E-1629-toktok,47.9151619,106.872751,"БГД, 6-р хороо, Mom's Touch Баянгол Имарт",toktok,HjqheI4BcnbnbMxCIdPn
+A-UBFF-E-1630-toktok,47.9155798,106.8746138,"БГД, 6-р хороо, 47-2 байр 47-2 Bair",toktok,Z00rip0BTCLWQ1dlYlOM
+A-UBFF-E-1631-toktok,47.9142999,106.8668675,"БГД, 5-р хороо, Олд Чех Old Czech",toktok,bBM2wXkBEqB__v5RnNjX
+A-UBFF-E-1632-toktok,47.9185855,106.8888616,"БГД, 17-р хороо, Шаму Ресторан Shamu Restaurant",toktok,qEA0wXkBCp9seQZHYuhQ
+A-UBFF-E-1634-toktok,47.9253829,106.8761365,"БГД, 22-р хороо, Гэгээ зочид буудал Gegee hotel",toktok,Fj5E0ZUBUuAMVmgQZHWL
+A-UBFF-E-1636-toktok,47.922578,106.8860044,"БГД, 18-р хороо, Номуун хотхон",toktok,dtgou4UBJKAT7wMWO0J8
+A-UBFF-E-1637-toktok,47.923476,106.88874,"БГД, 15-р хороо, Макс супермаркет Maks supermarket",toktok,99kin5oBYQd4S7LStgvr
+A-UBFF-E-1638-toktok,47.9206269,106.8902772,"БГД, 17-р хороо, Калифорниа Фитнесс Төв",toktok,cBvpgo4BeVchUU2HKMrU
+A-UBFF-E-1639-toktok,47.9184847,106.8797417,"БГД, 19-р хороо, Оймон төв, 101 тоот",toktok,S1b1tZ8BsEVY-4DJC9dZ
+A-UBFF-E-1640-toktok,47.9149614,106.8719959,"БГД, 6-р хороо, Сумбэр мөнх хайрхан ххк Sumber Munkh Khairhan Hhk",toktok,CvY9I50BdBezAQdLVP_u
+A-UBFF-E-1641-toktok,47.9142241,106.8651574,"БГД, 5-р хороо, Хөх хот ресторан Huh Hot Restaurant",toktok,G2gjaJ4BTCLWQ1dlm9UI
+A-UBFF-E-1642-toktok,47.9223818,106.9113064,"ЧД, 4-р хороо, Зоос Гоёл Төв Zoos Goyol Tuv",toktok,GUT0_pUBUuAMVmgQy43X
+A-UBFF-E-1643-toktok,47.9170611,106.9072509,"ЧД, 1-р хороо, Гандирс зочид буудал Gandirs hotel",toktok,7P9FDZwBYQd4S7LSEAL2
+A-UBFF-E-1644-toktok,47.9247873,106.9021694,"ЧД, 5-р хороо, Баянбогд Плаза Bayanbogd Plaza",toktok,7kaW1JEBhw9vDQ77zEFz
+A-UBFF-E-1645-toktok,47.922238,106.9024014,"ЧД, 5-р хороо, Сэрүүн Сервис Seruun Service",toktok,3gml-ZQBVsTh4ppnssDw
+A-UBFF-E-1646-toktok,47.9199947,106.9128728,"ЧД, 1-р хороо, Төв голомт банк",toktok,HqBhXpgBUuAMVmgQQKH2
+A-UBFF-E-1647-toktok,47.9221805,106.9015431,"ЧД, 5-р хороо, Корсан эмнэлэг Korsan clinic",toktok,fn7l-5YBYQd4S7LS-Til
+A-UBFF-E-1648-toktok,47.9231766,106.9048737,"ЧД, 4-р хороо, амжилтком amjiltcom",toktok,PLeZGYUBJKAT7wMW5MBY
+A-UBFF-E-1649-toktok,47.9227723,106.9046993,"ЧД, 5-р хороо, Тэнгис Кино театр Tengis Cinema",toktok,oHabC5cBUuAMVmgQoftn
+A-UBFF-E-1650-toktok,47.916908,106.906276,"ЧД, 3-р хороо, Улсын Их Дэлгүүр Ulsiin Ikh Delguur",toktok,CGbtrJIBhw9vDQ77BGTT
+A-UBFF-E-1651-toktok,47.9162845,106.9025517,"ЧД, 3-р хороо, 17-р байр 17-r bair",toktok,CNQAeJoBYQd4S7LS2__K
+A-UBFF-E-1652-toktok,47.91629,106.902639,"ЧД, 3-р хороо, 17-р байр 17-r bair",toktok,S8xb4p0B_DFcVpKanv78
+A-UBFF-E-1653-toktok,47.918643,106.9111562,"ЧД, 1-р хороо, Grandville restaurant",toktok,LdujJJoBUuAMVmgQ7qiE
+A-UBFF-E-1654-toktok,47.9238485,106.9005561,"ЧД, 5-р хороо, Best Төв Best Center",toktok,zjI2OJYBVsTh4ppnsoVW
+A-UBFF-E-1655-toktok,47.9197359,106.9146323,"ЧД, 4-р хороо, Тагнуулын ЕГ Tagnuul-N Eg",toktok,SqHOvoUBgwmTPnMidzGm
+A-UBFF-E-1656-toktok,47.9242173,106.9008263,"ЧД, 5-р хороо, Ялалт плаза, Ylalt plaza",toktok,eMGM7YwBcnbnbMxCPYvO
+A-UBFF-E-1657-toktok,47.921155,106.909832,"ЧД, 4-р хороо, Хийморь 4-7 Байр",toktok,iAJR_oYBxD6gZGje8Afj
+A-UBFF-E-1658-toktok,47.9169317,106.9115424,"ЧД, 1-р хороо, Ариг банк",toktok,IWc8uJIBhw9vDQ77Luoc
+A-UBFF-E-1661-toktok,47.8922623,106.9246101,"ХУД, 19-р хороо, Ривер плаза 512а River plaza 512a",toktok,KbqlcpsBdBezAQdLElus
+A-UBFF-E-1662-toktok,47.8720504,106.8318513,"ХУД, 4-р хороо, City Place center худалдааны төв",toktok,76yoC5sBdBezAQdLeBh1
+A-UBFF-E-1663-toktok,47.9006353,106.9183016,"ХУД, 15-р хороо, Хурд Хороолол 9-р Байр Hurd Horoolol 9-R Bair",toktok,ZINU45MBeB4sjJbmsVvG
+A-UBFF-E-1664-toktok,47.900398,106.917918,"ХУД, 15-р хороо, Рапид хороолол махны дэлгүүр",toktok,uINU45MBeB4sjJbm6Vsn
+A-UBFF-E-1665-toktok,47.8653814,106.8094401,"ХУД, 6-р хороо, Номин Макро",toktok,QHUF_JYBUuAMVmgQrAhE
+A-UBFF-E-1666-toktok,47.8998282,106.896394,"Хан-Уул дүүрэг, 2-р хороо, 4-р байр",toktok,04Haop8BYsWylmi_TL5G
+A-UBFF-E-1669-toktok,47.8967079,106.9151634,"ХУД, 18-р хороо, Ореш супермаркет Oresh supermarket",toktok,mneTRp8BYsWylmi_ISqE
+A-UBFF-E-1670-toktok,47.8967079,106.9151634,"ХУД, 18-р хороо, Ореш супермаркет Oresh supermarket",toktok,-EeaRp8BsEVY-4DJ4kaE
+A-UBFF-E-1671-toktok,47.8864113,106.9194335,"ХУД, 11-р хороо, Seven star residence 3r block",toktok,SMk635sBdBezAQdL0qVS
+A-UBFF-E-1672-toktok,47.8933752,106.908269,"ХУД, 15-р хороо, 26-р байр 26r bair",toktok,LUA2wXkBCp9seQZHp-nw
+A-UBFF-E-1673-toktok,47.8933752,106.908269,"ХУД, 15-р хороо, 26-р байр 26r bair",toktok,3CKgT4oBJKAT7wMWjE1f
+A-UBFF-E-1674-toktok,47.8999017,106.9174862,"ХУД, 15-р хороо, Хурд Хороолол 23-р Байр Hurd Horoolol 23-R Bair",toktok,MWwFkpQBk0FBqSu5F64i
+A-UBFF-E-1675-toktok,47.9006929,106.9186449,"ХУД, 15-р хороо, Korean Restaurant Khurd",toktok,QhLsd40B_JixO3Cz4sPQ
+A-UBFF-E-1676-toktok,47.9006784,106.9184307,"Хурд хороолол, 8-9 байрны дундах үйлчилгээний төв",toktok,1MMRtpsBdBezAQdLQCUH
+A-UBFF-E-1677-toktok,47.899916,106.9175237,"ХУД, 15-р хороо, Хурд Хороолол 23-р Байр Hurd Horoolol 23-R Bair",toktok,khJBwpwBYQd4S7LSRQqB
+A-UBFF-E-1678-toktok,47.893296,106.9091388,"ХУД, 17-р хороо, Зайсан-Оргил, ASTRA PLACE, 4-р давхар",toktok,dhM2wXkBEqB__v5Rvtgv
+A-UBFF-E-1679-toktok,47.8781889,106.8553877,"ХУД, 4-р хороо, Фүүд сити Food city",toktok,I9Q-J5wBdBezAQdLCDjs
+A-UBFF-E-1680-toktok,47.8783809,106.851146,"ХУД, 4-р хороо, Хүннү молл Hunnu mall",toktok,t2AgE48Bx93-1bHIyuId
+A-UBFF-E-1681-toktok,47.8863916,106.9193959,"ХУД, 11-р хороо, Seven star residence 3r block",toktok,dKj9lpgBUuAMVmgQXZVS
+A-UBFF-E-1682-toktok,47.8739632,106.8396987,"ХУД, 4-р хороо, Номин хайпер маркет",toktok,FEA2wXkBCp9seQZHIukB
+A-UBFF-E-1683-toktok,47.8780596,106.8553876,"ХУД, 24-р хороо, Яармаг, Food City Mall, 4-давхарт",toktok,XnSalZMBeB4sjJbmy-NE
+A-UBFF-E-1684-toktok,47.8781658,106.8554379,"ХУД, 4-р хороо, Фүүд сити Food city",toktok,rk8pmZ0BTCLWQ1dlxBak
+A-UBFF-E-1686-toktok,47.8934,106.908088,"ХУД, 15-р хороо, 26-р байр 26-r bair",toktok,OUA2wXkBCp9seQZH3emd
+A-UBFF-E-1687-toktok,47.8933752,106.908269,"ХУД, 15-р хороо, 26-р байр 26r bair",toktok,K5lbe4IBG5z4uQJpPMS7
+A-UBFF-E-1688-toktok,47.8702872,106.8302822,"ХУД, 23-р хороо, Сидар сити Cedar City Residence",toktok,oNbS24sB3zyYcZ-AcNSW
+A-UBFF-E-1689-toktok,47.9050659,106.9209194,"ХУД, 15-р хороо, Элит амины орон сууц 1-1",toktok,e5Q-53sB6O6jHfuW_RE2
+A-UBFF-E-1690-toktok,47.8653814,106.8094401,"ХУД, 6-р хороо, Номин Макро",toktok,wKjAq5gBYQd4S7LStaVO
+A-UBFF-E-1691-toktok,47.9001776,106.9101071,"ХУД, 15-р хороо, Стадион Оргил, REGIS Place 103 тоот",toktok,vYVTsqABsEVY-4DJDuhJ
+A-UBFF-E-1692-toktok,47.878622,106.8512419,ХУД 4-р хороо Хүннү молл худалдааны төв 2 давхарт,toktok,mUffFpYBUuAMVmgQPuif
+A-UBFF-E-1693-toktok,47.8881615,106.9045472,"ХУД, 22-р хороо, Алтанмед Эмнэлэг зайсан",toktok,e6_L9JgBYQd4S7LSndGE
+A-UBFF-E-1694-toktok,47.8715595,106.8295493,"ХУД, 5-р хороо, Аму авто угаалга",toktok,Q2A7IJ4BTCLWQ1dl0hDD
+A-UBFF-E-1695-toktok,47.8866938,106.9210482,"ХУД, 11-р хороо, Wooden авто угаалга",toktok,V0o5l4cBJKAT7wMW4nEv
+A-UBFF-E-1696-toktok,47.8866806,106.9211058,"ХУД, 11-р хороо, Wooden авто угаалга",toktok,ofrZ45sBYQd4S7LS1nVU
+A-UBFF-E-1697-toktok,47.8708918,106.8320847,"ХУД, 23-р хороо, UB Autocom-н 1-р давхарт",toktok,w4cyaogBJKAT7wMWELS_
+A-UBFF-E-1698-toktok,47.8985062,106.8954707,"ХУД, 20-р хороо, Han-uul tower",toktok,24dAaogBJKAT7wMWMrYl
+A-UBFF-E-1699-toktok,47.8744699,106.9080283,"ХУД, 11-р хороо, White Hill 100-2 apartment",toktok,zaqEpYwBKWoCltFEVIlO
+A-UBFF-E-1700-toktok,47.8783472,106.8512249,"ХУД, 4-р хороо, Хүннү молл Hunnu mall",toktok,BKE-vpoBdBezAQdLL6tl
+A-UBFF-E-1701-toktok,47.8976413,106.9090323,"ХУД, Гэгээнтэн цогцолбор 2-р давхарт",toktok,6nR8zaAB6gLLnW05sJKc
+A-UBFF-E-1702-toktok,47.8984115,106.9012675,"ХУД, 19-р хороо, Номин агуулах Nomin aguulah",toktok,REA3wXkBCp9seQZHCOm-
+A-UBFF-E-1703-toktok,47.8749219,106.851912,"ХУД, 4-р хороо, VIP residense showroom",toktok,JaHKu5oBdBezAQdL_G_M
+A-UBFF-E-1704-toktok,47.8685883,106.8374491,"ХУД, 23-р хороо, Наадамчдын гудамж, MCU Tower, 1 тоот",toktok,s19IOKAB6gLLnW05hdog
+A-UBFF-E-1705-toktok,47.8932463,106.9090204,"ХУД, 15-р хороо, Торомхон хаус",toktok,4nhW4ogBxD6gZGjeJOJU
+A-UBFF-E-1706-toktok,47.8685563,106.8189472,"ХУД, 6-р хороо, Horse Motors",toktok,7kP2xJEBhw9vDQ77XcLT
+A-UBFF-E-1707-toktok,47.9039871,106.9254684,"ХУД, 15, нархан хотхон 51 байр",toktok,6tuDzYUBJKAT7wMWWopv
+A-UBFF-E-1708-toktok,47.8582724,106.7849602,"ХУД, 25-р хороо, Баясах супер маркет Bayasah super market",toktok,uRqyjZUBVsTh4ppnev5j
+A-UBFF-E-1709-toktok,47.9089783,106.9132161,"СБД, 1-р хороо, Голомт капитал Golomt capital",toktok,h80YLpoBYQd4S7LSAg77
+A-UBFF-E-1710-toktok,47.9222865,106.9216517,"СБД, 8-р хороо, Prada chiken",toktok,am0hwpYBUuAMVmgQz2e8
+A-UBFF-E-1711-toktok,47.909931,106.9114512,"СБД, 1-р хороо, Хос жүрж 19а-р байр Khos jurj 19a-r bair",toktok,9BLTRpIBk0FBqSu5qOwR
+A-UBFF-E-1712-toktok,47.920455,106.921921,"СБД, 8-р хороо, Найян зочид буудал Nine hotel",toktok,lm-RW48Bx93-1bHIAGA2
+A-UBFF-E-1713-toktok,47.918831,106.917558,-,toktok,xGkMbZ4BTCLWQ1dlW2SL
+A-UBFF-E-1714-toktok,47.914935,106.925689,"СБД, 1-р хороо, Мика зочид буудал Mika hotel",toktok,GPuJ6ZsBYQd4S7LSDiWT
+A-UBFF-E-1715-toktok,47.922655,106.9262839,"СБД, 8-р хороо, 13-р Байр 13-R Bair",toktok,TUA3wXkBCp9seQZHL-lN
+A-UBFF-E-1716-toktok,47.9209439,106.9220351,"СБД, 8-р хороо, 8-р хорооны байр",toktok,PlsP950BTCLWQ1dlOQPn
+A-UBFF-E-1717-toktok,47.9212084,106.9218816,"СБД, 8-р хороо, 8-р хорооны байр",toktok,cGgvaJ4BTCLWQ1dlmdfP
+A-UBFF-E-1718-toktok,47.9231296,106.915555,"СБД, 6-р хороо, Пресс Студио Хэвлэлийн Газар Press Studio Hevleliin Gazar",toktok,ZL6nmJkBYQd4S7LS7bw8
+A-UBFF-E-1721-toktok,47.9346533,106.9167835,"СБД, 11-р хороо, Рашаан апартмент 710-р байр",toktok,m3wV7JYBYQd4S7LSBpN9
+A-UBFF-E-1722-toktok,47.9154896,106.9068175,"СБД, 4-р хороо, Монфа эмийн сан Monfa Emiin San",toktok,OJbWCaEBsEVY-4DJo51a
+A-UBFF-E-1723-toktok,47.9192042,106.9321843,"БЗД, 1-р хороо Хөдөө Аж Ахуйн Яамны ард талд",toktok,T0A3wXkBCp9seQZHO-nO
+A-UBFF-E-1724-toktok,47.92577,106.91554,"СБД, 6-р хороо, Салм паб баар, Salm Pub Bar",toktok,gmWfTZ4BTCLWQ1dlXZs9
+A-UBFF-E-1725-toktok,47.9080801,106.9287942,"ХУД, 15-р хороо, Соёлж худалдааны төв 1",toktok,pteUTZ4B_DFcVpKaO-9T
+A-UBFF-E-1727-toktok,47.9158873,106.9202698,"СБД, 1-р хороо, Ayud tower",toktok,9FG0rp0BTCLWQ1dlX_xR
+A-UBFF-E-1728-toktok,47.9294417,106.9144392,"СБД, 9-р хороо, 229-р байр 229-r bair",toktok,9tXwLJwBdBezAQdLiwic
+A-UBFF-E-1730-toktok,47.9139547,106.9100833,"СБД, 2-р хороо, rosewood kitchen+Enoteca",toktok,SKPtjJQBeB4sjJbmPT3U
+A-UBFF-E-1731-toktok,47.9133794,106.9082379,"СБД, 5-р хороо, симпл гарден simple garden",toktok,ryjj_pUBVsTh4ppnHcH7
+A-UBFF-E-1732-toktok,47.9162127,106.9169497,"СБД, 1-р хороо, Сити ресторан City restaurant",toktok,3nWLhZ0BA6_Zux_htmlX
+A-UBFF-E-1733-toktok,47.921621,106.922368,"СБД, 8-р хороо, Мэдээлэл Технологийн Үндэсний Парк Medeelel Tehnologiin Undesnii Park",toktok,F5ixEXwBF1u4GSiA5lIY
+A-UBFF-E-1734-toktok,47.9154935,106.9195247,"СБД, 1-р хороо, Олимп 50-р байр",toktok,u51fP5gBYQd4S7LSf65R
+A-UBFF-E-1735-toktok,47.918417,106.92505,"СБД, 8-р хороо, Макс Худалдааны Төв",toktok,ienAFYYBJKAT7wMW2w97
+A-UBFF-E-1736-toktok,47.910471,106.912591,"СБД, 1-р хороо, Виста оффис Vista office",toktok,1EhiZZ0BTCLWQ1dltOYo
+A-UBFF-E-1738-toktok,47.913893,106.908738,"СБД, 2-р хороо, Сант асар зочид буудал Sant asar hotel",toktok,z_lW35sBYQd4S7LS2vNI
+A-UBFF-E-1739-toktok,47.9151052,106.8964792,СБД 5-хороо 30-р байр 4 зам нарантуул зочид буудлын замын эсрэг талд,toktok,JecjMJsBYQd4S7LSZ-0B
+A-UBFF-E-1740-toktok,47.915109,106.896547,"СБД, 5-р хороо, 5000 шоп 5000 Shop",toktok,ErEkMJsBdBezAQdLqkDI
+A-UBFF-E-1741-toktok,47.9312964,106.9215417,"СБД, 10-р хороо, 19-р Байр 19-R Bair",toktok,jMVUdZkBUuAMVmgQZ2El
+A-UBFF-E-1742-toktok,47.912254,106.9283759,"СБД, 1-р хороо, 1 рэсидэнси 26б байр one residence 26b",toktok,z47I-p8BYsWylmi_TkrY
+A-UBFF-E-1743-toktok,47.9268288,106.9265487,"СБД, 7-р хороо, 5а-р байр 5a-r bair",toktok,nGqccp4BTCLWQ1dlCAZL
+A-UBFF-E-0068-osm,47.919768,106.914154,,osm,node/3669998925
+A-UBFF-E-0068-overture,47.9197835,106.9146215,"M100 Building, Formal 22th Shoe`s store, 1st Khoroo Улаанбаатар",overture,5bcdad38-7c10-45c7-a28b-ecb55ee05897
+A-UBFF-E-0126-osm,47.9140924,106.9150208,,osm,node/3737565194
+A-UBFF-E-0126-overture,47.9141404,106.9150941,"Business Plaza, Chinggis Avenue 16",overture,99f10bd7-35d5-45a5-b921-70f412c0a29b
+A-UBFF-E-0149-osm,47.9226964,106.9306874,,osm,node/2879220390
+A-UBFF-E-0149-overture,47.922826,106.930265,"Бээжингийн Гудамж, Улаанбаатар",overture,ee539b2f-0505-4825-8ebe-b4a428cf610d
+A-UBFF-E-0083-osm,47.8986068,106.8959987,,osm,node/9832193961
+A-UBFF-E-0083-overture,47.8987098,106.896018,"Sharav St 1203, Khan Uul Tower, B.Sharav Street, Khan Uul District 3th Khoroo, Chingi",overture,14524dba-e39e-4e7f-9c9a-86042df89262
+A-UBFF-E-0084-osm,47.9026877,106.9128255,,osm,node/13920674369
+A-UBFF-E-0084-overture,47.9027258,106.9123641,Naadam Center,overture,30d30043-1802-4246-a110-b2b472b9c1c0
+A-UBFF-E-0043-osm,47.9233,106.8852703,,osm,node/3912905557
+A-UBFF-E-0043-overture,47.9232199,106.8851738,"Pizza Hut Khoroolol store Ard Ayush Avenue, 2th Khoroo, district,",overture,6af03e79-a056-475f-baf8-e4c7cc1d1a16
+A-UBFF-E-0177-osm,47.92032,106.9215716,,osm,node/5805970453
+A-UBFF-E-0177-overture,47.92028,106.921487,"Сүхбаатар дүүрэг, Ерөнхий сайд Амарын гудамж,",overture,a2daf4be-ff1d-4c21-addb-356a65b7312c
+A-UBFF-E-0127-osm,47.9209813,106.9192889,,osm,node/6070158787
+A-UBFF-E-0127-overture,47.9210232,106.9190833,http://www.kfcmongolia.com/index/index/category/location,overture,35c6a0d9-9f44-4ceb-80dc-ccfad9fc90fb
+A-UBFF-E-0121-osm,47.923701,106.917903,,osm,node/3674314326
+A-UBFF-E-0121-overture,47.9221497,106.9193698,Ikh Surguuliin Gudamj,overture,71c480e2-a30b-44b0-be4c-7ef0fc68836a
+A-UBFF-E-0145-osm,47.9151933,106.9174944,,osm,node/3886158496
+A-UBFF-E-0145-overture,47.9152005,106.9173411,Silk Road,overture,7fc9827c-e18b-4acd-b732-e78f22928d09
+A-UBFF-E-0156-osm,47.9152046,106.9173948,,osm,node/2293341567
+A-UBFF-E-0156-overture,47.915208,106.9174195,С.Жамъян Гүнгийн Гудамж Silk Road,overture,8603da24-3e43-47fd-9449-6bcb10185f53
+A-UBFF-E-0161-osm,47.9160768,106.9071336,,osm,node/14003594143
+A-UBFF-E-0161-overture,47.91611,106.90761,Улсын их дэлгүүрийн зүүн урд,overture,6d138658-c292-452e-8b5a-3d0f17a126aa
+A-UBFF-E-0096-osm,47.8873163,106.9160725,,osm,node/3939190269
+A-UBFF-E-0096-overture,47.8872118,106.9161558,8F/ Zaisan square,overture,819c3ace-7637-4ebe-af18-d39591efafa7
+A-UBFF-E-0170-osm,47.9231506,106.9181094,,osm,node/2505566060
+A-UBFF-E-0170-overture,47.9230643,106.9180595,Ikh Surguuli St 2,overture,c65d892c-e345-40ad-bd07-69b044f1a90b
+A-UBFF-E-0110-osm,47.9209639,106.9228236,,osm,node/11635070329
+A-UBFF-E-0110-overture,47.9206562,106.9227648,"Өргөө 2 кино театрийн урд, Интерном номын их дэлгүүрийн байр. 2 давхарт",overture,46e7feaf-a3a1-440e-86d3-816c9148abfb
+A-UBFF-E-0130-osm,47.9129769,106.9023656,,osm,node/3886158470
+A-UBFF-E-0130-overture,47.9130318,106.9026865,Seoul Street,overture,32a9f2d6-2d07-4003-bba1-5ccb3f8f18a4
+A-UBFF-E-0167-osm,47.9145306,106.9072031,,osm,node/1247498217
+A-UBFF-E-0167-overture,47.9132365,106.9080919,Usnii St gudamj,overture,aba39b70-e21c-4844-8b5d-19eae26eb666
+A-UBFF-E-0173-osm,47.9124839,106.9268405,,osm,node/3887060457
+A-UBFF-E-0173-overture,47.912591,106.926852,Unesco street,overture,1333139e-40ac-4e5e-a3d3-5faab76bc491
+A-UBFF-E-0108-osm,47.920798,106.922872,,osm,node/3669561374
+A-UBFF-E-0108-overture,47.92078,106.922986,,overture,dd5c2518-af58-4971-b99b-ec7297b34d95
+A-UBFF-E-0144-osm,47.9129703,106.8997124,,osm,node/3896158888
+A-UBFF-E-0144-overture,47.9129167,106.900059,"Shibuya Teppanyaki, Seoul Avenue Naran Mall building 3rd floor",overture,c8d204d1-f8e7-481b-ac6d-c376ddf2fc5e
+A-UBFF-E-0151-osm,47.9140389,106.9072524,,osm,node/3886060525
+A-UBFF-E-0151-overture,47.9140789,106.90731,Seoul St 48/14 6t Micro District,overture,cfb169bb-f440-436d-a644-347c6c3d1f70
+A-UBFF-E-0152-osm,47.9135288,106.9238161,,osm,node/2321598630
+A-UBFF-E-0152-overture,47.913267,106.923939,,overture,84fe3c0e-4bdb-4cc5-a84e-290eed1e0aff
+A-UBFF-E-0162-osm,47.9129435,106.8996094,,osm,node/3896777481
+A-UBFF-E-0162-overture,47.9129016,106.8995342,Seoul St,overture,a712598e-f95c-42b6-94c0-b650a23481ed
+A-UBFF-E-0135-osm,47.9121858,106.9277474,,osm,node/11659135490
+A-UBFF-E-0135-overture,47.9124683,106.92782,UNESCO St,overture,8f859b46-1195-464f-b471-791b15169cf1
+A-UBFF-E-0139-osm,47.9144319,106.9071499,,osm,node/3896158889
+A-UBFF-E-0139-overture,47.9144476,106.9072139,"Циркээс УИД өгсөх замд, Цэрэндоржийн хөшөөний зүүн талд",overture,9e70de63-abdd-4bca-88ab-ae770e0f4f28
+A-UBFF-E-0045-osm,47.9140719,106.8908908,,osm,node/3886158505
+A-UBFF-E-0045-overture,47.914081,106.890967,Grand Plaza Ulaanbaatar,overture,229bf147-f2d9-4524-9708-7d26bd4ae47e
+A-UBFF-E-0113-osm,47.9130217,106.9037063,,osm,node/2321958348
+A-UBFF-E-0113-overture,47.9130187,106.9036716,"Seoul St 100, Platinum center, Huuhdiin",overture,e01be5a9-ae65-4446-b183-77ec10396ada
+A-UBFF-E-0086-osm,47.9041663,106.9118724,,osm,node/3892383011
+A-UBFF-E-0086-overture,47.904059,106.911517,HUD,overture,fe3e680a-1b32-4d31-8d1d-3382214f0915
+A-UBFF-E-0071-osm,47.9199795,106.9078548,,osm,node/2321804347
+A-UBFF-E-0071-overture,47.9200508,106.9078779,Builder's street,overture,20a4a9ab-1271-40b3-9602-bed006112a52
+A-UBFF-E-0051-osm,47.9166812,106.9091127,,osm,node/3886158479
+A-UBFF-E-0051-overture,47.916605,106.909033,Sukhbaatar district,overture,e855e2b0-bd2d-4770-9ef6-1f0d744849ed
+A-UBFF-E-0165-osm,47.9123155,106.9138261,,osm,node/2492506196
+A-UBFF-E-0165-overture,47.9121981,106.9140168,Chinggis Khan Ave 5,overture,782c7d96-3238-4cf1-816e-c83078181098
+A-UBFF-E-0046-osm,47.9123802,106.8847412,,osm,node/6362947687
+A-UBFF-E-0046-overture,47.912477,106.8847786,Баянгол дүүрэг 1-р хороо Богд ар хороолол арктай шар байрны зүүн талд fresco дэлгүүрийн эсрэг талд байрлалтай,overture,c8c4c54d-6e42-4c41-ac6d-f9aec5c94df5
+A-UBFF-E-0166-osm,47.9308429,106.9188137,,osm,way/219909875
+A-UBFF-E-0166-overture,47.9306869,106.9203186,,overture,b0fa3cea-01fd-4af1-812e-bafefb435951
+A-UBFF-E-0066-osm,47.920025,106.9074861,,osm,node/1247498155
+A-UBFF-E-0066-overture,47.9198663,106.9076279,"Tuul Restaurant, Жуулчны Гудамж #1",overture,4c351d8b-2aa8-4c8b-b04b-db8a809de0c8
+A-UBFF-E-0131-osm,47.9271053,106.9174062,,osm,node/3093534239
+A-UBFF-E-0131-overture,47.9271888,106.9176403,,overture,54a8a231-92d4-4586-a4fa-9b5aab6982ed
+A-UBFF-E-0117-osm,47.9160852,106.9163341,,osm,node/3886158492
+A-UBFF-E-0117-overture,47.9170392,106.9161212,"СХД 20-р хороо, Хүнсчдийн гудамж 75-01 тоот, Дүүрэн Фүүд ХХК",overture,806002bd-7c24-47db-a8d4-bd7a70ddbd7a
+A-UBFF-E-1306-overture,47.91314,106.9213353,Olympic Street 19,overture,a47dfed6-5800-40a6-8476-48216aa5de96
+A-UBFF-E-1376-overture,47.912632,106.922651,"19 Olympic Street,, Sukhbaatar district-1",overture,b458e0bd-ae35-46cc-9cb3-a47cf6175545
+A-UBFF-E-1407-overture,47.9142763,106.9166258,Chinggis Khan Ave 17 Gurvan Gol Office Center,overture,6f936bad-f3c6-4366-aeda-8dd75de170e2
+A-UBFF-E-1297-overture,47.9119848,106.908659,"Tsirkiin zuun tald, Left side of Circus BUILDING 1A \nwhat3words хаяг: ///дугуй.бөмбөг.дуулал",overture,2003c743-baa9-4d88-b5f2-fa39a341f3dd
+A-UBFF-E-0913-overture,47.9225705,106.9014754,Ikh Toiruu,overture,3a6e21b9-3b11-4580-b303-6b2f43900e92
+A-UBFF-E-1048-overture,47.9045921,106.9195452,Mahatma Gandhi St,overture,45a18497-d6ff-4c3b-863a-33aaccb5026d
+A-UBFF-E-1337-overture,47.9124607,106.9234108,Olympic Street,overture,5814f294-87a7-4d1d-8c4e-544ecf9db0cd
+A-UBFF-E-1377-overture,47.9164788,106.9144547,,overture,f0feb811-d187-4fdf-8725-c34aa984fa47
+A-UBFF-E-0988-overture,47.9246453,106.9016181,"Ikh Toiruu Street, Premium Palace",overture,c15c4997-4c73-4f46-be3e-d70b0ac9e6aa
+A-UBFF-E-1501-overture,47.9135319,106.9206444,Olympic Street 1,overture,d8e6bbc4-017a-4588-aadf-c3917fbe53af
+A-UBFF-E-1409-overture,47.9164655,106.9197226,"Sukhbaatar district, 1st khoroo, Jamyan St, Grand Office Center's 1st Floor; Across the street from ICC Tower",overture,68abc289-1f29-46d4-9347-e5486c5088bf
+A-UBFF-E-1221-overture,47.8841271,106.9125674,Zaisan golden budda 4floor,overture,2d2f26aa-50ae-4a7a-b39f-ab822d2586f2
+A-UBFF-E-0979-overture,47.9198366,106.91401,,overture,48bf941d-7c6b-4916-a42a-50a110b6906d
+A-UBFF-E-0858-overture,47.9145812,106.8758505,14F Kyokushu Tower,overture,73d08b40-e018-4e47-bf0d-ba86bade2eb6
+A-UBFF-E-1195-overture,47.9035994,106.9130983,Mahatma Gandhi St MSN building 9th floor,overture,4de54f07-ab99-444f-bd74-d1ac71732566
+A-UBFF-E-1199-overture,47.8826408,106.9231026,Jardin Residence,overture,80ff36d8-a574-47a4-a841-743571ef3731
+A-UBFF-E-1513-overture,47.9157185,106.9204816,"Olympic street 5th, Ayud Tower. 2nd floor",overture,15050a21-c7e1-42b5-913b-19e7a6da75e9
+A-UBFF-E-1127-overture,47.8977535,106.8905974,50 Хүнсний Технологийн Коллеж,overture,ab92f389-3199-4359-b04a-06dcede1202c
+A-UBFF-E-0813-overture,47.912779,106.863371,,overture,b58bc620-bc95-4aec-8f32-955566b96856
+A-UBFF-E-1160-overture,47.8995821,106.895398,"Khan-Uul District, 3th Khoroo, Royal Mountain Hotel",overture,67179c4e-f06f-4453-bd64-e4754df92a9d
+A-UBFF-E-1479-overture,47.9457865,106.9161987,"Khan-Uul District, 3th Khoroo, Royal Mountain Hotel",overture,699f800a-7401-455c-98bf-7265643c57d9
+A-UBFF-E-0837-overture,47.9183419,106.8904794,"БГД, 16-р хороо, Амарсайханы гудамж, 48-2",overture,5cd8a7ba-f6b2-4e7b-a160-70ccdd93d2ef
+A-UBFF-E-0833-overture,47.9173235,106.890718,Амарсанаагийн гудамж,overture,07567d0d-53de-4d12-be68-971c399c7d52
+A-UBFF-E-1463-overture,47.9151322,106.9052982,,overture,5dc90ca4-af85-4df2-840f-8312848d39ed
+A-UBFF-E-1033-overture,47.9073229,106.9317132,Хан-Уул дүүргийн 15-р хороо Их Наяд Плазагийн зүүн талд River Villa хотхон 8-2 байр хойд талдаа.,overture,1286a118-e97f-48e1-a719-ba6fe331237d
+A-UBFF-E-1526-overture,47.9251844,106.920196,"SBD - 1st khoroo, UNESCO street, Olympic Galleria, 3rd floor",overture,d9acff77-fe64-4a1d-a567-59b667092cf5
+A-UBFF-E-1408-overture,47.9130567,106.9038091,Seoul St,overture,9178e530-d89a-48fc-b43e-418a23b9c804
+A-UBFF-E-1527-overture,47.912552,106.924091,"SBD - 1st khoroo, UNESCO street, Olympic Galleria, 3rd floor",overture,e870b4ff-a1cf-43a8-82e4-c29435a9b2b1
+A-UBFF-E-1074-overture,47.9027735,106.9125127,"Naadam Center, F1",overture,2ae30ce3-140f-4e6e-b2e2-0cb62a840dd7
+A-UBFF-E-1426-overture,47.9381794,106.9149932,"СБД 11 хороо 32-ын тойргоос урагшаа Шинэ зам дагуу Ulaanbaatar, Mongolia",overture,05f99ceb-e7d8-4373-818a-50fcc33b93ba
+A-UBFF-E-1427-overture,47.9223666,106.9179578,"СБД 11 хороо 32-ын тойргоос урагшаа Шинэ зам дагуу Ulaanbaatar, Mongolia",overture,52ebf792-4e12-4825-9ffb-eff71fc68b5c
+A-UBFF-E-1481-overture,47.9163365,106.9169021,BZD 13-Khoroo Julov #55,overture,9fc98ecf-e382-4747-b5e4-8a3d0f018099
+A-UBFF-E-1482-overture,47.9167,106.917,BZD 13-Khoroo Julov #55,overture,d7e2718c-a875-4765-b124-0c73304f774d
+A-UBFF-E-0838-overture,47.9245101,106.8752987,,overture,cbd421da-57d1-4ef5-83cf-dc46d2133d73
+A-UBFF-E-1331-overture,47.9101905,106.9123535,Chinggis khan avenue 17,overture,99f411da-1114-4988-88e4-f2ad425911cf
+A-UBFF-E-1326-overture,47.9291272,106.9150186,"СБД 9-р хороо, Дөлгөөн нуур, Их тойруу 87/1-р байр Старт центрийн 1-р давхарт.",overture,60a03691-f8c8-4b38-b7d1-bdfc75f5fbb0
+A-UBFF-E-1365-overture,47.9114648,106.9087248,Баян зүрх дүүрэг 6 р хороо натур гүүр LUX HOUSE 3 барилга 1 давхарт,overture,a07fc474-e673-48ad-bf7d-5504f0588e54
+A-UBFF-E-0995-overture,47.9155079,106.8959427,,overture,988d7946-a5a2-4256-a350-8502ac5034d9
+A-UBFF-E-1616-overture,47.9292548,106.9299746,Сүхбаатар дүүрэг 7-р хороо Ардын эрх Өвөр Монгол зочид буудал,overture,2d85cb0b-3eb3-4db4-8e7a-ffac7337cbae
+A-UBFF-E-1110-overture,47.8860497,106.9165742,SHD 15-khoroo 20 bair,overture,01ca8a73-92e9-4b88-81c5-e905ce90a3a6
+A-UBFF-E-1484-overture,47.9125377,106.9236416,"3rd Floor, Olympic Residence",overture,e73445f0-16be-4a9a-9a0a-8abc6fb64c8c
+A-UBFF-E-0824-overture,47.9131527,106.86863,Баянгол дүүрэг 28-р хороо 10 хороолол 45 байр / автобусны буудлын урд /,overture,0ba1f800-973f-4f7a-ac90-2acd368bf2a5
+A-UBFF-E-1166-overture,47.8936935,106.9275348,"ХУД, 17-хороо, Marshal Town, King Tower 129/1",overture,cff926c8-3eeb-4c9e-8624-017186203d46
+A-UBFF-E-1573-overture,47.9187809,106.9282179,,overture,22732af1-bc24-4301-b37b-5de98eeb92e1
+A-UBFF-E-0999-overture,47.9204709,106.9063699,"135 Industrial area zone, 20th Khoroo, Bayangol district",overture,1158fd44-72f6-4c70-8d70-c1376d441a47
+A-UBFF-E-0862-overture,47.9071328,106.8241534,"135 Industrial area zone, 20th Khoroo, Bayangol district",overture,7201fad4-34cd-4c3d-9b9c-985ec7dc641c
+A-UBFF-E-0857-overture,47.9183507,106.8897589,Bayangol district Amarsanaa street on the 2nd floor of White HouseHotel.,overture,dc3106ed-f9bf-4094-ac1f-d3e98efec0b3
+A-UBFF-E-1330-overture,47.9264536,106.9179344,,overture,efaa18e2-886a-4e5f-be55-a47104cfbcfe
+A-UBFF-E-0608-osm,47.9147767,106.9062834,,osm,node/12484747801
+A-UBFF-E-0494-osm,47.8160009,106.8140269,,osm,node/7138501365
+A-UBFF-E-0276-osm,47.9234097,106.8755099,,osm,node/3891463742
+A-UBFF-E-1321-overture,47.9135149,106.9213702,Shangri-la 120 Centre Unit,overture,802e024e-6c77-45b4-895b-da11401e4e04
+A-UBFF-E-0778-overture,47.9155762,106.8920095,Peace Avenue 35,overture,b9f64c2c-f669-49c4-b37e-aace0d4d06d4
+A-UBFF-E-1522-overture,47.9145971,106.9103777,Seoul Street 101 - Twin Tower1 - F3 - 301,overture,45f34735-4eb8-479c-9eaf-c2f03568cd8f
+A-UBFF-E-1421-overture,47.9147813,106.9153582,Chinggis Avenue,overture,7f035fce-1f2b-420b-8123-000bac137250
+A-UBFF-E-1446-overture,47.9135275,106.9215349,"Olympic Street, 4th floor, Shangri-La Mall",overture,76455800-42c4-4c03-b1c8-329d730914d2
+A-UBFF-E-1327-overture,47.9111692,106.9139487,Chinggis Ave,overture,75a6e6a9-c269-4457-b879-3aa255736fc6
+A-UBFF-E-1569-overture,47.9161506,106.9187236,Jamyan Gun Street,overture,b3e714e6-d590-4035-af21-248b3ead5714
+A-UBFF-E-0805-overture,47.9179641,106.8839169,"Damdinbazar street-52, 4th khoroolol, 33th khoroo, Bayangol District",overture,ad7f4d26-0e88-44d0-8863-e9990741a4b2
+A-UBFF-E-0815-overture,47.912567,106.857666,"3-р эмнэлгийн замын эсрэг талд ""Аврора"" зочид буудлын 2 давхарт, Хулан ресторан",overture,23f5b102-2d25-465b-8728-c968352997fe
+A-UBFF-E-1324-overture,47.9148302,106.902102,Seoul Street 26,overture,276f238c-5531-4c22-8fae-17a6954bb338
+A-UBFF-E-1161-overture,47.8868888,106.9110054,"Unit 7, Buddha Vista, Khan-Uul District, 11th Khoroo",overture,a41d7d00-adff-46e6-bac6-aa00e097da28
+A-UBFF-E-0871-overture,47.9069544,106.8940801,Тээвэрчдийн гудамж,overture,46cd09ea-ff32-49bd-940e-b844de86c5d9
+A-UBFF-E-1360-overture,47.9134257,106.9207724,"ЧД, 1-р хороо, ""Өглөөний гудамж"" (хуучнаар Гутлын-22), Greeno",overture,821e448e-928e-45ab-a070-5b14ef553cd2
+A-UBFF-E-0041-osm,47.915218,106.8867368,,osm,node/4843255121
+A-UBFF-E-0041-overture,47.9151509,106.886782,Peace Avenue 51 Stars center,overture,d81a067d-db14-4e21-963d-7b3c646d1b47
+A-UBFF-E-0148-osm,47.9219159,106.9215971,,osm,node/5811201356
+A-UBFF-E-0148-overture,47.9221244,106.9218914,Bluemon Ж.Самбуугийн гудамж 32 3F,overture,36ced445-a257-4da7-a97c-abc1ce542a0e
+A-UBFF-E-1345-overture,47.914813,106.916817,"Төв номын сангийн зүүн талд, Гурван гол оффисын чанх хойно, Парк Виев 8-р байрны 1 давхарт, баруун талдаа",overture,6fe7e9d6-b693-4fec-aa4a-684c9db0a161
+A-UBFF-E-1348-overture,47.9133526,106.9235554,"Olympic Street, Ground Floor, Ochir Center",overture,c9f988d4-c93c-483a-a348-7dd0eba5c1a4
+A-UBFF-E-0133-osm,47.9133038,106.9290063,,osm,node/7786405809
+A-UBFF-E-0133-overture,47.913071,106.9285414,Манлай Баатар Дамдинсүрзнгийн Гудамж 1,overture,d35d57d0-7bf3-4cb9-8f05-4a08da76b16f
+A-UBFF-E-0038-osm,47.9213889,106.8901504,,osm,node/3910621633
+A-UBFF-E-0038-overture,47.9213104,106.8902012,Амарсанаагийн гудамж,overture,658af32c-d5bc-4040-b4b6-4f71f4a6c356
+A-UBFF-E-1412-overture,47.920088,106.92072,Prime Minister Amar street 15,overture,519b5f5c-5058-4dd4-8150-42abff9b9d18
+A-UBFF-E-1300-overture,47.9137076,106.9217532,Olympic Street,overture,1706e93b-f26d-4a28-88b8-816def381daf
+A-UBFF-E-0785-overture,47.912581,106.8576155,"3-р эмнэлгийн замын эсрэг талд ""Аврора"" зочид буудлын 1 давхарт, Кофе Мекка",overture,f1aaae79-99f9-417d-97c4-f9e4b0caabff
+A-UBFF-E-0109-osm,47.9127257,106.9230902,,osm,node/7001382885
+A-UBFF-E-0109-overture,47.9126113,106.9233156,Olympic Street 12,overture,9b1fd3d8-9ba8-426b-b75e-9ee541c67f7a
+A-UBFF-E-1068-overture,47.8896358,106.9376959,"Хан-Уул дүүргийн 11-р хороо, Их Монгол улсын гудамж, Их Монгол Плаза /Маршалын гүүрний баруун хойд талд/",overture,1caf12a7-aaee-4054-aeda-05f7c80ff9a2
+A-UBFF-E-1065-overture,47.8987652,106.9312835,"Emart-3, Ikh Mongol Road 71, 15 Khoroo, Khan Uul",overture,5bbf0d46-910a-4633-ae90-c3c18c050b30
+A-UBFF-E-1066-overture,47.897186,106.92181,"ХУД, 18-р хороо, Хүннү 2222 хороолол, 105-р байр CAFFE FONTE",overture,d20f19a8-0d14-4ce4-b41a-0c780cfd5225
+A-UBFF-E-1150-overture,47.90044,106.909065,"3rd Floor, Ikh-Khuraldai Building, Chinggis avenue, 1st Khoroo, Khan-Uul district",overture,60462f74-0df9-4710-a5cf-1e3211b6c5f7
+A-UBFF-E-1531-overture,47.9150254,106.8956379,GOLOMT KHOTKHON,overture,b8e82b19-70f6-4eb9-8968-e82c54ec434a
+A-UBFF-E-1188-overture,47.8896345,106.9322865,,overture,0033e915-9806-49e4-bca0-fd3c1a534846
+A-UBFF-E-0880-overture,47.9139619,106.8918765,БГД Дүүрэг 2-р хороо Эрхи төв 3 давхарт,overture,cd083503-76e1-404c-bfad-3317cb260adf
+A-UBFF-E-0090-osm,47.8929429,106.935926,,osm,node/7340367558
+A-UBFF-E-0090-overture,47.8933604,106.9337604,"Маршал ресторан лоунж, HUD 17-r khoroo Маршал таун дотор 143 зүүн талд, Ulaanbaatar 17012",overture,d6483378-5f99-4fd1-8b01-8a0440983936
+A-UBFF-E-1103-overture,47.8735217,106.9199349,84,overture,c0016df3-deb5-4728-90a7-5f08a6a9e144
+A-UBFF-E-1498-overture,47.9216895,106.9294322,"Beijing St Этүгэн хичээлийн 4-р байр, B1 давхарт",overture,c5198883-a917-4fbb-b88e-b165305026a2
+A-UBFF-E-0058-osm,47.9188018,106.9132677,,osm,node/7611116886
+A-UBFF-E-0058-overture,47.9187996,106.9133379,"5/2 building, Bag toiruu, 1st khoroo",overture,0b040153-b439-457d-87b4-8540648f7ae2
+A-UBFF-E-0147-osm,47.912974,106.902253,,osm,node/4029423191
+A-UBFF-E-0147-overture,47.913095,106.902662,Opposite of Brau haus,overture,edcda881-007e-4cd7-b00c-d50af2446c8f
+A-UBFF-E-0095-osm,47.8870039,106.9151003,,osm,node/4528519314
+A-UBFF-E-0095-overture,47.886936,106.915005,"Zaisan Tolgoi, 11th khoroo, Khan-uul district",overture,c6620477-8f68-466f-8a98-dfcbbe3cb387
+A-UBFF-E-1512-overture,47.9154792,106.9215631,"Sukhbaatar district, Olympic Street - 2A",overture,cd41cfe1-5cbc-4e1e-8e70-9ae8f9aace4a
+A-UBFF-E-0920-overture,47.9773932,106.8939385,"22nd, Suragch 214 Street, 17 Khoroo Chingeltei",overture,44459b4e-fab7-46d2-aee1-1ac3aff3bf59
+A-UBFF-E-1230-overture,47.9036573,106.9098118,,overture,9f18b83d-8992-42a1-ab1b-8fce9b4d7e1b
+A-UBFF-E-0082-osm,47.8986381,106.8974268,,osm,node/11890774069
+A-UBFF-E-0082-overture,47.8984631,106.897434,"Улаанбаатар хот, Хан-Уул дүүрэг, 20-р хороо, 25 болон 26-р байрны голд, 19-р хороололын урд талын автобусны буудлын баруун урд талд байрлалтай",overture,7522326b-b7c2-45fc-aefe-aa59f595c77a
+A-UBFF-E-1371-overture,47.91,106.93,"Naran Place, Manlaibaatar Damdinsuren St, 6th Khoroo, Ulaanbaatar, 13373, MN",overture,0b5b5e67-88e2-4b29-b5c4-ba7b5e83bf32
+A-UBFF-E-1440-overture,47.9290689,106.9134509,Dulguuun nuur hotel,overture,64df2423-be3f-4eb8-a7e3-fea989fe8839
+A-UBFF-E-0077-osm,47.9229572,106.9132735,,osm,node/7756958085
+A-UBFF-E-0077-overture,47.9229067,106.9132322,United Nation's Street,overture,076b363e-3244-4b8d-bab5-6d3af52f91d1
+A-UBFF-E-1124-overture,47.8749081,106.8519813,"Khan-Uul district, 4th khoroo, VIP Residence, 477-1st floor",overture,e365ad95-4b2c-40f0-b2cc-8f146dcc8191
+A-UBFF-E-1274-overture,47.915925,106.9195569,АСА ЦИРК,overture,3ed33b25-7d79-4309-8da5-cae61bf43c71
+A-UBFF-E-0949-overture,47.92474,106.9007492,"Premium Hotel Ulaanbaatar, Ikh Toiruu street, Chingeltei district-5, Ulaanbaatar 15150",overture,29afe14a-cf4f-431a-8999-1109ea1962fa
+A-UBFF-E-1540-overture,47.913106,106.897539,"Сөүлийн гудамж, Naran Mall, 1 давхар",overture,cd798395-9622-434e-912a-a82680ac3fee
+A-UBFF-E-1057-overture,47.8902585,106.9324802,,overture,43960b5a-be9a-4d35-ac21-5daf06205f0e
+A-UBFF-E-0971-overture,47.9197454,106.9085278,"Apartment M100, Tourist Street, Chingeltei District",overture,1afd11a2-2800-47ec-a436-39bb004d57a4
+A-UBFF-E-1096-overture,47.8911364,106.8693995,"ХУД, Чингисийн өргөн чөлөө 98",overture,f9a14824-05b3-408e-9249-6971ab68523a
+A-UBFF-E-1037-overture,47.8908083,106.9357717,"Winter garden, Khan Uul District, 17th khoroo, Ulaanbaatar, Mongolia",overture,f9f72cc4-b3fd-4b9f-ba85-cce0f676f30b
+A-UBFF-E-0941-overture,47.916909,106.9024586,united nation's street,overture,0ffdc5bc-405d-4668-9eab-88103c6ce0c4
+A-UBFF-E-0103-osm,47.9040557,106.9252999,,osm,node/5928074785
+A-UBFF-E-0103-overture,47.904243,106.925589,Yuna,overture,290fff13-ed10-46ee-86e5-6d22a5c8f517
+A-UBFF-E-1328-overture,47.9197088,106.9238598,"Baga Toiruu 21 4th floor, Baga toiruu 62",overture,1aeb19f4-a1fb-40b6-942a-16506db8eaeb
+A-UBFF-E-1451-overture,47.9095982,106.9131189,"Naran Plaza Shopping Center 6th floor, Chinggis Avenue 29, District,",overture,4a6093db-cc06-41db-9345-338919495695
+A-UBFF-E-1063-overture,47.903724,106.912133,"Academy Center, Khan-Uul District",overture,e69b31c9-6906-4fe4-a93b-46f2468ccdbb
+A-UBFF-E-1507-overture,47.9164031,106.9161976,Eco International Trade Tower,overture,86fab037-10d6-44f9-9071-7ec0dc91f40d
+A-UBFF-E-1178-overture,47.8801542,106.8510804,Eco International Trade Tower,overture,38c4373b-a6f2-48d1-8fef-c164a8a7965f
+A-UBFF-E-1563-overture,47.9132469,106.9025939,Seoul street,overture,de23a656-b4db-4256-b957-df62e72c9a12
+A-UBFF-E-0984-overture,47.9163105,106.9022946,"Чингэлтэй дүүрэг, 3-р хороо, Peace Mall, 1-р давхар",overture,977cc5b6-6c71-495d-baa2-77549753891d
+A-UBFF-E-1590-overture,47.9158728,106.9162926,МҮЭ-ийн үзэсгэлэнгийн танхимын урд,overture,b8c25980-6f0b-4936-b5ba-7312dcb10daf
+A-UBFF-E-1457-overture,47.9223006,106.9176588,Сүхбаатар дүүрэг 1 хороо чингэсийн талбайн баруун талд,overture,febbb926-a80c-42e4-82b2-121cc4a50225
+A-UBFF-E-0807-overture,47.9143149,106.8671954,10-р хороолол туслах зам дагуу Начин зааны баруун талд,overture,53da9778-5be1-4151-87d1-34f32cd58bc6
+A-UBFF-E-1147-overture,47.9072541,106.9293389,"Хан Уул дүүрэг, 15 хороо, Их наяд плаза, Зүүн өндөр төв, 14-р давхар, Moon kitchen bar",overture,94bc643b-1319-4a08-9ef2-4635cfa4bc55
+A-UBFF-E-1428-overture,47.9162629,106.920104,Grand office,overture,815986b4-4e09-4b3e-89be-d5ba18d175fa
+A-UBFF-E-1433-overture,47.9148734,106.9282803,Edelweiss Art Hotel,overture,808b9bcc-cc9b-4e38-a26a-e0bbfbd3f4d7
+A-UBFF-E-1353-overture,47.9153306,106.8986776,"Төв Салбар: СБД, Энхтайвны өргөн чөлөө, 4-р хороо, УБ их дэлгүүрийн баруун талд",overture,68197c9c-85a5-49e2-9b2d-7c68664b1672
+A-UBFF-E-1442-overture,47.9141225,106.9150924,"UB 17042, Chingis avenue, 2nd khoroo, Kan-Uul district",overture,32da8dee-3777-4648-bc58-f2eaee206a22
+A-UBFF-E-1140-overture,47.8871681,106.9126411,"Khan-Uul district, 11th khoroo, Zaisan Dunjingarav street, Laennec center, 1st floor",overture,a97f0d07-6927-4777-abeb-760ecda257b4
+A-UBFF-E-1430-overture,47.9177327,106.92059,"SBD - 8 khoroo, Ulaanbaatar 14200, Central Tower",overture,a776ff53-9d5c-4437-b2ee-ae8ecdc9ba5d
+A-UBFF-E-1490-overture,47.9369448,106.91549,SSG 술집,overture,ec358080-9155-468a-b98f-9e9b7448aab5
+A-UBFF-E-0962-overture,47.919445,106.903834,,overture,e75d441e-a478-4e06-bb8e-634881b3f2bf
+A-UBFF-E-1316-overture,47.9268145,106.9268264,chicken and go,overture,22eed882-a3d1-4e64-9483-64c5bb3f553e
+A-UBFF-E-1277-overture,47.9223627,106.9179529,"📍Хаяг: БЗД, 26-р хороо, Global Park-ийн B1 болон 2 давхарт.",overture,ed134f24-a156-4ed8-8ece-484f4458f79f
+A-UBFF-E-1238-overture,47.9024263,106.9117248,"Чингисийн өргөн чөлөө 6, Наадам центрийн урд Цэнгэлдэх хотхон",overture,b8fb48bb-7dd4-4fce-bc22-535a71c0d0b0
+A-UBFF-E-1538-overture,47.922203,106.921762,J. Sambuu Street 8 Khoroo Sukh,overture,3cec785f-dd36-467d-9b94-09555eb89241
+A-UBFF-E-1379-overture,47.915977,106.926857,"sukhbaatar,1khoroo",overture,b4ed91cc-414a-4679-98f7-df141d11ef0d
+A-UBFF-E-0179-osm,47.9124818,106.9268068,,osm,node/5928074786
+A-UBFF-E-0179-overture,47.912698,106.9269386,UNESCO St 14,overture,19c0f6cf-cfd8-4666-9b30-1ef1ba31b4d4
+A-UBFF-E-1392-overture,47.9250854,106.915224,"Sukhbaatar District, 6th Khoroo, Baga Toiruu, Kino Cafe",overture,27798fc6-fb37-4a14-8faf-163d8917ab2a
+A-UBFF-E-1145-overture,47.9078924,106.9170785,"Соёолж молл 10 давхар, ХУД 15 хороо, Нарны зам, УБ Хот",overture,279245b8-70a3-4733-8798-97cc12251204
+A-UBFF-E-1466-overture,47.9136944,106.9057783,"O'Cha Green Tea & Book Cafe, Хичээнгүй Сайд Цэрэндоржийн Гудамж 44-10",overture,1d37f353-eb41-428f-8c0f-3dfc9dbf2e3c
+A-UBFF-E-1144-overture,47.8901002,106.9301999,ХУД Ривер гарден хотхон 314-р байр 1 давхар,overture,4d97fcbf-43cc-4ee8-b561-48972cd8f275
+A-UBFF-E-0925-overture,47.9191362,106.9068126,"Mongolia, Ulaanbaatar, Baruun selbe street, 4-khoroo, Opposite from Tedi center, Ulaanbaatar, Mongolia",overture,81a491e4-4910-49e6-9455-0892ef4e07cd
+A-UBFF-E-0927-overture,47.916587,106.903906,"17/2, 3rd khoroo, Chingeltei district",overture,a85a2668-5557-42d5-aa77-c621126f9b5c
+A-UBFF-E-1146-overture,47.9036523,106.9118707,,overture,14051603-9090-4300-82df-b549b5887c3d
+A-UBFF-E-0884-overture,47.9162974,106.8770331,"БГД 25р эмийн сангаас 3,4-р хороолол өгсөх зам дагуу Галзуу Гахай Ресторан /Gem mall эсрэг талд/",overture,bce514cd-fa0e-4662-b1f0-83c11819efd7
+A-UBFF-E-0634-osm,47.9327255,106.9149376,,osm,node/11638312986
+A-UBFF-E-0644-osm,47.917241,106.9221821,,osm,node/11635124352
+A-UBFF-E-0735-osm,47.9159684,106.9198535,,osm,node/5248486522
+A-UBFF-E-0134-osm,47.9143811,106.917892,,osm,node/5187841894
+A-UBFF-E-0134-overture,47.9143444,106.9178506,"jamyan gunii st 1st floor, Building 5/3",overture,9556e9be-ea90-4b6b-bb9f-9e5b5bf93dca
+A-UBFF-E-0160-osm,47.916102,106.90747,,osm,node/11683084182
+A-UBFF-E-0160-overture,47.9160937,106.9075366,Peace Avenue,overture,3fd68c7a-14d5-4824-a3d0-38f5fa85d749
+A-UBFF-E-0811-overture,47.9124479,106.8537541,Саппоро,overture,c962f292-99d4-4dda-b61d-282c77b09d0b
+A-UBFF-E-0142-osm,47.9139165,106.909963,,osm,node/3886158490
+A-UBFF-E-0142-overture,47.914276,106.909826,"Seoul Street, Mandal Insurance Building, 1st Floor",overture,7d0aebe8-9dd8-4699-b89c-93e9c9438110
+A-UBFF-E-0106-osm,47.916274,106.9193266,,osm,node/13784253235
+A-UBFF-E-0106-overture,47.916196,106.919392,С.Жамъян Гүнгийн Гудамж,overture,05ccc1f4-a23f-4c23-90a5-31fc418d85a8
+A-UBFF-E-0065-osm,47.9222987,106.9149836,,osm,node/11633777247
+A-UBFF-E-0065-overture,47.922422,106.9150113,Chingeltei duureg,overture,d21c03f0-34c2-4f45-bfbe-e72771df76d0
+A-UBFF-E-0063-osm,47.916556,106.9082338,,osm,node/14026426284
+A-UBFF-E-0063-overture,47.9166297,106.9080019,"Салбар 1: Мөнгөн завъяагаас Их дэлгүүр явах зам дагуу, Салбар 2: UB palace-н урд 47/2-р байр, Салбар 3: Зайсангийн зүүн талд Seven Star Residence 4-р блок 1-14",overture,bf1b42a6-9232-4466-9b0b-aa3fc0b65503
+A-UBFF-E-0093-osm,47.8887283,106.9124844,,osm,node/3939190265
+A-UBFF-E-0093-overture,47.8887152,106.9125237,Zaisan St 100,overture,b39b5779-a915-4014-ac50-cc06d715b4ab
+A-UBFF-E-0136-osm,47.9158675,106.9178352,,osm,node/6619064485
+A-UBFF-E-0136-overture,47.9157955,106.9179797,Jamyangun street,overture,bafcb9e0-aa00-4855-9a70-25a8f8d672ab
+A-UBFF-E-0812-overture,47.9148254,106.8802731,Peace Avenue,overture,dccdcf32-2c8d-4b98-b394-2f408df039e5
+A-UBFF-E-0171-osm,47.9151294,106.906217,,osm,node/5831498685
+A-UBFF-E-0171-overture,47.915203,106.906227,"Фантаамын баруун талд, Голомт банкнаас доошоо алхаад бий",overture,56bf2a9c-44aa-4455-9cde-8bf224d67593
+A-UBFF-E-0123-osm,47.9113499,106.9060457,,osm,node/12824972901
+A-UBFF-E-0123-overture,47.9113512,106.9059552,Usnii St 1,overture,de43e3f8-80f1-4233-8ea9-e6086336df19
+A-UBFF-E-0959-overture,47.9220379,106.904534,Sambuu street,overture,66b009df-907f-4711-8d18-d23c2397d088
+A-UBFF-E-1555-overture,47.918068,106.922616,"2nd floor, Ulaanbaatar hotel",overture,9946406a-1ecf-483d-b453-b666e7635a74
+A-UBFF-E-0039-osm,47.9236502,106.8828425,,osm,node/3907846453
+A-UBFF-E-0039-overture,47.9236356,106.882792,"Тээвэрчидийн Гудамж, СБД - 1 хороо, Улаанбаатар, Kaiser Hotel 1 давхарт (14210)",overture,cb43a410-0c99-427c-92e8-517c54741824

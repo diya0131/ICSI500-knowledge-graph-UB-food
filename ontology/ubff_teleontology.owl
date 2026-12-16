@@ -1,0 +1,918 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://knowdive.disi.unitn.it/etype#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:nodeID="N7e3e779d0a7740ed99ce5961356c29c5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_locatedInDistrict_GID-93733"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://knowdive.disi.unitn.it/etype#District_GID-46045"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#FastFoodOutlet_KGE24-UBFF-0017">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+    <rdfs:label xml:lang="en">FastFoodOutlet_KGE24-UBFF-0017</rdfs:label>
+    <rdfs:label xml:lang="mn">түргэн хоолны газар</rdfs:label>
+    <rdfs:comment xml:lang="en">A fast-food restaurant.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Түргэн хоолны ресторан.</rdfs:comment>
+    <conceptId>KGE24-UBFF-0017</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/FastFoodRestaurant"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Cafe_GID-15804">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+    <rdfs:label xml:lang="en">Cafe_GID-15804</rdfs:label>
+    <rdfs:label xml:lang="mn">кафе</rdfs:label>
+    <rdfs:comment xml:lang="en">a small restaurant where drinks and snacks are sold</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Уух зүйл болон хөнгөн зууш худалддаг жижиг зоогийн газар</rdfs:comment>
+    <conceptId>UKC-15465</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/CafeOrCoffeeShop"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Ingredient_GID-42332">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Food_GID-123"/>
+    <rdfs:subClassOf rdf:nodeID="Nf269a6500eda46c4879bd643b634efd9"/>
+    <rdfs:label xml:lang="en">Ingredient_GID-42332</rdfs:label>
+    <rdfs:label xml:lang="mn">орц</rdfs:label>
+    <rdfs:comment xml:lang="en">food that is a component of a mixture in cooking</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоол хийхэд хольцын бүрэлдэхүүн болох хүнс.</rdfs:comment>
+    <conceptId>UKC-41662</conceptId>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_closes_GID-112361">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_closes_GID-112361</rdfs:label>
+    <rdfs:label xml:lang="mn">хаах</rdfs:label>
+    <rdfs:comment xml:lang="en">cease to operate or cause to cease operating</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Үйл ажиллагаа зогсох, эсвэл зогсоох.</rdfs:comment>
+    <conceptId>UKC-104610</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/closes"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndac3179011174032ae4f10d7bd7851de">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505"/>
+    <rdf:rest rdf:nodeID="Ndb5d649351f54ac7b65181998ab862e3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Rating_GID-31330">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Intangible_GID-103"/>
+    <rdfs:subClassOf rdf:nodeID="N16a34e1c46164d2cb8a961fc6178e679"/>
+    <rdfs:subClassOf rdf:nodeID="N1ae044c71e474b17a514e6c1b402ae80"/>
+    <rdfs:subClassOf rdf:nodeID="N58f9856e26534671bc4378a3bea900ed"/>
+    <rdfs:subClassOf rdf:nodeID="Naefea3749a46455ba230730eaa22dbd4"/>
+    <rdfs:label xml:lang="en">Rating_GID-31330</rdfs:label>
+    <rdfs:label xml:lang="mn">үнэлгээ</rdfs:label>
+    <rdfs:comment xml:lang="en">an appraisal of the value of something</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Аливаа зүйлийн үнэ цэнийн үнэлгээ.</rdfs:comment>
+    <conceptId>UKC-30858</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/AggregateRating"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_description_GID-3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_description_GID-3</rdfs:label>
+    <rdfs:label xml:lang="mn">тайлбар</rdfs:label>
+    <rdfs:comment xml:lang="en">a statement that represents something in words</rdfs:comment>
+    <rdfs:comment xml:lang="mn">ямар нэгэн юмыг үгээр илэрхийлсэн тодорхойлолт</rdfs:comment>
+    <conceptId>UKC-3</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/description"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68c3c1df6a5b43389c3e31a460f55cea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nb51a22684e6142e084ca5daf5e25ef1d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#CreativeWork_GID-16921">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:label xml:lang="en">schema:CreativeWork_GID-16921</rdfs:label>
+    <rdfs:label xml:lang="mn">Бүтээл</rdfs:label>
+    <rdfs:comment xml:lang="en">an artifact that has been brought into existence by someone</rdfs:comment>
+    <conceptId>UKC-16565</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/CreativeWork"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_opens_GID-112360">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_opens_GID-112360</rdfs:label>
+    <rdfs:label xml:lang="mn">нээх</rdfs:label>
+    <rdfs:comment xml:lang="en">start to operate or function or cause to start operating or functioning</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Үйл ажиллагаа эхлэх, эсвэл эхлүүлэх.</rdfs:comment>
+    <conceptId>UKC-104609</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/opens"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0de353e7931340928d62cd6409b1aba1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_establishmentType_GID-31834"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_ratingValue_GID-31336">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">has_ratingValue_GID-31336</rdfs:label>
+    <rdfs:label xml:lang="mn">дүн</rdfs:label>
+    <rdfs:comment xml:lang="en">a number or letter indicating quality (especially of a student's performance)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Чанарыг илэрхийлэх тоо эсвэл үсэг.</rdfs:comment>
+    <conceptId>UKC-30864</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/ratingValue"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Rating_GID-31330"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_listedOnPlatform_GID-112574">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#DeliveryPlatform_KGE24-UBFF-0002"/>
+    <rdfs:label xml:lang="en">has_listedOnPlatform_GID-112574</rdfs:label>
+    <rdfs:label xml:lang="mn">жагсаалтад орох</rdfs:label>
+    <rdfs:comment xml:lang="en">include in a list</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Жагсаалтад багтах, оруулах.</rdfs:comment>
+    <conceptId>UKC-104823</conceptId>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Cuisine_GID-40725">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Intangible_GID-103"/>
+    <rdfs:label xml:lang="en">Cuisine_GID-40725</rdfs:label>
+    <rdfs:label xml:lang="mn">хоолны төрөл</rdfs:label>
+    <rdfs:comment xml:lang="en">the practice or manner of preparing food or the food so prepared</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоол бэлтгэх арга барил, эсвэл ийм аргаар бэлтгэсэн хоол.</rdfs:comment>
+    <conceptId>UKC-40055</conceptId>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#District_GID-46045">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place_GID-132"/>
+    <rdfs:subClassOf rdf:nodeID="Ncbb6e582165f4c0b8e35dcb0eabded2a"/>
+    <rdfs:subClassOf rdf:nodeID="Ndeec19a13b5041898edd147b4ff9024b"/>
+    <rdfs:label xml:lang="en">District_GID-46045</rdfs:label>
+    <rdfs:label xml:lang="mn">дүүрэг</rdfs:label>
+    <rdfs:comment xml:lang="en">a region marked off for administrative or other purposes</rdfs:comment>
+    <rdfs:comment xml:lang="mn">засаг захиргааны болон бусад зорилгоор заагласан бүс нутаг</rdfs:comment>
+    <conceptId>UKC-45222</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/AdministrativeArea"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_wikidataId_GID-39085">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_wikidataId_GID-39085</rdfs:label>
+    <rdfs:label xml:lang="mn">Wikidata дугаар</rdfs:label>
+    <rdfs:comment xml:lang="en">External Wikidata Q-identifier used for cross-source linking.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Wikidata дахь Q-ээр эхэлсэн таних дугаар.</rdfs:comment>
+    <conceptId>UKC-38423</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/sameAs"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd43d066c5ace4ffc8a722e09ef3ac23b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_language_GID-33764"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Organization_GID-43544"/>
+    <rdfs:subClassOf rdf:nodeID="N0de353e7931340928d62cd6409b1aba1"/>
+    <rdfs:subClassOf rdf:nodeID="N74a37a686ee9425390d0fbe1b584484e"/>
+    <rdfs:subClassOf rdf:nodeID="N11152a7c98ac4bd985b51d80189a6dee"/>
+    <rdfs:subClassOf rdf:nodeID="N94bb1f64032e4b91aee497358e144422"/>
+    <rdfs:subClassOf rdf:nodeID="N6ffac772a81a4d5e85260b91974598ec"/>
+    <rdfs:subClassOf rdf:nodeID="Nca5457a0982d4b34b56a03c05bf1b442"/>
+    <rdfs:subClassOf rdf:nodeID="N4ef5a6574bb246078de7d6c10fa7a06f"/>
+    <rdfs:subClassOf rdf:nodeID="N9a2571a1886d46ae99f506b7c9e97be5"/>
+    <rdfs:subClassOf rdf:nodeID="N1e419fc674ae41c5bc159f172347ef32"/>
+    <rdfs:label xml:lang="en">FoodEstablishment_KGE24-UBFF-0016</rdfs:label>
+    <rdfs:label xml:lang="mn">хоолны газар</rdfs:label>
+    <rdfs:comment xml:lang="en">A food-related business.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоол хүнстэй холбоотой бизнес.</rdfs:comment>
+    <conceptId>KGE24-UBFF-0016</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/FoodEstablishment"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N16a34e1c46164d2cb8a961fc6178e679">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_ratingValue_GID-31336"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd851cdc733554c42a08434ca05a2e5f4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_closes_GID-112361"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_price_GID-70571">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label xml:lang="en">has_price_GID-70571</rdfs:label>
+    <rdfs:label xml:lang="mn">үнэ</rdfs:label>
+    <rdfs:comment xml:lang="en">the amount of money needed to purchase something</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Аливаа зүйлийг худалдаж авахад шаардлагатай мөнгөний хэмжээ.</rdfs:comment>
+    <conceptId>UKC-62880</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/price"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#MenuItem_KGE24-UBFF-0018"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Intangible_GID-103"/>
+    <rdfs:subClassOf rdf:nodeID="Nb0dd8c03c482433ab51f32159a51efa7"/>
+    <rdfs:subClassOf rdf:nodeID="Nb17ae85690aa4ca19552f7579acb6d07"/>
+    <rdfs:subClassOf rdf:nodeID="Nd851cdc733554c42a08434ca05a2e5f4"/>
+    <rdfs:subClassOf rdf:nodeID="N6865bc719f094f65829d5cbb58abc383"/>
+    <rdfs:subClassOf rdf:nodeID="N3fc4296002a547e59a91bc7e030725c0"/>
+    <rdfs:label xml:lang="en">OpeningHours_GID-80505</rdfs:label>
+    <rdfs:label xml:lang="mn">ажиллах цаг</rdfs:label>
+    <rdfs:comment xml:lang="en">A structured value providing information about the opening hours of a place or a certain service inside a place.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Газар эсвэл түүний доторх тодорхой үйлчилгээний ажиллах цагийн тухай мэдээлэл өгдөг бүтэцтэй утга.</rdfs:comment>
+    <conceptId>UKC-72812</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/OpeningHoursSpecification"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_servesCuisine_GID-106074">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Cuisine_GID-40725"/>
+    <rdfs:label xml:lang="en">has_servesCuisine_GID-106074</rdfs:label>
+    <rdfs:label xml:lang="mn">хоолоор үйлчлэх</rdfs:label>
+    <rdfs:comment xml:lang="en">provide (usually but not necessarily food)</rdfs:comment>
+    <rdfs:comment xml:lang="mn">(Ихэвчлэн хоол) өгөх, хангах.</rdfs:comment>
+    <conceptId>UKC-98323</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/servesCuisine"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_latitude_GID-46263">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">has_latitude_GID-46263</rdfs:label>
+    <rdfs:label xml:lang="mn">өргөрөг</rdfs:label>
+    <rdfs:comment xml:lang="en">the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself</rdfs:comment>
+    <rdfs:comment xml:lang="mn">огторгуйн биетийн экватор болон экватортой параллель огторгуйн биетийг тойрсон хуурмаг шулуун хоорондох өнцгөн зай</rdfs:comment>
+    <conceptId>UKC-45423</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/latitude"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Place_GID-132"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_belongsToCuisine_GID-113853">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Cuisine_GID-40725"/>
+    <rdfs:label xml:lang="en">has_belongsToCuisine_GID-113853</rdfs:label>
+    <rdfs:label xml:lang="mn">хамаарах</rdfs:label>
+    <rdfs:comment xml:lang="en">be classified with</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Тодорхой анги, ангилалд зөв хамаарах.</rdfs:comment>
+    <conceptId>UKC-106102</conceptId>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Dish_GID-40660"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_deliversToDistrict_GID-107470">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#District_GID-46045"/>
+    <rdfs:label xml:lang="en">has_deliversToDistrict_GID-107470</rdfs:label>
+    <rdfs:label xml:lang="mn">хүргэх</rdfs:label>
+    <rdfs:comment xml:lang="en">bring to a destination, make a delivery</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Очих газарт нь хүргэх, хүргэлт хийх.</rdfs:comment>
+    <conceptId>UKC-99719</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/areaServed"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_language_GID-33764">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_language_GID-33764</rdfs:label>
+    <rdfs:label xml:lang="mn">хэл</rdfs:label>
+    <rdfs:comment xml:lang="en">a systematic means of communicating by the use of sounds or conventional symbols</rdfs:comment>
+    <rdfs:comment xml:lang="mn">дуу чимээ эсвэл уламжлалт тэмдэг хэрэглэх замаар системтэйгээр харилцах арга хэрэгсэл</rdfs:comment>
+    <conceptId>UKC-33289</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/inLanguage"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Menu_GID-34804"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_typicallyContains_GID-113311">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Ingredient_GID-42332"/>
+    <rdfs:label xml:lang="en">has_typicallyContains_GID-113311</rdfs:label>
+    <rdfs:label xml:lang="mn">агуулах</rdfs:label>
+    <rdfs:comment xml:lang="en">include or contain; have as a component</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Бүрэлдэхүүн хэсэг болгон агуулах.</rdfs:comment>
+    <conceptId>UKC-105560</conceptId>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Dish_GID-40660"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#conceptId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:comment xml:lang="en">ConceptID of the concept in the project language resource (UKC-&lt;id&gt;, a vocabulary IRI, or KGE24-UBFF-&lt;n&gt;)</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0dd8c03c482433ab51f32159a51efa7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_dayOfWeek_GID-80754"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31931799fd9546c7864bcfb63c2bcc5f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_retrievalDate_GID-80741"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb17ae85690aa4ca19552f7579acb6d07">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_opens_GID-112360"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_name_GID-2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_name_GID-2</rdfs:label>
+    <rdfs:label xml:lang="mn">нэр</rdfs:label>
+    <rdfs:comment xml:lang="en">a language unit by which a person or thing is known</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүн эсвэл зүйлийг нэрлэдэг хэлний нэгж</rdfs:comment>
+    <conceptId>UKC-2</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/name"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Intangible_GID-103">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:label xml:lang="en">schema:Intangible_GID-103</rdfs:label>
+    <rdfs:comment xml:lang="en">a general concept formed by extracting common features from specific examples</rdfs:comment>
+    <conceptId>UKC-21</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/Intangible"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na265ddee8af6484ea2edf2631a7e7a22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_branch_GID-45385"/>
+    <owl:someValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_branch_GID-45385">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+    <rdfs:label xml:lang="en">has_branch_GID-45385</rdfs:label>
+    <rdfs:label xml:lang="mn">салбартай</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a restaurant brand or chain to one of its physical branch establishments.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Брэнд буюу сүлжээг түүний нэг салбар хоолны газартай холбоно.</rdfs:comment>
+    <conceptId>UKC-44590</conceptId>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Brand_GID-43714"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_socialMediaUrl_GID-34123">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_socialMediaUrl_GID-34123</rdfs:label>
+    <rdfs:label xml:lang="mn">сошиал хаяг</rdfs:label>
+    <rdfs:comment xml:lang="en">Public social media profile URL (e.g., Facebook, Instagram).</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоолны газар, брэндийн нийгмийн сүлжээн дэх хуудасны хаяг (Facebook, Instagram).</rdfs:comment>
+    <conceptId>UKC-33647</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/sameAs"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Organization_GID-43544"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_offersMenu_GID-111716">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Menu_GID-34804"/>
+    <rdfs:label xml:lang="en">has_offersMenu_GID-111716</rdfs:label>
+    <rdfs:label xml:lang="mn">санал болгох</rdfs:label>
+    <rdfs:comment xml:lang="en">make available or accessible, provide or furnish</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Бэлэн, хүртээмжтэй болгох, хангах.</rdfs:comment>
+    <conceptId>UKC-103965</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/hasMenu"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_establishmentType_GID-31834">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_establishmentType_GID-31834</rdfs:label>
+    <rdfs:label xml:lang="mn">газрын төрөл</rdfs:label>
+    <rdfs:comment xml:lang="en">Category of food establishment (restaurant, cafe, or fast-food outlet).</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоолны газрын төрөл: ресторан, кафе эсвэл түргэн хоолны газар.</rdfs:comment>
+    <conceptId>UKC-31362</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/additionalType"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_retrievalDate_GID-80741">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">has_retrievalDate_GID-80741</rdfs:label>
+    <rdfs:label xml:lang="mn">татсан огноо</rdfs:label>
+    <rdfs:comment xml:lang="en">Date on which the snapshot data was collected from the source.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Эх сурвалжаас өгөгдлийг цуглуулсан огноо.</rdfs:comment>
+    <conceptId>UKC-73018</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/dateModified"/>
+    <rdfs:domain rdf:nodeID="N68c3c1df6a5b43389c3e31a460f55cea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09eb5b666f994bc8affb7ff0e435d441">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_belongsToCuisine_GID-113853"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onClass rdf:resource="http://knowdive.disi.unitn.it/etype#Cuisine_GID-40725"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DeliveryPlatform_KGE24-UBFF-0002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Organization_GID-43544"/>
+    <rdfs:subClassOf rdf:nodeID="Nea1209c0890a43aabb12f0762cc859cd"/>
+    <rdfs:label xml:lang="en">DeliveryPlatform_KGE24-UBFF-0002</rdfs:label>
+    <rdfs:label xml:lang="mn">хүргэлтийн платформ</rdfs:label>
+    <rdfs:comment xml:lang="en">An online platform through which food establishments receive orders and deliver food (e.g., TokTok).</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоолны газрууд захиалга хүлээн авч, хоол хүргэдэг онлайн үйлчилгээ (жишээ нь TokTok).</rdfs:comment>
+    <conceptId>KGE24-UBFF-0002</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/Organization"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3dc30328680f48e1835e8a490b602f8d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_recipeIngredient_GID-42332"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Ingredient_GID-42332"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#MenuItem_KGE24-UBFF-0018">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Intangible_GID-103"/>
+    <rdfs:subClassOf rdf:nodeID="Ncce565a7302149e79a7250622c254d0b"/>
+    <rdfs:subClassOf rdf:nodeID="N7d0aed62c2fb46b9bc0ab0809957d310"/>
+    <rdfs:subClassOf rdf:nodeID="N3dc30328680f48e1835e8a490b602f8d"/>
+    <rdfs:label xml:lang="en">MenuItem_KGE24-UBFF-0018</rdfs:label>
+    <rdfs:label xml:lang="mn">цэсний хоол</rdfs:label>
+    <rdfs:comment xml:lang="en">A food or drink item listed in a menu or menu section.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Цэс эсвэл цэсний хэсэгт бичигдсэн хоол эсвэл ундаа.</rdfs:comment>
+    <conceptId>KGE24-UBFF-0018</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/MenuItem"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_districtCode_GID-39085">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_districtCode_GID-39085</rdfs:label>
+    <rdfs:label xml:lang="mn">дүүргийн код</rdfs:label>
+    <rdfs:comment xml:lang="en">Standardized short code identifying an Ulaanbaatar district.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Улаанбаатарын дүүргийн товч код (СБД, ЧД, БГД, ХУД).</rdfs:comment>
+    <conceptId>UKC-38423</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/identifier"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#District_GID-46045"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Entity_GID_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Entity_GID_1</rdfs:label>
+    <conceptId>UKC-1</conceptId>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf269a6500eda46c4879bd643b634efd9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_ingredientCategory_GID-31828"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#IngredientCategory_KGE24-UBFF-0001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place_GID-132">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:label xml:lang="en">schema:Place_GID-132</rdfs:label>
+    <rdfs:label xml:lang="mn">Байрлал</rdfs:label>
+    <rdfs:comment xml:lang="en">a point or extent in space</rdfs:comment>
+    <conceptId>UKC-50</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/Place"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_reviewCount_GID-72085">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    <rdfs:label xml:lang="en">has_reviewCount_GID-72085</rdfs:label>
+    <rdfs:label xml:lang="mn">сэтгэгдлийн тоо</rdfs:label>
+    <rdfs:comment xml:lang="en">The count of total number of reviews.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Сэтгэгдлийн нийт тоо.</rdfs:comment>
+    <conceptId>UKC-64394</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/reviewCount"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Rating_GID-31330"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Menu_GID-34804">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#CreativeWork_GID-16921"/>
+    <rdfs:subClassOf rdf:nodeID="N24bcf056da4d4cd0b76f369fb6ad63ca"/>
+    <rdfs:subClassOf rdf:nodeID="Nd43d066c5ace4ffc8a722e09ef3ac23b"/>
+    <rdfs:subClassOf rdf:nodeID="N31931799fd9546c7864bcfb63c2bcc5f"/>
+    <rdfs:subClassOf rdf:nodeID="N9d4d8b68718e495895be3d91a21537a1"/>
+    <rdfs:label xml:lang="en">Menu_GID-34804</rdfs:label>
+    <rdfs:label xml:lang="mn">хоолны цэс</rdfs:label>
+    <rdfs:comment xml:lang="en">a list of dishes available at a restaurant</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоолны газарт захиалж болох хоол, ундааны жагсаалт.</rdfs:comment>
+    <conceptId>UKC-34190</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/Menu"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_menuItem_GID-19608">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#MenuItem_KGE24-UBFF-0018"/>
+    <rdfs:label xml:lang="en">has_menuItem_GID-19608</rdfs:label>
+    <rdfs:label xml:lang="mn">цэсэнд багтдаг</rdfs:label>
+    <rdfs:comment xml:lang="en">A food or drink item contained in a menu or menu section.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Цэс эсвэл цэсний хэсэгт багтсан хоол эсвэл ундаа.</rdfs:comment>
+    <conceptId>UKC-19229</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/hasMenuItem"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Menu_GID-34804"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_dietaryOption_GID-40667">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_dietaryOption_GID-40667</rdfs:label>
+    <rdfs:comment xml:lang="en">a prescribed selection of foods</rdfs:comment>
+    <conceptId>UKC-39997</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/suitableForDiet"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ae044c71e474b17a514e6c1b402ae80">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_reviewCount_GID-72085"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Brand_GID-43714">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Organization_GID-43544"/>
+    <rdfs:subClassOf rdf:nodeID="Na265ddee8af6484ea2edf2631a7e7a22"/>
+    <rdfs:label xml:lang="en">Brand_GID-43714</rdfs:label>
+    <rdfs:label xml:lang="mn">сүлжээ</rdfs:label>
+    <rdfs:comment xml:lang="en">a number of similar establishments (stores or restaurants or banks or hotels or theaters) under one ownership</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Нэг эзэмшлийн дор ажилладаг ижил төрлийн дэлгүүр, ресторан, банк, зочид буудлын бүлэг.</rdfs:comment>
+    <conceptId>UKC-42927</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/Brand"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24bcf056da4d4cd0b76f369fb6ad63ca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_source_GID-35781"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N58f9856e26534671bc4378a3bea900ed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_source_GID-35781"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_source_GID-35781">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_source_GID-35781</rdfs:label>
+    <rdfs:label xml:lang="mn">эх сурвалж</rdfs:label>
+    <rdfs:comment xml:lang="en">a document (or organization) from which information is obtained</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Мэдээлэл авсан баримт бичиг эсвэл байгууллага.</rdfs:comment>
+    <conceptId>UKC-35156</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/provider"/>
+    <rdfs:domain rdf:nodeID="Na48a25c988b848e0a66c54f4ec0d83be"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d4d8b68718e495895be3d91a21537a1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_menuItem_GID-19608"/>
+    <owl:someValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#MenuItem_KGE24-UBFF-0018"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_boundary_GID-73920">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_boundary_GID-73920</rdfs:label>
+    <rdfs:label xml:lang="mn">хил хязгаар</rdfs:label>
+    <rdfs:comment xml:lang="en">a line determining the limits of an area</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Газар нутгийн хязгаарыг тогтоох шугам.</rdfs:comment>
+    <conceptId>UKC-66229</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/geo"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#District_GID-46045"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_phone_GID-34494">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_phone_GID-34494</rdfs:label>
+    <rdfs:label xml:lang="mn">утасны дугаар</rdfs:label>
+    <rdfs:comment xml:lang="en">the number is used in calling a particular telephone</rdfs:comment>
+    <rdfs:comment xml:lang="mn">дуудлага хийхэд хэрэглэгддэг тогтмол байдаг утасны дугаар</rdfs:comment>
+    <conceptId>UKC-34007</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/telephone"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Organization_GID-43544"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_longitude_GID-46270">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    <rdfs:label xml:lang="en">has_longitude_GID-46270</rdfs:label>
+    <rdfs:label xml:lang="mn">уртраг</rdfs:label>
+    <rdfs:comment xml:lang="en">the angular distance between a point on any meridian and the prime meridian at Greenwich</rdfs:comment>
+    <rdfs:comment xml:lang="mn">аливаа голч дээрх цэг болон Грийнвич дээрх анхдагч голчийн хоорондох өнцгөн зай</rdfs:comment>
+    <conceptId>UKC-45429</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/longitude"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Place_GID-132"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndeec19a13b5041898edd147b4ff9024b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_boundary_GID-73920"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Address_GID-45803">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place_GID-132"/>
+    <rdfs:subClassOf rdf:nodeID="N541c924774c94df099b7f6fa5ed14cc4"/>
+    <rdfs:subClassOf rdf:nodeID="N7e3e779d0a7740ed99ce5961356c29c5"/>
+    <rdfs:label xml:lang="en">Address_GID-45803</rdfs:label>
+    <rdfs:label xml:lang="mn">хаяг</rdfs:label>
+    <rdfs:comment xml:lang="en">the place where a person or organization can be found or communicated with</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүн, байгууллагын байршилын байгаа газрын мэдээлэл</rdfs:comment>
+    <conceptId>UKC-45004</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/PostalAddress"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncbb6e582165f4c0b8e35dcb0eabded2a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_districtCode_GID-39085"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_correspondsToDish_GID-113444">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Dish_GID-40660"/>
+    <rdfs:label xml:lang="en">has_correspondsToDish_GID-113444</rdfs:label>
+    <rdfs:label xml:lang="mn">тохирох</rdfs:label>
+    <rdfs:comment xml:lang="en">be compatible, similar or consistent; coincide in their characteristics</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Шинж чанараараа нийцэх, давхцах.</rdfs:comment>
+    <conceptId>UKC-105693</conceptId>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#MenuItem_KGE24-UBFF-0018"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_platformUrl_GID-34123">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_platformUrl_GID-34123</rdfs:label>
+    <rdfs:label xml:lang="mn">платформын вэб хаяг</rdfs:label>
+    <rdfs:comment xml:lang="en">URL of the item.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Тухайн зүйлийн URL хаяг.</rdfs:comment>
+    <conceptId>UKC-33647</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/url"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#DeliveryPlatform_KGE24-UBFF-0002"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4ef5a6574bb246078de7d6c10fa7a06f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_servesCuisine_GID-106074"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Cuisine_GID-40725"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Dish_GID-40660">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Food_GID-123"/>
+    <rdfs:subClassOf rdf:nodeID="N09eb5b666f994bc8affb7ff0e435d441"/>
+    <rdfs:subClassOf rdf:nodeID="N60a56d1ff0b54d1ea59de7c9b6101e7f"/>
+    <rdfs:label xml:lang="en">Dish_GID-40660</rdfs:label>
+    <rdfs:label xml:lang="mn">хоол</rdfs:label>
+    <rdfs:comment xml:lang="en">a particular item of prepared food</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Бэлтгэсэн хоолны тодорхой нэг зүйл (жишээ нь бууз, хуушуур).</rdfs:comment>
+    <conceptId>UKC-39990</conceptId>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a2571a1886d46ae99f506b7c9e97be5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_offersMenu_GID-111716"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Menu_GID-34804"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ned585723de4d449da5d73f28a72eb9c0">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Rating_GID-31330"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_ingredientCategory_GID-31828">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#IngredientCategory_KGE24-UBFF-0001"/>
+    <rdfs:label xml:lang="en">has_ingredientCategory_GID-31828</rdfs:label>
+    <rdfs:label xml:lang="mn">ангилалд багтдаг</rdfs:label>
+    <rdfs:comment xml:lang="en">Assigns an ingredient to a food/dietary category (e.g., meat, dairy, vegetable, grain).</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Орцыг хүнсний ангилалд (мах, сүүн бүтээгдэхүүн г.м.) хамааруулна.</rdfs:comment>
+    <conceptId>UKC-31356</conceptId>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Ingredient_GID-42332"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Restaurant_GID-22500">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+    <rdfs:label xml:lang="en">Restaurant_GID-22500</rdfs:label>
+    <rdfs:label xml:lang="mn">ресторан</rdfs:label>
+    <rdfs:comment xml:lang="en">a building where people go to eat</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүмүүс хоол идэхээр явах газар</rdfs:comment>
+    <conceptId>UKC-22077</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/Restaurant"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e419fc674ae41c5bc159f172347ef32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_dietaryOption_GID-40667"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_streetAddress_GID-45807">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_streetAddress_GID-45807</rdfs:label>
+    <rdfs:label xml:lang="mn">гудамжны хаяг</rdfs:label>
+    <rdfs:comment xml:lang="en">The street address. For example, 1600 Amphitheatre Pkwy.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Гудамжны хаяг. Жишээ нь, 1600 Amphitheatre Pkwy.</rdfs:comment>
+    <conceptId>UKC-45008</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/streetAddress"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Address_GID-45803"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_dayOfWeek_GID-80754">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_dayOfWeek_GID-80754</rdfs:label>
+    <rdfs:label xml:lang="mn">гараг</rdfs:label>
+    <rdfs:comment xml:lang="en">any one of the seven days in a week</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Долоо хоногийн долоон өдрийн аль нэг.</rdfs:comment>
+    <conceptId>UKC-73028</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/dayOfWeek"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_closesNextDay_KGE24-UBFF-0008">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="en">has_closesNextDay_KGE24-UBFF-0008</rdfs:label>
+    <rdfs:label xml:lang="mn">маргааш нь хаадаг</rdfs:label>
+    <rdfs:comment xml:lang="en">Flag indicating that the closing time falls after midnight on the next calendar day.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хаах цаг шөнө дундаас хойш, дараагийн өдөрт ордог эсэхийг заана.</rdfs:comment>
+    <conceptId>KGE24-UBFF-0008</conceptId>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N11152a7c98ac4bd985b51d80189a6dee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_openingHours_GID-80505"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#IngredientCategory_KGE24-UBFF-0001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Intangible_GID-103"/>
+    <rdfs:label xml:lang="en">IngredientCategory_KGE24-UBFF-0001</rdfs:label>
+    <rdfs:label xml:lang="mn">орцны ангилал</rdfs:label>
+    <rdfs:comment xml:lang="en">A taxonomic grouping used to classify ingredients (e.g., meat, dairy, vegetable, grain).</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Орцыг ангилах бүлэг (жишээ нь мах, сүүн бүтээгдэхүүн, хүнсний ногоо).</rdfs:comment>
+    <conceptId>KGE24-UBFF-0001</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/CategoryCode"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na48a25c988b848e0a66c54f4ec0d83be">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N2747ec3ce9b14bedb1400c82b4f4278e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_openingHours_GID-80505">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505"/>
+    <rdfs:label xml:lang="en">has_openingHours_GID-80505</rdfs:label>
+    <rdfs:label xml:lang="mn">ажиллах цагтай</rdfs:label>
+    <rdfs:comment xml:lang="en">The opening hours of a certain place.</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Тодорхой газрын ажиллах цаг.</rdfs:comment>
+    <conceptId>UKC-72812</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/openingHoursSpecification"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_address_GID-45803">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Address_GID-45803"/>
+    <rdfs:label xml:lang="en">has_address_GID-45803</rdfs:label>
+    <rdfs:label xml:lang="mn">хаяг</rdfs:label>
+    <rdfs:comment xml:lang="en">the place where a person or organization can be found or communicated with</rdfs:comment>
+    <rdfs:comment xml:lang="mn">хүн, байгууллагын байршилын байгаа газрын мэдээлэл</rdfs:comment>
+    <conceptId>UKC-45004</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/address"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_website_GID-34126">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">has_website_GID-34126</rdfs:label>
+    <rdfs:label xml:lang="mn">вэбсайт</rdfs:label>
+    <rdfs:comment xml:lang="en">a computer connected to the internet that maintains a series of web pages on the World Wide Web</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Интернэтэд холбогдсон, вэб хуудсуудыг агуулдаг компьютер буюу сайт.</rdfs:comment>
+    <conceptId>UKC-33650</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/url"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Organization_GID-43544"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_locatedInDistrict_GID-93733">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#District_GID-46045"/>
+    <rdfs:label xml:lang="en">has_locatedInDistrict_GID-93733</rdfs:label>
+    <rdfs:label xml:lang="mn">байрладаг</rdfs:label>
+    <rdfs:comment xml:lang="en">situated in a particular spot or position</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Тодорхой газар, байрлалд оршдог.</rdfs:comment>
+    <conceptId>UKC-85982</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/containedInPlace"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Address_GID-45803"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naefea3749a46455ba230730eaa22dbd4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_retrievalDate_GID-80741"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94bb1f64032e4b91aee497358e144422">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_rating_GID-31330"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Rating_GID-31330"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Organization_GID-43544">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:label xml:lang="en">schema:Organization_GID-43544</rdfs:label>
+    <rdfs:label xml:lang="mn">Хамт Олон</rdfs:label>
+    <rdfs:comment xml:lang="en">a group of people who work together</rdfs:comment>
+    <conceptId>UKC-42870</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/Organization"/>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N74a37a686ee9425390d0fbe1b584484e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_address_GID-45803"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://knowdive.disi.unitn.it/etype#Address_GID-45803"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb51a22684e6142e084ca5daf5e25ef1d">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Menu_GID-34804"/>
+    <rdf:rest rdf:nodeID="Ned585723de4d449da5d73f28a72eb9c0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_rating_GID-31330">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Rating_GID-31330"/>
+    <rdfs:label xml:lang="en">has_rating_GID-31330</rdfs:label>
+    <rdfs:label xml:lang="mn">үнэлгээ</rdfs:label>
+    <rdfs:comment xml:lang="en">an appraisal of the value of something</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Аливаа зүйлийн үнэ цэнийн үнэлгээ.</rdfs:comment>
+    <conceptId>UKC-30858</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/aggregateRating"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#FoodEstablishment_KGE24-UBFF-0016"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncce565a7302149e79a7250622c254d0b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_price_GID-70571"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_recipeIngredient_GID-42332">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Ingredient_GID-42332"/>
+    <rdfs:label xml:lang="en">has_recipeIngredient_GID-42332</rdfs:label>
+    <rdfs:label xml:lang="mn">орц</rdfs:label>
+    <rdfs:comment xml:lang="en">food that is a component of a mixture in cooking</rdfs:comment>
+    <rdfs:comment xml:lang="mn">Хоол хийхэд хольцын бүрэлдэхүүн болох хүнс.</rdfs:comment>
+    <conceptId>UKC-41662</conceptId>
+    <rdfs:seeAlso rdf:resource="https://schema.org/recipeIngredient"/>
+    <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#MenuItem_KGE24-UBFF-0018"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6865bc719f094f65829d5cbb58abc383">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_closesNextDay_KGE24-UBFF-0008"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fc4296002a547e59a91bc7e030725c0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_source_GID-35781"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N60a56d1ff0b54d1ea59de7c9b6101e7f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_typicallyContains_GID-113311"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Ingredient_GID-42332"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/ubff/teleontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">UB Food Finder KG - teleontology</rdfs:label>
+    <rdfs:comment xml:lang="en">Knowledge teleontology: the ER entity types aligned to their general types (schema.org classes with UKC GIDs, and the UKC concept food), under Entity_GID_1.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea1209c0890a43aabb12f0762cc859cd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_platformUrl_GID-34123"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d0aed62c2fb46b9bc0ab0809957d310">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_correspondsToDish_GID-113444"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Dish_GID-40660"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N541c924774c94df099b7f6fa5ed14cc4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_streetAddress_GID-45807"/>
+    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Food_GID-123">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Entity_GID_1"/>
+    <rdfs:label xml:lang="en">Food_GID-123</rdfs:label>
+    <rdfs:label xml:lang="mn">Хоол</rdfs:label>
+    <rdfs:comment xml:lang="en">any substance that can be metabolized by an organism to give energy and build tissue</rdfs:comment>
+    <conceptId>UKC-41</conceptId>
+    <isEtype rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isEtype>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca5457a0982d4b34b56a03c05bf1b442">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_listedOnPlatform_GID-112574"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#DeliveryPlatform_KGE24-UBFF-0002"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2747ec3ce9b14bedb1400c82b4f4278e">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Menu_GID-34804"/>
+    <rdf:rest rdf:nodeID="Ndac3179011174032ae4f10d7bd7851de"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ffac772a81a4d5e85260b91974598ec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_deliversToDistrict_GID-107470"/>
+    <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#District_GID-46045"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb5d649351f54ac7b65181998ab862e3">
+    <rdf:first rdf:resource="http://knowdive.disi.unitn.it/etype#Rating_GID-31330"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#isEtype">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

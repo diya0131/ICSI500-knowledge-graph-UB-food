@@ -1,0 +1,1518 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foodestablishment: <http://knowdive.disi.unitn.it/ubff/entity/FoodEstablishment/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+foodestablishment:UBFF-E-0001 dct:source "agent:agent-2026-12-09",
+        "osm:node/3913455477",
+        "overture:c78596d0-9a49-4959-b7ce-1b94623280d4",
+        "toktok:AEA1wXkBCp9seQZHxOmj" ;
+    prov:wasDerivedFrom <http://nazo-group.com/>,
+        <https://www.openstreetmap.org/node/3913455477> .
+
+foodestablishment:UBFF-E-0002 dct:source "agent:agent-2026-12-09",
+        "osm:node/3900025306",
+        "overture:d32dcac4-8a0b-4e25-898f-875e0ed569ad",
+        "toktok:NphpeHwBF1u4GSiArXlJ" ;
+    prov:wasDerivedFrom <https://ikon.mn/n/344f>,
+        <https://www.openstreetmap.org/node/3900025306> .
+
+foodestablishment:UBFF-E-0003 dct:source "osm:node/2321950637",
+        "overture:b6f214d0-bb3d-4508-9ef4-c937dd74f259",
+        "toktok:JxM1wXkBEqB__v5RbdgE" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/2321950637> .
+
+foodestablishment:UBFF-E-0004 dct:source "agent:agent-2026-12-09",
+        "osm:node/2293321275",
+        "overture:6dcc71c7-ff9b-4237-8c07-76ef0b86b926",
+        "toktok:iBM3wXkBEqB__v5RDdhA" ;
+    prov:wasDerivedFrom <http://nazo-group.com/>,
+        <https://www.openstreetmap.org/node/2293321275> .
+
+foodestablishment:UBFF-E-0005 dct:source "agent:agent-2026-12-09",
+        "osm:node/2321808641",
+        "overture:ba890ed7-a74e-4ed2-9f34-6b233a252212",
+        "toktok:NhM1wXkBEqB__v5RrNgG" ;
+    prov:wasDerivedFrom <http://nazo-group.com/>,
+        <https://www.openstreetmap.org/node/2321808641> .
+
+foodestablishment:UBFF-E-0006 dct:source "agent:agent-2026-12-09",
+        "osm:node/4677282500",
+        "overture:638c45ac-4e7f-47f9-9bb7-0c63c5c4f336",
+        "toktok:bphweHwBF1u4GSiA6Hnb" ;
+    prov:wasDerivedFrom <https://ikon.mn/n/344f>,
+        <https://www.openstreetmap.org/node/4677282500> .
+
+foodestablishment:UBFF-E-0007 dct:source "osm:node/4420347265",
+        "overture:1e391873-8897-433b-a30f-ea5b2fddeb65",
+        "toktok:qM-p_Z0B_DFcVpKa9_C-" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/4420347265> .
+
+foodestablishment:UBFF-E-0008 dct:source "agent:agent-2026-11-19",
+        "osm:node/2520777873",
+        "overture:b9414249-ba05-4d42-a904-de57f218c130",
+        "toktok:9kGriXoBCp9seQZHO0yJ" ;
+    prov:wasDerivedFrom <https://www.facebook.com/557717634649293>,
+        <https://www.openstreetmap.org/node/2520777873> .
+
+foodestablishment:UBFF-E-0009 dct:source "osm:node/3279726202",
+        "overture:e459febd-56cf-4743-895c-865724be5717",
+        "toktok:tkF0VnoBCp9seQZH2jCR" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3279726202> .
+
+foodestablishment:UBFF-E-0010 dct:source "osm:node/4559957690",
+        "overture:4da5e0a0-693f-41cf-a90c-3f83fb713d56",
+        "toktok:3cBmS5kBUuAMVmgQqSmt" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/4559957690> .
+
+foodestablishment:UBFF-E-0011 dct:source "agent:agent-2026-12-09",
+        "osm:node/6066771481",
+        "overture:e3f8f093-2ee9-4100-9a18-e60939c611bd",
+        "toktok:ZZR-4nsB6O6jHfuWSw6U" ;
+    prov:wasDerivedFrom <https://evendo.com/locations/mongolia/selenge-river-basin/restaurant/asiana-central-restaurant>,
+        <https://www.openstreetmap.org/node/6066771481> .
+
+foodestablishment:UBFF-E-0012 dct:source "agent:agent-2026-12-09",
+        "osm:node/5742726121",
+        "overture:7b1f82ba-b1fb-46fa-b87e-35ea9e8c5df0",
+        "toktok:kBM3wXkBEqB__v5RK9i-" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/2615344>,
+        <https://www.openstreetmap.org/node/5742726121> .
+
+foodestablishment:UBFF-E-0013 dct:source "osm:node/4310331989",
+        "overture:87dd3244-0e2f-4fa7-94a7-ae232bce4650",
+        "toktok:DHW3hJ0BA6_Zux_hMUh-" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/4310331989> .
+
+foodestablishment:UBFF-E-0014 dct:source "osm:node/2280812914",
+        "overture:d80540d0-2c49-4881-b918-d81c675289af",
+        "toktok:DJRueHwB6O6jHfuWxT1O" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/2280812914> .
+
+foodestablishment:UBFF-E-0015 dct:source "osm:node/3900962218",
+        "overture:7fbf86b5-4cff-4619-bc10-8d2ecd8dc28a",
+        "toktok:xTj51J4BsEVY-4DJoe9P" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3900962218> .
+
+foodestablishment:UBFF-E-0016 dct:source "osm:node/6066772586",
+        "overture:fd9dd1b1-dbca-4e06-bd82-ff5d3dbc07e5",
+        "toktok:HhQ6WHoBEqB__v5RYhag" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/6066772586> .
+
+foodestablishment:UBFF-E-0017 dct:source "agent:agent-2026-11-19",
+        "osm:node/5248484023",
+        "overture:712a52c4-5616-49e7-ad09-cd54c6b3b9c2",
+        "toktok:AhM0wXkBEqB__v5RwtjV" ;
+    prov:wasDerivedFrom <https://choijin.mn/temple>,
+        <https://choijin.mn/temple/contact>,
+        <https://www.openstreetmap.org/node/5248484023> .
+
+foodestablishment:UBFF-E-0018 dct:source "agent:agent-2026-12-09",
+        "osm:node/3900872956",
+        "overture:7d732f39-b48a-4bfe-9400-5efe74f2f95e",
+        "toktok:6t6e3IUBJKAT7wMW8KGr" ;
+    prov:wasDerivedFrom <https://www.instagram.com/gusto_mongolia>,
+        <https://www.openstreetmap.org/node/3900872956> .
+
+foodestablishment:UBFF-E-0019 dct:source "osm:node/3674735926",
+        "overture:29cf2ced-0ca6-4264-ada3-409d6634dce3",
+        "toktok:00A1wXkBCp9seQZHCugf" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3674735926> .
+
+foodestablishment:UBFF-E-0020 dct:source "agent:agent-2026-12-09",
+        "osm:node/3674772625",
+        "overture:09b71151-62f4-42ea-bfbc-09b3d68aa18c",
+        "toktok:QxM1wXkBEqB__v5R1dih" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1560075/miko-sushi>,
+        <https://www.openstreetmap.org/node/3674772625> .
+
+foodestablishment:UBFF-E-0021 dct:source "agent:agent-2026-12-09",
+        "osm:node/2520523187",
+        "overture:5cf1745d-0dc2-45f0-a14c-e19deef8fe41",
+        "toktok:5G-GXI8Bx93-1bHIOKWJ" ;
+    prov:wasDerivedFrom <http://www.modernnomads.mn/>,
+        <http://www.modernnomads.mn/brand-modern-nomads>,
+        <https://www.openstreetmap.org/node/2520523187> .
+
+foodestablishment:UBFF-E-0022 dct:source "agent:agent-2026-11-19",
+        "osm:way/244790560",
+        "overture:ebe5520f-a6e9-4e9e-89e7-9560faa8b6cb",
+        "toktok:um-RXI8Bx93-1bHIFKhy" ;
+    prov:wasDerivedFrom <https://www.modernnomads.mn/branch-amar>,
+        <https://www.openstreetmap.org/way/244790560> .
+
+foodestablishment:UBFF-E-0023 dct:source "osm:node/2522918668",
+        "overture:8029d598-86f4-4dbc-bee5-0d69fea42b85",
+        "toktok:VRM2wXkBEqB__v5RJNgh" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/2522918668> .
+
+foodestablishment:UBFF-E-0024 dct:source "agent:agent-2026-12-09",
+        "osm:node/4029445095",
+        "overture:9c5ec7e9-5c80-49e8-a8a7-f52712d0cd7e",
+        "toktok:57cXSoYBxD6gZGjevU7C" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1560074/nagomi-japanese-restaurant-seoul-street>,
+        <https://www.openstreetmap.org/node/4029445095> .
+
+foodestablishment:UBFF-E-0025 dct:source "agent:agent-2026-12-09",
+        "osm:node/2511182241",
+        "overture:ee844109-c542-4ad0-9e6d-7634e16bc4c1",
+        "toktok:pWhjC4YB5J17nd4S9bMi" ;
+    prov:wasDerivedFrom <https://spinach.guide/venues/namaste-baga-toiruu-226874/>,
+        <https://www.openstreetmap.org/node/2511182241> .
+
+foodestablishment:UBFF-E-0026 dct:source "agent:agent-2026-11-19",
+        "osm:node/13089216342",
+        "overture:404b355d-e5c3-4c40-b157-18b5e8a39a06",
+        "toktok:jBM3wXkBEqB__v5RHdhv" ;
+    prov:wasDerivedFrom <https://namaste.mn/>,
+        <https://namaste.mn/faqs/>,
+        <https://www.openstreetmap.org/node/13089216342> .
+
+foodestablishment:UBFF-E-0027 dct:source "agent:agent-2026-12-09",
+        "osm:node/4299257493",
+        "overture:fb97b45a-2dc2-4e39-8256-8486e81b0e95",
+        "toktok:kRM3wXkBEqB__v5RLdiX" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1257609>,
+        <https://www.openstreetmap.org/node/4299257493> .
+
+foodestablishment:UBFF-E-0028 dct:source "osm:way/198673992",
+        "overture:4a589c1d-4dd9-45ea-b516-bfe62dc2c186",
+        "toktok:OEA2wXkBCp9seQZH2elF" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/way/198673992> .
+
+foodestablishment:UBFF-E-0029 dct:source "agent:agent-2026-11-19",
+        "osm:node/11066214806",
+        "overture:49165772-6046-49c0-b0a1-fde3a1727a65",
+        "toktok:VhM2wXkBEqB__v5RJtie" ;
+    prov:wasDerivedFrom <https://www.facebook.com/113732426693172>,
+        <https://www.openstreetmap.org/node/11066214806> .
+
+foodestablishment:UBFF-E-0030 dct:source "osm:node/3886158498",
+        "overture:6da1e268-3b85-4b6f-b43b-147d2e5b9a56",
+        "toktok:294n9osB3zyYcZ-AFO5e" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3886158498> .
+
+foodestablishment:UBFF-E-0031 dct:source "osm:node/3900873145",
+        "overture:10f6abda-d265-4fd8-8b95-3d931463b92b",
+        "toktok:rxwTI50BYQd4S7LSRHOr" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3900873145> .
+
+foodestablishment:UBFF-E-0032 dct:source "agent:agent-2026-12-09",
+        "osm:way/161161961",
+        "overture:1b882e2e-1131-4339-864e-36ff4d8e51e1",
+        "toktok:coveUaEB6gLLnW059bRP" ;
+    prov:wasDerivedFrom <http://www.seoulrestaurant.mn/>,
+        <https://www.openstreetmap.org/way/161161961> .
+
+foodestablishment:UBFF-E-0033 dct:source "agent:agent-2026-12-09",
+        "osm:node/7494632585",
+        "overture:ea0114f1-7892-4a6e-bff6-1bc2adad1345",
+        "toktok:wfHzkZsBYQd4S7LSc4cB" ;
+    prov:wasDerivedFrom <https://spinach.guide/venues/takesan-miso-ramen-olympic-galleria-226851/>,
+        <https://www.openstreetmap.org/node/7494632585> .
+
+foodestablishment:UBFF-E-0034 dct:source "osm:node/3900947956",
+        "overture:fe2b32e0-ce2d-4df3-ac48-63a7b197eb66",
+        "toktok:ZhM2wXkBEqB__v5RjNij" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3900947956> .
+
+foodestablishment:UBFF-E-0038 dct:source "agent:agent-2026-12-09",
+        "osm:node/3910621633",
+        "overture:658af32c-d5bc-4040-b4b6-4f71f4a6c356" ;
+    prov:wasDerivedFrom <https://www.facebook.com/gobicave>,
+        <https://www.openstreetmap.org/node/3910621633> .
+
+foodestablishment:UBFF-E-0039 dct:source "agent:agent-2026-12-09",
+        "osm:node/3907846453",
+        "overture:cb43a410-0c99-427c-92e8-517c54741824" ;
+    prov:wasDerivedFrom <https://www.facebook.com/920229271472747>,
+        <https://www.openstreetmap.org/node/3907846453> .
+
+foodestablishment:UBFF-E-0041 dct:source "osm:node/4843255121",
+        "overture:d81a067d-db14-4e21-963d-7b3c646d1b47" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/4843255121> .
+
+foodestablishment:UBFF-E-0043 dct:source "agent:agent-2026-12-09",
+        "osm:node/3912905557",
+        "overture:6af03e79-a056-475f-baf8-e4c7cc1d1a16" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3912905557>,
+        <https://www.pizzahut.mn/> .
+
+foodestablishment:UBFF-E-0045 dct:source "osm:node/3886158505",
+        "overture:229bf147-f2d9-4524-9708-7d26bd4ae47e" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3886158505> .
+
+foodestablishment:UBFF-E-0046 dct:source "osm:node/6362947687",
+        "overture:c8c4c54d-6e42-4c41-ac6d-f9aec5c94df5" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/6362947687> .
+
+foodestablishment:UBFF-E-0051 dct:source "agent:agent-2026-12-09",
+        "osm:node/3886158479",
+        "overture:e855e2b0-bd2d-4770-9ef6-1f0d744849ed" ;
+    prov:wasDerivedFrom <https://www.facebook.com/people/Broadway-40/100025107465635/>,
+        <https://www.openstreetmap.org/node/3886158479> .
+
+foodestablishment:UBFF-E-0058 dct:source "agent:agent-2026-12-09",
+        "osm:node/7611116886",
+        "overture:0b040153-b439-457d-87b4-8540648f7ae2" ;
+    prov:wasDerivedFrom <https://www.facebook.com/centralkavezocoffeeshop/>,
+        <https://www.openstreetmap.org/node/7611116886> .
+
+foodestablishment:UBFF-E-0063 dct:source "agent:agent-2026-12-09",
+        "osm:node/14026426284",
+        "overture:bf1b42a6-9232-4466-9b0b-aa3fc0b65503" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1407258279527540>,
+        <https://www.openstreetmap.org/node/14026426284> .
+
+foodestablishment:UBFF-E-0065 dct:source "agent:agent-2026-12-09",
+        "osm:node/11633777247",
+        "overture:d21c03f0-34c2-4f45-bfbe-e72771df76d0" ;
+    prov:wasDerivedFrom <https://www.facebook.com/111930494964609>,
+        <https://www.openstreetmap.org/node/11633777247> .
+
+foodestablishment:UBFF-E-0066 dct:source "osm:node/1247498155",
+        "overture:4c351d8b-2aa8-4c8b-b04b-db8a809de0c8" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/1247498155> .
+
+foodestablishment:UBFF-E-0068 dct:source "agent:agent-2026-12-09",
+        "osm:node/3669998925",
+        "overture:5bcdad38-7c10-45c7-a28b-ecb55ee05897" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3669998925>,
+        <https://www.pizzahut.mn/> .
+
+foodestablishment:UBFF-E-0071 dct:source "osm:node/2321804347",
+        "overture:20a4a9ab-1271-40b3-9602-bed006112a52" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/2321804347> .
+
+foodestablishment:UBFF-E-0077 dct:source "agent:agent-2026-12-09",
+        "osm:node/7756958085",
+        "overture:076b363e-3244-4b8d-bab5-6d3af52f91d1" ;
+    prov:wasDerivedFrom <https://www.facebook.com/RedBullRestaurant>,
+        <https://www.openstreetmap.org/node/7756958085> .
+
+foodestablishment:UBFF-E-0082 dct:source "agent:agent-2026-12-09",
+        "osm:node/11890774069",
+        "overture:7522326b-b7c2-45fc-aefe-aa59f595c77a" ;
+    prov:wasDerivedFrom <https://burgerking.mn>,
+        <https://ikon.mn/n/344f>,
+        <https://www.openstreetmap.org/node/11890774069> .
+
+foodestablishment:UBFF-E-0083 dct:source "agent:agent-2026-12-09",
+        "osm:node/9832193961",
+        "overture:14524dba-e39e-4e7f-9c9a-86042df89262" ;
+    prov:wasDerivedFrom <https://caffebene.mn/>,
+        <https://caffebene.mn/locations/khan-uul-tower>,
+        <https://www.openstreetmap.org/node/9832193961> .
+
+foodestablishment:UBFF-E-0084 dct:source "agent:agent-2026-12-09",
+        "osm:node/13920674369",
+        "overture:30d30043-1802-4246-a110-b2b472b9c1c0" ;
+    prov:wasDerivedFrom <https://caffebene.mn/>,
+        <https://caffebene.mn/locations/naadam>,
+        <https://www.openstreetmap.org/node/13920674369> .
+
+foodestablishment:UBFF-E-0086 dct:source "agent:agent-2026-12-09",
+        "osm:node/3892383011",
+        "overture:fe3e680a-1b32-4d31-8d1d-3382214f0915" ;
+    prov:wasDerivedFrom <https://www.doubleshot.mn/>,
+        <https://www.openstreetmap.org/node/3892383011> .
+
+foodestablishment:UBFF-E-0090 dct:source "osm:node/7340367558",
+        "overture:d6483378-5f99-4fd1-8b01-8a0440983936" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/7340367558> .
+
+foodestablishment:UBFF-E-0093 dct:source "agent:agent-2026-12-09",
+        "osm:node/3939190265",
+        "overture:b39b5779-a915-4014-ac50-cc06d715b4ab" ;
+    prov:wasDerivedFrom <https://www.facebook.com/137721866876845>,
+        <https://www.openstreetmap.org/node/3939190265> .
+
+foodestablishment:UBFF-E-0095 dct:source "agent:agent-2026-12-09",
+        "osm:node/4528519314",
+        "overture:c6620477-8f68-466f-8a98-dfcbbe3cb387" ;
+    prov:wasDerivedFrom <https://www.facebook.com/846414012156669>,
+        <https://www.openstreetmap.org/node/4528519314> .
+
+foodestablishment:UBFF-E-0096 dct:source "osm:node/3939190269",
+        "overture:819c3ace-7637-4ebe-af18-d39591efafa7" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3939190269> .
+
+foodestablishment:UBFF-E-0103 dct:source "agent:agent-2026-12-09",
+        "osm:node/5928074785",
+        "overture:290fff13-ed10-46ee-86e5-6d22a5c8f517" ;
+    prov:wasDerivedFrom <https://www.facebook.com/profile.php?id=1697524723844483>,
+        <https://www.openstreetmap.org/node/5928074785> .
+
+foodestablishment:UBFF-E-0106 dct:source "agent:agent-2026-12-09",
+        "osm:node/13784253235",
+        "overture:05ccc1f4-a23f-4c23-90a5-31fc418d85a8" ;
+    prov:wasDerivedFrom <http://ariganya.com/company>,
+        <https://wanderlog.com/place/details/1257626>,
+        <https://www.facebook.com/ariganya>,
+        <https://www.openstreetmap.org/node/13784253235> .
+
+foodestablishment:UBFF-E-0108 dct:source "osm:node/3669561374",
+        "overture:dd5c2518-af58-4971-b99b-ec7297b34d95" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3669561374> .
+
+foodestablishment:UBFF-E-0109 dct:source "agent:agent-2026-12-09",
+        "osm:node/7001382885",
+        "overture:9b1fd3d8-9ba8-426b-b75e-9ee541c67f7a" ;
+    prov:wasDerivedFrom <https://www.facebook.com/109747510473044>,
+        <https://www.openstreetmap.org/node/7001382885> .
+
+foodestablishment:UBFF-E-0110 dct:source "osm:node/11635070329",
+        "overture:46e7feaf-a3a1-440e-86d3-816c9148abfb" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/11635070329> .
+
+foodestablishment:UBFF-E-0113 dct:source "osm:node/2321958348",
+        "overture:e01be5a9-ae65-4446-b183-77ec10396ada" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/2321958348> .
+
+foodestablishment:UBFF-E-0117 dct:source "agent:agent-2026-12-09",
+        "osm:node/3886158492",
+        "overture:806002bd-7c24-47db-a8d4-bd7a70ddbd7a" ;
+    prov:wasDerivedFrom <http://www.duurenfood.mn/>,
+        <https://www.facebook.com/CityfoodsMongolia>,
+        <https://www.openstreetmap.org/node/3886158492> .
+
+foodestablishment:UBFF-E-0121 dct:source "osm:node/3674314326",
+        "overture:71c480e2-a30b-44b0-be4c-7ef0fc68836a" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3674314326> .
+
+foodestablishment:UBFF-E-0123 dct:source "agent:agent-2026-12-09",
+        "osm:node/12824972901",
+        "overture:de43e3f8-80f1-4233-8ea9-e6086336df19" ;
+    prov:wasDerivedFrom <https://www.facebook.com/981762195195417>,
+        <https://www.openstreetmap.org/node/12824972901> .
+
+foodestablishment:UBFF-E-0126 dct:source "agent:agent-2026-12-09",
+        "osm:node/3737565194",
+        "overture:99f10bd7-35d5-45a5-b921-70f412c0a29b" ;
+    prov:wasDerivedFrom <http://kfcmongolia.com/>,
+        <https://www.openstreetmap.org/node/3737565194> .
+
+foodestablishment:UBFF-E-0127 dct:source "agent:agent-2026-12-09",
+        "osm:node/6070158787",
+        "overture:35c6a0d9-9f44-4ceb-80dc-ccfad9fc90fb" ;
+    prov:wasDerivedFrom <http://kfcmongolia.com/>,
+        <https://www.openstreetmap.org/node/6070158787> .
+
+foodestablishment:UBFF-E-0130 dct:source "osm:node/3886158470",
+        "overture:32a9f2d6-2d07-4003-bba1-5ccb3f8f18a4" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3886158470> .
+
+foodestablishment:UBFF-E-0131 dct:source "osm:node/3093534239",
+        "overture:54a8a231-92d4-4586-a4fa-9b5aab6982ed" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3093534239> .
+
+foodestablishment:UBFF-E-0133 dct:source "osm:node/7786405809",
+        "overture:d35d57d0-7bf3-4cb9-8f05-4a08da76b16f" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/7786405809> .
+
+foodestablishment:UBFF-E-0134 dct:source "agent:agent-2026-12-09",
+        "osm:node/5187841894",
+        "overture:9556e9be-ea90-4b6b-bb9f-9e5b5bf93dca" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1186219>,
+        <https://www.facebook.com/566944393697166>,
+        <https://www.openstreetmap.org/node/5187841894> .
+
+foodestablishment:UBFF-E-0135 dct:source "osm:node/11659135490",
+        "overture:8f859b46-1195-464f-b471-791b15169cf1" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/11659135490> .
+
+foodestablishment:UBFF-E-0136 dct:source "agent:agent-2026-12-09",
+        "osm:node/6619064485",
+        "overture:bafcb9e0-aa00-4855-9a70-25a8f8d672ab" ;
+    prov:wasDerivedFrom <https://www.facebook.com/360148111196454>,
+        <https://www.openstreetmap.org/node/6619064485> .
+
+foodestablishment:UBFF-E-0139 dct:source "agent:agent-2026-12-09",
+        "osm:node/3896158889",
+        "overture:9e70de63-abdd-4bca-88ab-ae770e0f4f28" ;
+    prov:wasDerivedFrom <https://www.facebook.com/336502813053408>,
+        <https://www.openstreetmap.org/node/3896158889> .
+
+foodestablishment:UBFF-E-0142 dct:source "osm:node/3886158490",
+        "overture:7d0aebe8-9dd8-4699-b89c-93e9c9438110" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3886158490> .
+
+foodestablishment:UBFF-E-0144 dct:source "osm:node/3896158888",
+        "overture:c8d204d1-f8e7-481b-ac6d-c376ddf2fc5e" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3896158888> .
+
+foodestablishment:UBFF-E-0145 dct:source "agent:agent-2026-12-09",
+        "osm:node/3886158496",
+        "overture:7fc9827c-e18b-4acd-b732-e78f22928d09" ;
+    prov:wasDerivedFrom <https://app.wanderlog.com/place/details/1279993>,
+        <https://www.facebook.com/1463027130596689>,
+        <https://www.openstreetmap.org/node/3886158496> .
+
+foodestablishment:UBFF-E-0147 dct:source "agent:agent-2026-12-09",
+        "osm:node/4029423191",
+        "overture:edcda881-007e-4cd7-b00c-d50af2446c8f" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1835287833450587>,
+        <https://www.openstreetmap.org/node/4029423191> .
+
+foodestablishment:UBFF-E-0148 dct:source "agent:agent-2026-12-09",
+        "osm:node/5811201356",
+        "overture:36ced445-a257-4da7-a97c-abc1ce542a0e" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1186225>,
+        <https://www.facebook.com/219338218180328>,
+        <https://www.openstreetmap.org/node/5811201356> .
+
+foodestablishment:UBFF-E-0149 dct:source "osm:node/2879220390",
+        "overture:ee539b2f-0505-4825-8ebe-b4a428cf610d" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/2879220390> .
+
+foodestablishment:UBFF-E-0151 dct:source "osm:node/3886060525",
+        "overture:cfb169bb-f440-436d-a644-347c6c3d1f70" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3886060525> .
+
+foodestablishment:UBFF-E-0152 dct:source "agent:agent-2026-12-09",
+        "osm:node/2321598630",
+        "overture:84fe3c0e-4bdb-4cc5-a84e-290eed1e0aff" ;
+    prov:wasDerivedFrom <https://www.facebook.com/970502313010050>,
+        <https://www.openstreetmap.org/node/2321598630> .
+
+foodestablishment:UBFF-E-0156 dct:source "osm:node/2293341567",
+        "overture:8603da24-3e43-47fd-9449-6bcb10185f53" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/2293341567> .
+
+foodestablishment:UBFF-E-0160 dct:source "agent:agent-2026-12-09",
+        "osm:node/11683084182",
+        "overture:3fd68c7a-14d5-4824-a3d0-38f5fa85d749" ;
+    prov:wasDerivedFrom <https://www.facebook.com/108124480887951>,
+        <https://www.openstreetmap.org/node/11683084182> .
+
+foodestablishment:UBFF-E-0161 dct:source "osm:node/14003594143",
+        "overture:6d138658-c292-452e-8b5a-3d0f17a126aa" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/14003594143> .
+
+foodestablishment:UBFF-E-0162 dct:source "agent:agent-2026-12-09",
+        "osm:node/3896777481",
+        "overture:a712598e-f95c-42b6-94c0-b650a23481ed" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1257598>,
+        <https://www.facebook.com/103533741739980>,
+        <https://www.openstreetmap.org/node/3896777481> .
+
+foodestablishment:UBFF-E-0165 dct:source "agent:agent-2026-12-09",
+        "osm:node/2492506196",
+        "overture:782c7d96-3238-4cf1-816e-c83078181098" ;
+    prov:wasDerivedFrom <https://www.facebook.com/bayangolrestaurant>,
+        <https://www.openstreetmap.org/node/2492506196> .
+
+foodestablishment:UBFF-E-0166 dct:source "agent:agent-2026-12-09",
+        "osm:way/219909875",
+        "overture:b0fa3cea-01fd-4af1-812e-bafefb435951" ;
+    prov:wasDerivedFrom <https://www.facebook.com/people/Viva-Center/100054453131974/>,
+        <https://www.openstreetmap.org/way/219909875> .
+
+foodestablishment:UBFF-E-0167 dct:source "agent:agent-2026-12-09",
+        "osm:node/1247498217",
+        "overture:aba39b70-e21c-4844-8b5d-19eae26eb666" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/3053716>,
+        <https://www.facebook.com/1503971859847304>,
+        <https://www.openstreetmap.org/node/1247498217> .
+
+foodestablishment:UBFF-E-0170 dct:source "agent:agent-2026-12-09",
+        "osm:node/2505566060",
+        "overture:c65d892c-e345-40ad-bd07-69b044f1a90b" ;
+    prov:wasDerivedFrom <https://le-bistrot-francais.web.app/>,
+        <https://www.openstreetmap.org/node/2505566060> .
+
+foodestablishment:UBFF-E-0171 dct:source "agent:agent-2026-12-09",
+        "osm:node/5831498685",
+        "overture:56bf2a9c-44aa-4455-9cde-8bf224d67593" ;
+    prov:wasDerivedFrom <https://www.facebook.com/109354070801598>,
+        <https://www.openstreetmap.org/node/5831498685> .
+
+foodestablishment:UBFF-E-0173 dct:source "agent:agent-2026-12-09",
+        "osm:node/3887060457",
+        "overture:1333139e-40ac-4e5e-a3d3-5faab76bc491" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3887060457>,
+        <https://www.pizzahut.mn/> .
+
+foodestablishment:UBFF-E-0177 dct:source "agent:agent-2026-12-09",
+        "osm:node/5805970453",
+        "overture:a2daf4be-ff1d-4c21-addb-356a65b7312c" ;
+    prov:wasDerivedFrom <http://blackburger.mn/>,
+        <https://www.openstreetmap.org/node/5805970453> .
+
+foodestablishment:UBFF-E-0179 dct:source "agent:agent-2026-12-09",
+        "osm:node/5928074786",
+        "overture:19c0f6cf-cfd8-4666-9b30-1ef1ba31b4d4" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/5928074786>,
+        <https://www.yunarestaurant.com/> .
+
+foodestablishment:UBFF-E-0181 dct:source "agent:agent-2026-12-09",
+        "osm:node/2532391368",
+        "toktok:bm-gXI8Bx93-1bHItK1E" ;
+    prov:wasDerivedFrom <https://modernnomads.mn/>,
+        <https://www.openstreetmap.org/node/2532391368> .
+
+foodestablishment:UBFF-E-0182 dct:source "osm:node/3279726204",
+        "toktok:8SE7S4oBJKAT7wMWRA1c" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3279726204> .
+
+foodestablishment:UBFF-E-0183 dct:source "osm:node/12824972701",
+        "toktok:D5WUP5QBeB4sjJbmcTFn" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/12824972701> .
+
+foodestablishment:UBFF-E-0184 dct:source "osm:node/3617059620",
+        "toktok:pmL2LpMBeB4sjJbm13vV" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/3617059620> .
+
+foodestablishment:UBFF-E-0185 dct:source "agent:agent-2026-12-09",
+        "overture:f7e80912-f61f-421f-99b8-e7305f3fd8f9",
+        "toktok:dUx72ooBJKAT7wMW1jN2" ;
+    prov:wasDerivedFrom <https://www.burgerking.mn> .
+
+foodestablishment:UBFF-E-0186 dct:source "overture:d4ae0892-bf09-4dc8-9ebf-7f89c562f481",
+        "toktok:4mNtOZ4BTCLWQ1dlzz2e" .
+
+foodestablishment:UBFF-E-0187 dct:source "overture:b46066ef-9bc3-4e14-b9d7-cf0c2cf0cc0f",
+        "toktok:lhM3wXkBEqB__v5RPdiB" .
+
+foodestablishment:UBFF-E-0188 dct:source "agent:agent-2026-12-09",
+        "overture:3e144867-9c37-4e9a-a258-98717a8df772",
+        "toktok:nqY5kIIBG5z4uQJp9Xo-" ;
+    prov:wasDerivedFrom <https://www.ramadaub.mn>,
+        <https://www.ramadaub.mn/4/item> .
+
+foodestablishment:UBFF-E-0189 dct:source "overture:4e75e125-310f-419f-8bf1-12f333d76120",
+        "toktok:bXujuZMBeB4sjJbmUgXR" .
+
+foodestablishment:UBFF-E-0190 dct:source "overture:96c7ea37-6fbe-4fec-b6c8-5ee3f05ea181",
+        "toktok:O0A2wXkBCp9seQZH4-le" .
+
+foodestablishment:UBFF-E-0191 dct:source "overture:e1421e68-81d0-4bfd-9dfa-851b50f2836c",
+        "toktok:bxM2wXkBEqB__v5Ro9jI" .
+
+foodestablishment:UBFF-E-0192 dct:source "agent:agent-2026-12-09",
+        "overture:0977a18f-4220-412b-a02b-348d1019c4b5",
+        "toktok:Dq-GpYwBcnbnbMxCEDmc" ;
+    prov:wasDerivedFrom <https://www.facebook.com/103651635414924> .
+
+foodestablishment:UBFF-E-0193 dct:source "agent:agent-2026-12-09",
+        "overture:a21a0aee-f7ca-448b-85ad-2c0b01e14397",
+        "toktok:u1FwHpIBhw9vDQ77dlCj" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1066891283489157> .
+
+foodestablishment:UBFF-E-0194 dct:source "agent:agent-2026-12-09",
+        "overture:574607c8-f8a4-4de8-9080-175d9110e66c",
+        "toktok:rBLSRpIBk0FBqSu56-y-" ;
+    prov:wasDerivedFrom <https://www.facebook.com/987679267938580> .
+
+foodestablishment:UBFF-E-0195 dct:source "agent:agent-2026-12-09",
+        "overture:d366ac4f-48a0-4614-83b9-dd14369927ce",
+        "toktok:Pg0KJ5IBk0FBqSu5A-CB" ;
+    prov:wasDerivedFrom <https://www.facebook.com/192018504001371> .
+
+foodestablishment:UBFF-E-0196 dct:source "agent:agent-2026-12-09",
+        "overture:f5c3e330-0939-4826-80f8-30e1d5ec62a3",
+        "toktok:vqoc_JoBdBezAQdLWhd2" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1699241100327907> .
+
+foodestablishment:UBFF-E-0197 dct:source "agent:agent-2026-12-09",
+        "overture:6081a03c-edfb-4df9-be3c-660887484398",
+        "toktok:XRSfUIcBxD6gZGjeRsIZ" ;
+    prov:wasDerivedFrom <https://www.facebook.com/134651417293637> .
+
+foodestablishment:UBFF-E-0198 dct:source "agent:agent-2026-12-09",
+        "overture:081db3ef-249f-4ad7-9863-29fec99721c3",
+        "toktok:-MmomZkBUuAMVmgQtJww" ;
+    prov:wasDerivedFrom <https://www.facebook.com/406214459417127> .
+
+foodestablishment:UBFF-E-0199 dct:source "agent:agent-2026-12-09",
+        "overture:29bcf772-3784-419f-a972-71476e48458e",
+        "toktok:GtyYLpoBUuAMVmgQ1OLL" ;
+    prov:wasDerivedFrom <https://www.facebook.com/160514373804571> .
+
+foodestablishment:UBFF-E-0200 dct:source "overture:07c2bc9e-a037-4393-b6f1-9d9208b203d5",
+        "toktok:TPpiPZ0BdBezAQdLpEtm" .
+
+foodestablishment:UBFF-E-0201 dct:source "agent:agent-2026-12-09",
+        "overture:b0dfa026-7a68-44ca-a1a8-82f9aeeb5acc",
+        "toktok:_EA1wXkBCp9seQZHsujP" ;
+    prov:wasDerivedFrom <https://www.facebook.com/908562835838986> .
+
+foodestablishment:UBFF-E-0202 dct:source "overture:a22e46a5-65e7-47ea-9723-5de820b11a86",
+        "toktok:D_ok5JsBYQd4S7LSl4AS" .
+
+foodestablishment:UBFF-E-0203 dct:source "overture:2bdf52d7-c89d-433d-b68a-234fe248e89d",
+        "toktok:sK-FpYwBcnbnbMxCYjhD" .
+
+foodestablishment:UBFF-E-0204 dct:source "overture:f56b6a60-405e-445f-a8a7-b37e4022900b",
+        "toktok:xNumuZoBYQd4S7LSz9Kk" .
+
+foodestablishment:UBFF-E-0205 dct:source "agent:agent-2026-11-19",
+        "overture:465d6deb-9d31-4843-8dbd-13ce99835103",
+        "toktok:NkA2wXkBCp9seQZH0-nR" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1560113>,
+        <https://www.facebook.com/696757900465399> .
+
+foodestablishment:UBFF-E-0206 dct:source "overture:f7c67dac-29b5-4700-8070-c3d56c258af8",
+        "toktok:AkA1wXkBCp9seQZHzOl6" .
+
+foodestablishment:UBFF-E-0207 dct:source "overture:bdee70c4-0292-41af-ae7e-b2e3ae535895",
+        "toktok:GOikiIoBxD6gZGjesfxR" .
+
+foodestablishment:UBFF-E-0208 dct:source "overture:30b46267-1ed9-4333-a723-e4bb5a2d088f",
+        "toktok:Jx_1RYoBJKAT7wMWgjw5" .
+
+foodestablishment:UBFF-E-0209 dct:source "overture:e74bb0ef-3c1e-4de5-8907-de732291b64a",
+        "toktok:stS3JpwBdBezAQdLChi_" .
+
+foodestablishment:UBFF-E-0210 dct:source "agent:agent-2026-12-09",
+        "overture:8bb6e0d0-bca1-43ad-8688-e9c900b27e62",
+        "toktok:oTITfpUBUuAMVmgQ98-B" ;
+    prov:wasDerivedFrom <https://www.bluefinmongolia.com/mn/branches/3> .
+
+foodestablishment:UBFF-E-0211 dct:source "agent:agent-2026-11-19",
+        "overture:5d508b75-3520-410e-85a1-4885f9a03478",
+        "toktok:05h9eHwBF1u4GSiAR3nZ" ;
+    prov:wasDerivedFrom <https://ikon.mn/n/344f>,
+        <https://www.burgerking.mn/> .
+
+foodestablishment:UBFF-E-0212 dct:source "agent:agent-2026-12-09",
+        "overture:3890ba47-9aa6-4048-b8c6-3c1cd6cb9efe",
+        "toktok:6JspkZoBdBezAQdLCYDK" ;
+    prov:wasDerivedFrom <https://burgerking.mn/home> .
+
+foodestablishment:UBFF-E-0213 dct:source "overture:5519f288-c76b-4aec-b824-2b645d5baa97",
+        "toktok:pVtB-50BTCLWQ1dl3XnR" .
+
+foodestablishment:UBFF-E-0214 dct:source "overture:4fac48cd-e325-44a5-ab12-87260607055e",
+        "toktok:BEA1wXkBCp9seQZH2el1" .
+
+foodestablishment:UBFF-E-0215 dct:source "overture:82acbc6e-6202-4c6c-862c-62d16298472f",
+        "toktok:uN6n3IUBJKAT7wMWtqNK" .
+
+foodestablishment:UBFF-E-0216 dct:source "overture:66ff106d-d670-4733-9073-e56a5adcb673",
+        "toktok:87IYrosBMwgFWp0FEt0H" .
+
+foodestablishment:UBFF-E-0217 dct:source "overture:171ba079-541a-4bf2-acb1-e0c1409da311",
+        "toktok:084s8Z0B_DFcVpKaLqvv" .
+
+foodestablishment:UBFF-E-0218 dct:source "overture:68fab828-1acd-41d5-a33f-5ea94e60aaac",
+        "toktok:kxM3wXkBEqB__v5RMtiZ" .
+
+foodestablishment:UBFF-E-0219 dct:source "overture:81f7a299-5f50-41db-9a8e-227fa323d7af",
+        "toktok:VX-bGYUBgwmTPnMiu-37" .
+
+foodestablishment:UBFF-E-0220 dct:source "agent:agent-2026-12-09",
+        "overture:97d8bce1-a111-48c5-8283-81f2fdbfa6e8",
+        "toktok:y-iYiIoBxD6gZGjeffd9" ;
+    prov:wasDerivedFrom <http://river.mn/riverbakery/>,
+        <https://river.mn/bakerycontact/> .
+
+foodestablishment:UBFF-E-0221 dct:source "overture:891a18c1-3452-4042-b7b4-0ffa5dae2dcd",
+        "toktok:ghM2wXkBEqB__v5R9djh" .
+
+foodestablishment:UBFF-E-0222 dct:source "overture:2efd16a6-5ff9-4e40-8070-27c7339811f0",
+        "toktok:IkA2wXkBCp9seQZHZ-kz" .
+
+foodestablishment:UBFF-E-0223 dct:source "overture:df68a375-2187-41c9-b48c-ca5d45728794",
+        "toktok:e6NSkZQBeB4sjJbmge72" .
+
+foodestablishment:UBFF-E-0224 dct:source "agent:agent-2026-12-09",
+        "overture:e5e16701-7959-4c02-bf14-35ea201a1ccf",
+        "toktok:EBM1wXkBEqB__v5RDdiT" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1279990/the-bull-hot-pot-restaurant> .
+
+foodestablishment:UBFF-E-0225 dct:source "overture:b68c1fa4-e03c-472b-a7dd-7b65211023c9",
+        "toktok:u1FZHpIBhw9vDQ7710wO" .
+
+foodestablishment:UBFF-E-0226 dct:source "overture:74f0a251-cb77-44de-8f20-beb770bd91f4",
+        "toktok:WRM2wXkBEqB__v5RM9ih" .
+
+foodestablishment:UBFF-E-0227 dct:source "overture:611c6a43-b102-49b1-ba32-b596f009057a",
+        "toktok:17NM5ZgBUuAMVmgQkXlL" .
+
+foodestablishment:UBFF-E-0228 dct:source "agent:agent-2026-12-09",
+        "overture:0bbc46ff-ca8f-4413-a9f4-b8af3d9a7a52",
+        "toktok:GUA2wXkBCp9seQZHOelX" ;
+    prov:wasDerivedFrom <https://www.happycow.net/reviews/foody-ulaanbaatar-170973> .
+
+foodestablishment:UBFF-E-0229 dct:source "agent:agent-2026-11-19",
+        "overture:5fb3694a-60fb-4364-87f9-975f68322393",
+        "toktok:gRM2wXkBEqB__v5R8diW" ;
+    prov:wasDerivedFrom <https://www.facebook.com/437637866300935> .
+
+foodestablishment:UBFF-E-0230 dct:source "overture:0f00a503-a308-445b-8805-15cdaf50e610",
+        "toktok:Q0A3wXkBCp9seQZHB-kL" .
+
+foodestablishment:UBFF-E-0231 dct:source "overture:82483ec2-b1c1-4a1b-aa33-ae585bc2028a",
+        "toktok:Yhm7BJ0BYQd4S7LSxUeq" .
+
+foodestablishment:UBFF-E-0232 dct:source "overture:351869e5-8718-4a49-a520-b48a21403657",
+        "toktok:lBM3wXkBEqB__v5RNNiU" .
+
+foodestablishment:UBFF-E-0233 dct:source "agent:agent-2026-12-09",
+        "overture:9475055c-65a3-4e54-bcc8-b1b67b306760",
+        "toktok:xoC_DIQBJKAT7wMWB5bS" ;
+    prov:wasDerivedFrom <https://sites.google.com/timeoutmn.com/timeoutrestaurant/%D0%BC%D0%B5%D0%BD%D1%8E>,
+        <https://sites.google.com/timeoutmn.com/timeoutrestaurant/%D0%BD%D2%AF%D2%AF%D1%80?read_current=1> .
+
+foodestablishment:UBFF-E-0234 dct:source "overture:aef2e435-20f5-4f03-b996-c8cf38855b7b",
+        "toktok:10GZinoBCp9seQZHIk3F" .
+
+foodestablishment:UBFF-E-0235 dct:source "agent:agent-2026-12-09",
+        "overture:0342db97-9e1b-4b1f-84db-7fbc6c298c89",
+        "toktok:oYZ8ZogBJKAT7wMWp-Jo" ;
+    prov:wasDerivedFrom <https://www.facebook.com/475259369918013> .
+
+foodestablishment:UBFF-E-0276 dct:source "agent:agent-2026-12-09",
+        "osm:node/3891463742" ;
+    prov:wasDerivedFrom <https://jurur.mn/>,
+        <https://www.openstreetmap.org/node/3891463742> .
+
+foodestablishment:UBFF-E-0494 dct:source "osm:node/7138501365" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/7138501365> .
+
+foodestablishment:UBFF-E-0608 dct:source "agent:agent-2026-12-09",
+        "osm:node/12484747801" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/12484747801>,
+        <https://www.roc.mn> .
+
+foodestablishment:UBFF-E-0634 dct:source "osm:node/11638312986" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/11638312986> .
+
+foodestablishment:UBFF-E-0644 dct:source "osm:node/11635124352" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/11635124352> .
+
+foodestablishment:UBFF-E-0735 dct:source "osm:node/5248486522" ;
+    prov:wasDerivedFrom <https://www.openstreetmap.org/node/5248486522> .
+
+foodestablishment:UBFF-E-0778 dct:source "agent:agent-2026-12-09",
+        "overture:b9f64c2c-f669-49c4-b37e-aace0d4d06d4" ;
+    prov:wasDerivedFrom <https://burgerking.mn/>,
+        <https://ikon.mn/n/344f> .
+
+foodestablishment:UBFF-E-0785 dct:source "agent:agent-2026-12-09",
+        "overture:f1aaae79-99f9-417d-97c4-f9e4b0caabff" ;
+    prov:wasDerivedFrom <http://www.aurorahotel.mn/>,
+        <https://www.facebook.com/115433160009605> .
+
+foodestablishment:UBFF-E-0805 dct:source "agent:agent-2026-12-09",
+        "overture:ad7f4d26-0e88-44d0-8863-e9990741a4b2" ;
+    prov:wasDerivedFrom <https://www.facebook.com/305387449618598> .
+
+foodestablishment:UBFF-E-0807 dct:source "agent:agent-2026-12-09",
+        "overture:53da9778-5be1-4151-87d1-34f32cd58bc6" ;
+    prov:wasDerivedFrom <https://www.facebook.com/101427996097502> .
+
+foodestablishment:UBFF-E-0811 dct:source "agent:agent-2026-12-09",
+        "overture:c962f292-99d4-4dda-b61d-282c77b09d0b" ;
+    prov:wasDerivedFrom <https://www.jacks.coffee/> .
+
+foodestablishment:UBFF-E-0812 dct:source "agent:agent-2026-12-09",
+        "overture:dccdcf32-2c8d-4b98-b394-2f408df039e5" ;
+    prov:wasDerivedFrom <https://www.kfcmongolia.com/>,
+        <https://www.kfcmongolia.com/assets/index-Gz5OjLoy.js> .
+
+foodestablishment:UBFF-E-0813 dct:source "agent:agent-2026-12-09",
+        "overture:b58bc620-bc95-4aec-8f32-955566b96856" ;
+    prov:wasDerivedFrom <https://www.facebook.com/khishigmongolzoog> .
+
+foodestablishment:UBFF-E-0815 dct:source "agent:agent-2026-12-09",
+        "overture:23f5b102-2d25-465b-8728-c968352997fe" ;
+    prov:wasDerivedFrom <http://www.aurorahotel.mn/contact-us>,
+        <http://www.aurorahotel.mn/khulan-restaurant>,
+        <https://www.facebook.com/100185354974900> .
+
+foodestablishment:UBFF-E-0824 dct:source "agent:agent-2026-12-09",
+        "overture:0ba1f800-973f-4f7a-ac90-2acd368bf2a5" ;
+    prov:wasDerivedFrom <http://lovinghut.com/>,
+        <https://spinach.guide/venues/loving-hut-10-khoroolol-10-226855/>,
+        <https://www.facebook.com/people/Loving-Hut-10-horoolol/100088159197238/> .
+
+foodestablishment:UBFF-E-0833 dct:source "agent:agent-2026-12-09",
+        "overture:07567d0d-53de-4d12-be68-971c399c7d52" ;
+    prov:wasDerivedFrom <https://www.facebook.com/MollyMalonesMongolia> .
+
+foodestablishment:UBFF-E-0837 dct:source "agent:agent-2026-12-09",
+        "overture:5cd8a7ba-f6b2-4e7b-a160-70ccdd93d2ef" ;
+    prov:wasDerivedFrom <https://www.facebook.com/TempleNomado> .
+
+foodestablishment:UBFF-E-0838 dct:source "agent:agent-2026-12-09",
+        "overture:cbd421da-57d1-4ef5-83cf-dc46d2133d73" ;
+    prov:wasDerivedFrom <https://www.facebook.com/MrPizzaMongolia> .
+
+foodestablishment:UBFF-E-0857 dct:source "agent:agent-2026-12-09",
+        "overture:dc3106ed-f9bf-4094-ac1f-d3e98efec0b3" ;
+    prov:wasDerivedFrom <http://www.whitehousehotel.mn/>,
+        <https://www.facebook.com/EuropeanRestaurant> .
+
+foodestablishment:UBFF-E-0858 dct:source "overture:73d08b40-e018-4e47-bf0d-ba86bade2eb6" .
+
+foodestablishment:UBFF-E-0862 dct:source "agent:agent-2026-12-09",
+        "overture:7201fad4-34cd-4c3d-9b9c-985ec7dc641c" ;
+    prov:wasDerivedFrom <http://www.greengroup.mn/>,
+        <https://www.facebook.com/sunseamongolia> .
+
+foodestablishment:UBFF-E-0871 dct:source "agent:agent-2026-12-09",
+        "overture:46cd09ea-ff32-49bd-940e-b844de86c5d9" ;
+    prov:wasDerivedFrom <https://worldwine.mn/mn>,
+        <https://www.facebook.com/348385538682089> .
+
+foodestablishment:UBFF-E-0880 dct:source "agent:agent-2026-12-09",
+        "overture:cd083503-76e1-404c-bfad-3317cb260adf" ;
+    prov:wasDerivedFrom <https://www.facebook.com/110814630635585> .
+
+foodestablishment:UBFF-E-0884 dct:source "agent:agent-2026-12-09",
+        "overture:bce514cd-fa0e-4662-b1f0-83c11819efd7" ;
+    prov:wasDerivedFrom <https://www.facebook.com/545304798659575> .
+
+foodestablishment:UBFF-E-0913 dct:source "agent:agent-2026-12-09",
+        "overture:3a6e21b9-3b11-4580-b303-6b2f43900e92" ;
+    prov:wasDerivedFrom <https://www.facebook.com/511688398998457> .
+
+foodestablishment:UBFF-E-0920 dct:source "agent:agent-2026-12-09",
+        "overture:44459b4e-fab7-46d2-aee1-1ac3aff3bf59" ;
+    prov:wasDerivedFrom <https://www.facebook.com/Caffee.PAGUS> .
+
+foodestablishment:UBFF-E-0925 dct:source "agent:agent-2026-12-09",
+        "overture:81a491e4-4910-49e6-9455-0892ef4e07cd" ;
+    prov:wasDerivedFrom <https://chimcking.mn/chunk-KF6MMOOC.js>,
+        <https://chimcking.mn/home> .
+
+foodestablishment:UBFF-E-0927 dct:source "agent:agent-2026-12-09",
+        "overture:a85a2668-5557-42d5-aa77-c621126f9b5c" ;
+    prov:wasDerivedFrom <https://www.facebook.com/344879702312702> .
+
+foodestablishment:UBFF-E-0941 dct:source "agent:agent-2026-12-09",
+        "overture:0ffdc5bc-405d-4668-9eab-88103c6ce0c4" ;
+    prov:wasDerivedFrom <http://www.gatebar.mn/> .
+
+foodestablishment:UBFF-E-0949 dct:source "agent:agent-2026-12-09",
+        "overture:29afe14a-cf4f-431a-8999-1109ea1962fa" ;
+    prov:wasDerivedFrom <https://www.facebook.com/haute.french.restaurant> .
+
+foodestablishment:UBFF-E-0959 dct:source "agent:agent-2026-12-09",
+        "overture:66b009df-907f-4711-8d18-d23c2397d088" ;
+    prov:wasDerivedFrom <https://www.kfcmongolia.com/>,
+        <https://www.kfcmongolia.com/assets/index-Gz5OjLoy.js> .
+
+foodestablishment:UBFF-E-0962 dct:source "overture:e75d441e-a478-4e06-bb8e-634881b3f2bf" .
+
+foodestablishment:UBFF-E-0971 dct:source "agent:agent-2026-12-09",
+        "overture:1afd11a2-2800-47ec-a436-39bb004d57a4" ;
+    prov:wasDerivedFrom <http://www.lunablanca.org> .
+
+foodestablishment:UBFF-E-0979 dct:source "agent:agent-2026-12-09",
+        "overture:48bf941d-7c6b-4916-a42a-50a110b6906d" ;
+    prov:wasDerivedFrom <https://www.facebook.com/nazcamongolia> .
+
+foodestablishment:UBFF-E-0984 dct:source "agent:agent-2026-12-09",
+        "overture:977cc5b6-6c71-495d-baa2-77549753891d" ;
+    prov:wasDerivedFrom <https://www.facebook.com/559011880902886>,
+        <https://www.jamogrand.com/gourmet-peace-deli> .
+
+foodestablishment:UBFF-E-0988 dct:source "agent:agent-2026-12-09",
+        "overture:c15c4997-4c73-4f46-be3e-d70b0ac9e6aa" ;
+    prov:wasDerivedFrom <https://www.facebook.com/365509923646904> .
+
+foodestablishment:UBFF-E-0995 dct:source "overture:988d7946-a5a2-4256-a350-8502ac5034d9" .
+
+foodestablishment:UBFF-E-0999 dct:source "agent:agent-2026-12-09",
+        "overture:1158fd44-72f6-4c70-8d70-c1376d441a47" ;
+    prov:wasDerivedFrom <http://www.greengroup.mn/>,
+        <https://www.facebook.com/sunseamongolia> .
+
+foodestablishment:UBFF-E-1033 dct:source "agent:agent-2026-12-09",
+        "overture:1286a118-e97f-48e1-a719-ba6fe331237d" ;
+    prov:wasDerivedFrom <https://www.facebook.com/people/AMICO-restaurant-lounge/100083124319549/> .
+
+foodestablishment:UBFF-E-1037 dct:source "agent:agent-2026-12-09",
+        "overture:f9f72cc4-b3fd-4b9f-ba85-cce0f676f30b" ;
+    prov:wasDerivedFrom <https://www.facebook.com/Amigoskygarden> .
+
+foodestablishment:UBFF-E-1048 dct:source "agent:agent-2026-12-09",
+        "overture:45a18497-d6ff-4c3b-863a-33aaccb5026d" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1684170308482586> .
+
+foodestablishment:UBFF-E-1057 dct:source "agent:agent-2026-12-09",
+        "overture:43960b5a-be9a-4d35-ac21-5daf06205f0e" ;
+    prov:wasDerivedFrom <https://www.facebook.com/caelumcaferante> .
+
+foodestablishment:UBFF-E-1063 dct:source "agent:agent-2026-12-09",
+        "overture:e69b31c9-6906-4fe4-a93b-46f2468ccdbb" ;
+    prov:wasDerivedFrom <http://www.caffebene.mn/>,
+        <http://www.caffebene.mn/locations>,
+        <https://www.facebook.com/CaffeBeneAcademyCenter> .
+
+foodestablishment:UBFF-E-1065 dct:source "agent:agent-2026-12-09",
+        "overture:5bbf0d46-910a-4633-ae90-c3c18c050b30" ;
+    prov:wasDerivedFrom <http://www.caffebene.mn/> .
+
+foodestablishment:UBFF-E-1066 dct:source "agent:agent-2026-12-09",
+        "overture:d20f19a8-0d14-4ce4-b41a-0c780cfd5225" ;
+    prov:wasDerivedFrom <https://www.facebook.com/105296247608794> .
+
+foodestablishment:UBFF-E-1068 dct:source "agent:agent-2026-12-09",
+        "overture:1caf12a7-aaee-4054-aeda-05f7c80ff9a2" ;
+    prov:wasDerivedFrom <https://caffemmongolia.mn/>,
+        <https://caffemmongolia.mn/pages/contact> .
+
+foodestablishment:UBFF-E-1074 dct:source "agent:agent-2026-12-09",
+        "overture:2ae30ce3-140f-4e6e-b2e2-0cb62a840dd7" ;
+    prov:wasDerivedFrom <https://www.facebook.com/ChatimeMongolia> .
+
+foodestablishment:UBFF-E-1096 dct:source "agent:agent-2026-12-09",
+        "overture:f9a14824-05b3-408e-9249-6971ab68523a" ;
+    prov:wasDerivedFrom <https://www.facebook.com/GobiRestaurantLookMongolia> .
+
+foodestablishment:UBFF-E-1103 dct:source "agent:agent-2026-12-09",
+        "overture:c0016df3-deb5-4728-90a7-5f08a6a9e144" ;
+    prov:wasDerivedFrom <http://www.highlandpark.mn/>,
+        <http://www.highlandpark.mn/menu>,
+        <https://www.instagram.com/highlandpark_mongolia/> .
+
+foodestablishment:UBFF-E-1110 dct:source "agent:agent-2026-12-09",
+        "overture:01ca8a73-92e9-4b88-81c5-e905ce90a3a6" ;
+    prov:wasDerivedFrom <https://www.facebook.com/Jantaigoimon99> .
+
+foodestablishment:UBFF-E-1124 dct:source "agent:agent-2026-12-09",
+        "overture:e365ad95-4b2c-40f0-b2cc-8f146dcc8191" ;
+    prov:wasDerivedFrom <https://www.facebook.com/BuramCoffee>,
+        <https://www.happytravelmongolia.com/25/art> .
+
+foodestablishment:UBFF-E-1127 dct:source "agent:agent-2026-12-09",
+        "overture:ab92f389-3199-4359-b04a-06dcede1202c" ;
+    prov:wasDerivedFrom <https://www.facebook.com/TsagaanKhaalga>,
+        <https://www.vegan.mn/restaurant/lovinghut-tsagaan-khaalga> .
+
+foodestablishment:UBFF-E-1140 dct:source "agent:agent-2026-12-09",
+        "overture:a97f0d07-6927-4777-abeb-760ecda257b4" ;
+    prov:wasDerivedFrom <http://qrmenu.mn/menu/OTQw>,
+        <https://www.facebook.com/113725021522870> .
+
+foodestablishment:UBFF-E-1144 dct:source "agent:agent-2026-12-09",
+        "overture:4d97fcbf-43cc-4ee8-b561-48972cd8f275" ;
+    prov:wasDerivedFrom <https://momstouch.mn/stores/river-garden> .
+
+foodestablishment:UBFF-E-1145 dct:source "agent:agent-2026-12-09",
+        "overture:279245b8-70a3-4733-8798-97cc12251204" ;
+    prov:wasDerivedFrom <https://momstouch.mn/stores/soyolj-mall> .
+
+foodestablishment:UBFF-E-1146 dct:source "agent:agent-2026-12-09",
+        "overture:14051603-9090-4300-82df-b549b5887c3d" ;
+    prov:wasDerivedFrom <https://momstouch.mn/stores/naadam-center> .
+
+foodestablishment:UBFF-E-1147 dct:source "agent:agent-2026-12-09",
+        "overture:94bc643b-1319-4a08-9ef2-4635cfa4bc55" ;
+    prov:wasDerivedFrom <https://www.facebook.com/204945532693545> .
+
+foodestablishment:UBFF-E-1150 dct:source "agent:agent-2026-12-09",
+        "overture:60462f74-0df9-4710-a5cf-1e3211b6c5f7" ;
+    prov:wasDerivedFrom <https://www.facebook.com/101356845653969> .
+
+foodestablishment:UBFF-E-1160 dct:source "overture:67179c4e-f06f-4453-bd64-e4754df92a9d" .
+
+foodestablishment:UBFF-E-1161 dct:source "agent:agent-2026-12-09",
+        "overture:a41d7d00-adff-46e6-bac6-aa00e097da28" ;
+    prov:wasDerivedFrom <https://roc.mn/mn>,
+        <https://www.facebook.com/1684168058499757> .
+
+foodestablishment:UBFF-E-1166 dct:source "agent:agent-2026-12-09",
+        "overture:cff926c8-3eeb-4c9e-8624-017186203d46" ;
+    prov:wasDerivedFrom <https://www.facebook.com/Roma.pizzeria.mongolia> .
+
+foodestablishment:UBFF-E-1178 dct:source "overture:38c4373b-a6f2-48d1-8fef-c164a8a7965f" .
+
+foodestablishment:UBFF-E-1188 dct:source "agent:agent-2026-12-09",
+        "overture:0033e915-9806-49e4-bca0-fd3c1a534846" ;
+    prov:wasDerivedFrom <https://www.facebook.com/106848808419205> .
+
+foodestablishment:UBFF-E-1195 dct:source "overture:4de54f07-ab99-444f-bd74-d1ac71732566" .
+
+foodestablishment:UBFF-E-1199 dct:source "overture:80ff36d8-a574-47a4-a841-743571ef3731" .
+
+foodestablishment:UBFF-E-1221 dct:source "agent:agent-2026-12-09",
+        "overture:2d2f26aa-50ae-4a7a-b39f-ab822d2586f2" ;
+    prov:wasDerivedFrom <http://www.wagyu.mn/> .
+
+foodestablishment:UBFF-E-1230 dct:source "agent:agent-2026-12-09",
+        "overture:9f18b83d-8992-42a1-ab1b-8fce9b4d7e1b" ;
+    prov:wasDerivedFrom <https://www.facebook.com/Cento20> .
+
+foodestablishment:UBFF-E-1238 dct:source "agent:agent-2026-12-09",
+        "overture:b8fb48bb-7dd4-4fce-bc22-535a71c0d0b0" ;
+    prov:wasDerivedFrom <https://bluemon.mn/mn/operations/buuzger>,
+        <https://www.facebook.com/110467407784465> .
+
+foodestablishment:UBFF-E-1274 dct:source "agent:agent-2026-12-09",
+        "overture:3ed33b25-7d79-4309-8da5-cae61bf43c71" ;
+    prov:wasDerivedFrom <https://www.facebook.com/amigofoodhouse> .
+
+foodestablishment:UBFF-E-1277 dct:source "agent:agent-2026-12-09",
+        "overture:ed134f24-a156-4ed8-8ece-484f4458f79f" ;
+    prov:wasDerivedFrom <https://www.facebook.com/553443134520051> .
+
+foodestablishment:UBFF-E-1297 dct:source "agent:agent-2026-12-09",
+        "overture:2003c743-baa9-4d88-b5f2-fa39a341f3dd" ;
+    prov:wasDerivedFrom <https://www.facebook.com/593626987353664> .
+
+foodestablishment:UBFF-E-1300 dct:source "agent:agent-2026-12-09",
+        "overture:1706e93b-f26d-4a28-88b8-816def381daf" ;
+    prov:wasDerivedFrom <https://www.qrmenu.mn/menu/NDky/> .
+
+foodestablishment:UBFF-E-1306 dct:source "agent:agent-2026-12-09",
+        "overture:a47dfed6-5800-40a6-8476-48216aa5de96" ;
+    prov:wasDerivedFrom <https://www.facebook.com/people/Cafe-Park-at-Shangri-La/100083197605454/> .
+
+foodestablishment:UBFF-E-1316 dct:source "agent:agent-2026-12-09",
+        "overture:22eed882-a3d1-4e64-9483-64c5bb3f553e" ;
+    prov:wasDerivedFrom <https://www.facebook.com/104819908820935> .
+
+foodestablishment:UBFF-E-1321 dct:source "agent:agent-2026-12-09",
+        "overture:802e024e-6c77-45b4-895b-da11401e4e04" ;
+    prov:wasDerivedFrom <https://www.coffee-fellows.com/en/>,
+        <https://www.coffee-fellows.com/en/locations/mongolei-central-tower>,
+        <https://www.facebook.com/102387067849519> .
+
+foodestablishment:UBFF-E-1324 dct:source "agent:agent-2026-12-09",
+        "overture:276f238c-5531-4c22-8fae-17a6954bb338" ;
+    prov:wasDerivedFrom <https://www.coffee-fellows.com/en/>,
+        <https://www.coffee-fellows.com/en/locations/mongolei-central-tower>,
+        <https://www.facebook.com/113913646687826> .
+
+foodestablishment:UBFF-E-1326 dct:source "agent:agent-2026-12-09",
+        "overture:60a03691-f8c8-4b38-b7d1-bdfc75f5fbb0" ;
+    prov:wasDerivedFrom <https://www.facebook.com/people/Cola-Kebab-%D0%94%D3%A9%D0%BB%D0%B3%D3%A9%D3%A9%D0%BD-%D0%BD%D1%83%D1%83%D1%80-%D1%81%D0%B0%D0%BB%D0%B1%D0%B0%D1%80/100063678800265/> .
+
+foodestablishment:UBFF-E-1327 dct:source "agent:agent-2026-12-09",
+        "overture:75a6e6a9-c269-4457-b879-3aa255736fc6" ;
+    prov:wasDerivedFrom <https://www.facebook.com/118069998350126> .
+
+foodestablishment:UBFF-E-1328 dct:source "agent:agent-2026-12-09",
+        "overture:1aeb19f4-a1fb-40b6-942a-16506db8eaeb" ;
+    prov:wasDerivedFrom <https://www.facebook.com/people/Cotton-cat-cafe/100085689732495/> .
+
+foodestablishment:UBFF-E-1330 dct:source "agent:agent-2026-12-09",
+        "overture:efaa18e2-886a-4e5f-be55-a47104cfbcfe" ;
+    prov:wasDerivedFrom <https://www.facebook.com/106911359042714> .
+
+foodestablishment:UBFF-E-1331 dct:source "overture:99f411da-1114-4988-88e4-f2ad425911cf" .
+
+foodestablishment:UBFF-E-1337 dct:source "agent:agent-2026-12-09",
+        "overture:5814f294-87a7-4d1d-8c4e-544ecf9db0cd" ;
+    prov:wasDerivedFrom <https://eatopiainfo.my.canva.site/>,
+        <https://www.facebook.com/104644234402773> .
+
+foodestablishment:UBFF-E-1345 dct:source "agent:agent-2026-12-09",
+        "overture:6fe7e9d6-b693-4fec-aa4a-684c9db0a161" ;
+    prov:wasDerivedFrom <https://www.facebook.com/112046620990231> .
+
+foodestablishment:UBFF-E-1348 dct:source "agent:agent-2026-12-09",
+        "overture:c9f988d4-c93c-483a-a348-7dd0eba5c1a4" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1538977>,
+        <https://www.facebook.com/410737876178762> .
+
+foodestablishment:UBFF-E-1353 dct:source "agent:agent-2026-12-09",
+        "overture:68197c9c-85a5-49e2-9b2d-7c68664b1672" ;
+    prov:wasDerivedFrom <https://order.gochu.mn/>,
+        <https://www.facebook.com/111212421439710> .
+
+foodestablishment:UBFF-E-1360 dct:source "agent:agent-2026-12-09",
+        "overture:821e448e-928e-45ab-a070-5b14ef553cd2" ;
+    prov:wasDerivedFrom <https://www.greeno.mn/>,
+        <https://www.greeno.mn/contact> .
+
+foodestablishment:UBFF-E-1365 dct:source "overture:a07fc474-e673-48ad-bf7d-5504f0588e54" .
+
+foodestablishment:UBFF-E-1371 dct:source "agent:agent-2026-12-09",
+        "overture:0b5b5e67-88e2-4b29-b5c4-ba7b5e83bf32" ;
+    prov:wasDerivedFrom <https://www.hardrockcafe.com/location/ulaanbaatar/> .
+
+foodestablishment:UBFF-E-1376 dct:source "agent:agent-2026-12-09",
+        "overture:b458e0bd-ae35-46cc-9cb3-a47cf6175545" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1538978>,
+        <https://www.facebook.com/ikigaiMongolia> .
+
+foodestablishment:UBFF-E-1377 dct:source "agent:agent-2026-12-09",
+        "overture:f0feb811-d187-4fdf-8725-c34aa984fa47" ;
+    prov:wasDerivedFrom <http://ilfiore.mn/> .
+
+foodestablishment:UBFF-E-1379 dct:source "agent:agent-2026-12-09",
+        "overture:b4ed91cc-414a-4679-98f7-df141d11ef0d" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1700939130161283> .
+
+foodestablishment:UBFF-E-1392 dct:source "agent:agent-2026-12-09",
+        "overture:27798fc6-fb37-4a14-8faf-163d8917ab2a" ;
+    prov:wasDerivedFrom <http://www.kinocafe.mn/>,
+        <https://www.facebook.com/2055863754645224> .
+
+foodestablishment:UBFF-E-1407 dct:source "agent:agent-2026-12-09",
+        "overture:6f936bad-f3c6-4366-aeda-8dd75de170e2" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/8736541/la-rosa-tapas--tequila-bar>,
+        <https://www.facebook.com/LaRosatapas> .
+
+foodestablishment:UBFF-E-1408 dct:source "agent:agent-2026-12-09",
+        "overture:9178e530-d89a-48fc-b43e-418a23b9c804" ;
+    prov:wasDerivedFrom <https://www.facebook.com/hestia.restaurantub> .
+
+foodestablishment:UBFF-E-1409 dct:source "agent:agent-2026-12-09",
+        "overture:68abc289-1f29-46d4-9347-e5486c5088bf" ;
+    prov:wasDerivedFrom <http://www.laviva.mn/> .
+
+foodestablishment:UBFF-E-1412 dct:source "agent:agent-2026-12-09",
+        "overture:519b5f5c-5058-4dd4-8150-42abff9b9d18" ;
+    prov:wasDerivedFrom <https://tuushinhotel.com/le-cabernet/> .
+
+foodestablishment:UBFF-E-1421 dct:source "agent:agent-2026-12-09",
+        "overture:7f035fce-1f2b-420b-8123-000bac137250" ;
+    prov:wasDerivedFrom <https://wanderlog.com/place/details/1482397>,
+        <https://www.instagram.com/mb_beer_plus/> .
+
+foodestablishment:UBFF-E-1426 dct:source "agent:agent-2026-12-09",
+        "overture:05f99ceb-e7d8-4373-818a-50fcc33b93ba" ;
+    prov:wasDerivedFrom <https://www.facebook.com/mr.pork.restaurant> .
+
+foodestablishment:UBFF-E-1427 dct:source "agent:agent-2026-12-09",
+        "overture:52ebf792-4e12-4825-9ffb-eff71fc68b5c" ;
+    prov:wasDerivedFrom <https://www.facebook.com/mr.pork.restaurant> .
+
+foodestablishment:UBFF-E-1428 dct:source "agent:agent-2026-12-09",
+        "overture:815986b4-4e09-4b3e-89be-d5ba18d175fa" ;
+    prov:wasDerivedFrom <https://www.facebook.com/140576703094479> .
+
+foodestablishment:UBFF-E-1430 dct:source "agent:agent-2026-12-09",
+        "overture:a776ff53-9d5c-4437-b2ee-ae8ecdc9ba5d" ;
+    prov:wasDerivedFrom <https://qrmenu.mn/menu/6a7d3467853b5338c7c14dc9>,
+        <https://www.facebook.com/230219943510889> .
+
+foodestablishment:UBFF-E-1433 dct:source "agent:agent-2026-12-09",
+        "overture:808b9bcc-cc9b-4e38-a26a-e0bbfbd3f4d7" ;
+    prov:wasDerivedFrom <https://www.facebook.com/114556328253026> .
+
+foodestablishment:UBFF-E-1440 dct:source "agent:agent-2026-12-09",
+        "overture:64df2423-be3f-4eb8-a7e3-fea989fe8839" ;
+    prov:wasDerivedFrom <https://2monbull.wixsite.com/hotpotrestaurant>,
+        <https://www.facebook.com/people/MON-BULL-HOT-POT/100063500123213/> .
+
+foodestablishment:UBFF-E-1442 dct:source "agent:agent-2026-12-09",
+        "overture:32da8dee-3777-4648-bc58-f2eaee206a22" ;
+    prov:wasDerivedFrom <https://www.facebook.com/575178362653631> .
+
+foodestablishment:UBFF-E-1446 dct:source "agent:agent-2026-12-09",
+        "overture:76455800-42c4-4c03-b1c8-329d730914d2" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1551217781581999> .
+
+foodestablishment:UBFF-E-1451 dct:source "overture:4a6093db-cc06-41db-9345-338919495695" .
+
+foodestablishment:UBFF-E-1457 dct:source "agent:agent-2026-12-09",
+        "overture:febbb926-a80c-42e4-82b2-121cc4a50225" ;
+    prov:wasDerivedFrom <https://www.facebook.com/116987809709375> .
+
+foodestablishment:UBFF-E-1463 dct:source "agent:agent-2026-12-09",
+        "overture:5dc90ca4-af85-4df2-840f-8312848d39ed" ;
+    prov:wasDerivedFrom <https://www.facebook.com/PandaxBoba> .
+
+foodestablishment:UBFF-E-1466 dct:source "overture:1d37f353-eb41-428f-8c0f-3dfc9dbf2e3c" .
+
+foodestablishment:UBFF-E-1479 dct:source "overture:699f800a-7401-455c-98bf-7265643c57d9" .
+
+foodestablishment:UBFF-E-1481 dct:source "overture:9fc98ecf-e382-4747-b5e4-8a3d0f018099" .
+
+foodestablishment:UBFF-E-1482 dct:source "overture:d7e2718c-a875-4765-b124-0c73304f774d" .
+
+foodestablishment:UBFF-E-1484 dct:source "agent:agent-2026-12-09",
+        "overture:e73445f0-16be-4a9a-9a0a-8abc6fb64c8c" ;
+    prov:wasDerivedFrom <https://eatopiainfo.my.canva.site/>,
+        <https://www.facebook.com/RomaRomaPizzeria> .
+
+foodestablishment:UBFF-E-1490 dct:source "agent:agent-2026-12-09",
+        "overture:ec358080-9155-468a-b98f-9e9b7448aab5" ;
+    prov:wasDerivedFrom <https://ssgmenu.framer.website/>,
+        <https://www.facebook.com/165020283353430> .
+
+foodestablishment:UBFF-E-1498 dct:source "agent:agent-2026-12-09",
+        "overture:c5198883-a917-4fbb-b88e-b165305026a2" ;
+    prov:wasDerivedFrom <https://www.facebook.com/101817662440848> .
+
+foodestablishment:UBFF-E-1501 dct:source "agent:agent-2026-12-09",
+        "overture:d8e6bbc4-017a-4588-aadf-c3917fbe53af" ;
+    prov:wasDerivedFrom <http://www.senizakaya.com/>,
+        <http://www.senizakaya.com/contact> .
+
+foodestablishment:UBFF-E-1507 dct:source "overture:86fab037-10d6-44f9-9071-7ec0dc91f40d" .
+
+foodestablishment:UBFF-E-1512 dct:source "agent:agent-2026-12-09",
+        "overture:cd41cfe1-5cbc-4e1e-8e70-9ae8f9aace4a" ;
+    prov:wasDerivedFrom <https://springshotel.mn>,
+        <https://www.facebook.com/springsrestaurant> .
+
+foodestablishment:UBFF-E-1513 dct:source "agent:agent-2026-12-09",
+        "overture:15050a21-c7e1-42b5-913b-19e7a6da75e9" ;
+    prov:wasDerivedFrom <https://www.facebook.com/stockholmsushi> .
+
+foodestablishment:UBFF-E-1522 dct:source "agent:agent-2026-12-09",
+        "overture:45f34735-4eb8-479c-9eaf-c2f03568cd8f" ;
+    prov:wasDerivedFrom <https://www.facebook.com/1506415869618882> .
+
+foodestablishment:UBFF-E-1526 dct:source "agent:agent-2026-12-09",
+        "overture:d9acff77-fe64-4a1d-a567-59b667092cf5" ;
+    prov:wasDerivedFrom <https://www.facebook.com/tacosita.mamasita> .
+
+foodestablishment:UBFF-E-1527 dct:source "agent:agent-2026-12-09",
+        "overture:e870b4ff-a1cf-43a8-82e4-c29435a9b2b1" ;
+    prov:wasDerivedFrom <https://www.facebook.com/tacosita.mamasita> .
+
+foodestablishment:UBFF-E-1531 dct:source "agent:agent-2026-12-09",
+        "overture:b8e82b19-70f6-4eb9-8968-e82c54ec434a" ;
+    prov:wasDerivedFrom <https://www.facebook.com/365874103842514> .
+
+foodestablishment:UBFF-E-1538 dct:source "overture:3cec785f-dd36-467d-9b94-09555eb89241" .
+
+foodestablishment:UBFF-E-1540 dct:source "overture:cd798395-9622-434e-912a-a82680ac3fee" .
+
+foodestablishment:UBFF-E-1555 dct:source "agent:agent-2026-12-09",
+        "overture:9946406a-1ecf-483d-b453-b666e7635a74" ;
+    prov:wasDerivedFrom <https://ubhotel.mn/>,
+        <https://ubhotel.mn/dining> .
+
+foodestablishment:UBFF-E-1563 dct:source "agent:agent-2026-12-09",
+        "overture:de23a656-b4db-4256-b957-df62e72c9a12" ;
+    prov:wasDerivedFrom <https://www.uruhancoffee.shop/> .
+
+foodestablishment:UBFF-E-1569 dct:source "overture:b3e714e6-d590-4035-af21-248b3ead5714" .
+
+foodestablishment:UBFF-E-1573 dct:source "agent:agent-2026-12-09",
+        "overture:22732af1-bc24-4301-b37b-5de98eeb92e1" ;
+    prov:wasDerivedFrom <https://www.facebook.com/yesbuykitchen> .
+
+foodestablishment:UBFF-E-1590 dct:source "agent:agent-2026-12-09",
+        "overture:b8c25980-6f0b-4936-b5ba-7312dcb10daf" ;
+    prov:wasDerivedFrom <https://www.facebook.com/101351002190223> .
+
+foodestablishment:UBFF-E-1616 dct:source "agent:agent-2026-12-09",
+        "overture:2d85cb0b-3eb3-4db4-8e7a-ffac7337cbae" ;
+    prov:wasDerivedFrom <https://www.facebook.com/Ovormongolrestaurant> .
+
+foodestablishment:UBFF-E-1621 dct:source "toktok:lt7UkZ4B_DFcVpKa6_kp" .
+
+foodestablishment:UBFF-E-1622 dct:source "toktok:fW3XkZ4BTCLWQ1dlV_gY" .
+
+foodestablishment:UBFF-E-1623 dct:source "toktok:olFTHpIBhw9vDQ77s0sE" .
+
+foodestablishment:UBFF-E-1624 dct:source "toktok:gzJBVZEBhw9vDQ77vXld" .
+
+foodestablishment:UBFF-E-1625 dct:source "toktok:iCetX4oBJKAT7wMWeZiT" .
+
+foodestablishment:UBFF-E-1626 dct:source "toktok:SUuQGIQBgwmTPnMiGmP6" .
+
+foodestablishment:UBFF-E-1627 dct:source "toktok:QEA2wXkBCp9seQZH_OnJ" .
+
+foodestablishment:UBFF-E-1628 dct:source "toktok:qiDPpo0B_JixO3Cz6cV2" .
+
+foodestablishment:UBFF-E-1629 dct:source "toktok:HjqheI4BcnbnbMxCIdPn" .
+
+foodestablishment:UBFF-E-1630 dct:source "toktok:Z00rip0BTCLWQ1dlYlOM" .
+
+foodestablishment:UBFF-E-1631 dct:source "toktok:bBM2wXkBEqB__v5RnNjX" .
+
+foodestablishment:UBFF-E-1632 dct:source "toktok:qEA0wXkBCp9seQZHYuhQ" .
+
+foodestablishment:UBFF-E-1634 dct:source "toktok:Fj5E0ZUBUuAMVmgQZHWL" .
+
+foodestablishment:UBFF-E-1636 dct:source "toktok:dtgou4UBJKAT7wMWO0J8" .
+
+foodestablishment:UBFF-E-1637 dct:source "toktok:99kin5oBYQd4S7LStgvr" .
+
+foodestablishment:UBFF-E-1638 dct:source "toktok:cBvpgo4BeVchUU2HKMrU" .
+
+foodestablishment:UBFF-E-1639 dct:source "toktok:S1b1tZ8BsEVY-4DJC9dZ" .
+
+foodestablishment:UBFF-E-1640 dct:source "toktok:CvY9I50BdBezAQdLVP_u" .
+
+foodestablishment:UBFF-E-1641 dct:source "toktok:G2gjaJ4BTCLWQ1dlm9UI" .
+
+foodestablishment:UBFF-E-1642 dct:source "toktok:GUT0_pUBUuAMVmgQy43X" .
+
+foodestablishment:UBFF-E-1643 dct:source "toktok:7P9FDZwBYQd4S7LSEAL2" .
+
+foodestablishment:UBFF-E-1644 dct:source "toktok:7kaW1JEBhw9vDQ77zEFz" .
+
+foodestablishment:UBFF-E-1645 dct:source "toktok:3gml-ZQBVsTh4ppnssDw" .
+
+foodestablishment:UBFF-E-1646 dct:source "agent:agent-2026-11-19",
+        "toktok:HqBhXpgBUuAMVmgQQKH2" ;
+    prov:wasDerivedFrom <https://greeno.mn>,
+        <https://www.happycow.net/reviews/greeno-ulaanbaatar-288265> .
+
+foodestablishment:UBFF-E-1647 dct:source "toktok:fn7l-5YBYQd4S7LS-Til" .
+
+foodestablishment:UBFF-E-1648 dct:source "toktok:PLeZGYUBJKAT7wMW5MBY" .
+
+foodestablishment:UBFF-E-1649 dct:source "toktok:oHabC5cBUuAMVmgQoftn" .
+
+foodestablishment:UBFF-E-1650 dct:source "toktok:CGbtrJIBhw9vDQ77BGTT" .
+
+foodestablishment:UBFF-E-1651 dct:source "toktok:CNQAeJoBYQd4S7LS2__K" .
+
+foodestablishment:UBFF-E-1652 dct:source "toktok:S8xb4p0B_DFcVpKanv78" .
+
+foodestablishment:UBFF-E-1653 dct:source "toktok:LdujJJoBUuAMVmgQ7qiE" .
+
+foodestablishment:UBFF-E-1654 dct:source "toktok:zjI2OJYBVsTh4ppnsoVW" .
+
+foodestablishment:UBFF-E-1655 dct:source "toktok:SqHOvoUBgwmTPnMidzGm" .
+
+foodestablishment:UBFF-E-1656 dct:source "toktok:eMGM7YwBcnbnbMxCPYvO" .
+
+foodestablishment:UBFF-E-1657 dct:source "toktok:iAJR_oYBxD6gZGje8Afj" .
+
+foodestablishment:UBFF-E-1658 dct:source "toktok:IWc8uJIBhw9vDQ77Luoc" .
+
+foodestablishment:UBFF-E-1661 dct:source "toktok:KbqlcpsBdBezAQdLElus" .
+
+foodestablishment:UBFF-E-1662 dct:source "toktok:76yoC5sBdBezAQdLeBh1" .
+
+foodestablishment:UBFF-E-1663 dct:source "toktok:ZINU45MBeB4sjJbmsVvG" .
+
+foodestablishment:UBFF-E-1664 dct:source "toktok:uINU45MBeB4sjJbm6Vsn" .
+
+foodestablishment:UBFF-E-1665 dct:source "toktok:QHUF_JYBUuAMVmgQrAhE" .
+
+foodestablishment:UBFF-E-1666 dct:source "toktok:04Haop8BYsWylmi_TL5G" .
+
+foodestablishment:UBFF-E-1669 dct:source "toktok:mneTRp8BYsWylmi_ISqE" .
+
+foodestablishment:UBFF-E-1670 dct:source "toktok:-EeaRp8BsEVY-4DJ4kaE" .
+
+foodestablishment:UBFF-E-1671 dct:source "toktok:SMk635sBdBezAQdL0qVS" .
+
+foodestablishment:UBFF-E-1672 dct:source "toktok:LUA2wXkBCp9seQZHp-nw" .
+
+foodestablishment:UBFF-E-1673 dct:source "toktok:3CKgT4oBJKAT7wMWjE1f" .
+
+foodestablishment:UBFF-E-1674 dct:source "toktok:MWwFkpQBk0FBqSu5F64i" .
+
+foodestablishment:UBFF-E-1675 dct:source "toktok:QhLsd40B_JixO3Cz4sPQ" .
+
+foodestablishment:UBFF-E-1676 dct:source "toktok:1MMRtpsBdBezAQdLQCUH" .
+
+foodestablishment:UBFF-E-1677 dct:source "toktok:khJBwpwBYQd4S7LSRQqB" .
+
+foodestablishment:UBFF-E-1678 dct:source "toktok:dhM2wXkBEqB__v5Rvtgv" .
+
+foodestablishment:UBFF-E-1679 dct:source "toktok:I9Q-J5wBdBezAQdLCDjs" .
+
+foodestablishment:UBFF-E-1680 dct:source "toktok:t2AgE48Bx93-1bHIyuId" .
+
+foodestablishment:UBFF-E-1681 dct:source "toktok:dKj9lpgBUuAMVmgQXZVS" .
+
+foodestablishment:UBFF-E-1682 dct:source "toktok:FEA2wXkBCp9seQZHIukB" .
+
+foodestablishment:UBFF-E-1683 dct:source "toktok:XnSalZMBeB4sjJbmy-NE" .
+
+foodestablishment:UBFF-E-1684 dct:source "toktok:rk8pmZ0BTCLWQ1dlxBak" .
+
+foodestablishment:UBFF-E-1686 dct:source "toktok:OUA2wXkBCp9seQZH3emd" .
+
+foodestablishment:UBFF-E-1687 dct:source "toktok:K5lbe4IBG5z4uQJpPMS7" .
+
+foodestablishment:UBFF-E-1688 dct:source "toktok:oNbS24sB3zyYcZ-AcNSW" .
+
+foodestablishment:UBFF-E-1689 dct:source "toktok:e5Q-53sB6O6jHfuW_RE2" .
+
+foodestablishment:UBFF-E-1690 dct:source "toktok:wKjAq5gBYQd4S7LStaVO" .
+
+foodestablishment:UBFF-E-1691 dct:source "toktok:vYVTsqABsEVY-4DJDuhJ" .
+
+foodestablishment:UBFF-E-1692 dct:source "toktok:mUffFpYBUuAMVmgQPuif" .
+
+foodestablishment:UBFF-E-1693 dct:source "toktok:e6_L9JgBYQd4S7LSndGE" .
+
+foodestablishment:UBFF-E-1694 dct:source "toktok:Q2A7IJ4BTCLWQ1dl0hDD" .
+
+foodestablishment:UBFF-E-1695 dct:source "toktok:V0o5l4cBJKAT7wMW4nEv" .
+
+foodestablishment:UBFF-E-1696 dct:source "toktok:ofrZ45sBYQd4S7LS1nVU" .
+
+foodestablishment:UBFF-E-1697 dct:source "toktok:w4cyaogBJKAT7wMWELS_" .
+
+foodestablishment:UBFF-E-1698 dct:source "toktok:24dAaogBJKAT7wMWMrYl" .
+
+foodestablishment:UBFF-E-1699 dct:source "toktok:zaqEpYwBKWoCltFEVIlO" .
+
+foodestablishment:UBFF-E-1700 dct:source "toktok:BKE-vpoBdBezAQdLL6tl" .
+
+foodestablishment:UBFF-E-1701 dct:source "toktok:6nR8zaAB6gLLnW05sJKc" .
+
+foodestablishment:UBFF-E-1702 dct:source "toktok:REA3wXkBCp9seQZHCOm-" .
+
+foodestablishment:UBFF-E-1703 dct:source "toktok:JaHKu5oBdBezAQdL_G_M" .
+
+foodestablishment:UBFF-E-1704 dct:source "toktok:s19IOKAB6gLLnW05hdog" .
+
+foodestablishment:UBFF-E-1705 dct:source "toktok:4nhW4ogBxD6gZGjeJOJU" .
+
+foodestablishment:UBFF-E-1706 dct:source "toktok:7kP2xJEBhw9vDQ77XcLT" .
+
+foodestablishment:UBFF-E-1707 dct:source "toktok:6tuDzYUBJKAT7wMWWopv" .
+
+foodestablishment:UBFF-E-1708 dct:source "toktok:uRqyjZUBVsTh4ppnev5j" .
+
+foodestablishment:UBFF-E-1709 dct:source "toktok:h80YLpoBYQd4S7LSAg77" .
+
+foodestablishment:UBFF-E-1710 dct:source "toktok:am0hwpYBUuAMVmgQz2e8" .
+
+foodestablishment:UBFF-E-1711 dct:source "toktok:9BLTRpIBk0FBqSu5qOwR" .
+
+foodestablishment:UBFF-E-1712 dct:source "toktok:lm-RW48Bx93-1bHIAGA2" .
+
+foodestablishment:UBFF-E-1713 dct:source "toktok:xGkMbZ4BTCLWQ1dlW2SL" .
+
+foodestablishment:UBFF-E-1714 dct:source "toktok:GPuJ6ZsBYQd4S7LSDiWT" .
+
+foodestablishment:UBFF-E-1715 dct:source "toktok:TUA3wXkBCp9seQZHL-lN" .
+
+foodestablishment:UBFF-E-1716 dct:source "toktok:PlsP950BTCLWQ1dlOQPn" .
+
+foodestablishment:UBFF-E-1717 dct:source "toktok:cGgvaJ4BTCLWQ1dlmdfP" .
+
+foodestablishment:UBFF-E-1718 dct:source "toktok:ZL6nmJkBYQd4S7LS7bw8" .
+
+foodestablishment:UBFF-E-1721 dct:source "toktok:m3wV7JYBYQd4S7LSBpN9" .
+
+foodestablishment:UBFF-E-1722 dct:source "toktok:OJbWCaEBsEVY-4DJo51a" .
+
+foodestablishment:UBFF-E-1723 dct:source "toktok:T0A3wXkBCp9seQZHO-nO" .
+
+foodestablishment:UBFF-E-1724 dct:source "toktok:gmWfTZ4BTCLWQ1dlXZs9" .
+
+foodestablishment:UBFF-E-1725 dct:source "toktok:pteUTZ4B_DFcVpKaO-9T" .
+
+foodestablishment:UBFF-E-1727 dct:source "toktok:9FG0rp0BTCLWQ1dlX_xR" .
+
+foodestablishment:UBFF-E-1728 dct:source "toktok:9tXwLJwBdBezAQdLiwic" .
+
+foodestablishment:UBFF-E-1730 dct:source "toktok:SKPtjJQBeB4sjJbmPT3U" .
+
+foodestablishment:UBFF-E-1731 dct:source "toktok:ryjj_pUBVsTh4ppnHcH7" .
+
+foodestablishment:UBFF-E-1732 dct:source "toktok:3nWLhZ0BA6_Zux_htmlX" .
+
+foodestablishment:UBFF-E-1733 dct:source "toktok:F5ixEXwBF1u4GSiA5lIY" .
+
+foodestablishment:UBFF-E-1734 dct:source "toktok:u51fP5gBYQd4S7LSf65R" .
+
+foodestablishment:UBFF-E-1735 dct:source "toktok:ienAFYYBJKAT7wMW2w97" .
+
+foodestablishment:UBFF-E-1736 dct:source "toktok:1EhiZZ0BTCLWQ1dltOYo" .
+
+foodestablishment:UBFF-E-1738 dct:source "toktok:z_lW35sBYQd4S7LS2vNI" .
+
+foodestablishment:UBFF-E-1739 dct:source "toktok:JecjMJsBYQd4S7LSZ-0B" .
+
+foodestablishment:UBFF-E-1740 dct:source "toktok:ErEkMJsBdBezAQdLqkDI" .
+
+foodestablishment:UBFF-E-1741 dct:source "toktok:jMVUdZkBUuAMVmgQZ2El" .
+
+foodestablishment:UBFF-E-1742 dct:source "toktok:z47I-p8BYsWylmi_TkrY" .
+
+foodestablishment:UBFF-E-1743 dct:source "toktok:nGqccp4BTCLWQ1dlCAZL" .
+

@@ -1,0 +1,122 @@
+file,column,teleology_element,language,term,kind,gid,schema_org
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,id,FoodEstablishment_KGE24-UBFF-0016,,FoodEstablishment,entity type (id),,FoodEstablishment
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_dietaryOption_GID-40667,has_dietaryOption_GID-40667,,dietaryOption,data property,40667,suitableForDiet
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_establishmentType_GID-31834,has_establishmentType_GID-31834,,establishmentType,data property,31834,additionalType
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_name_GID-2,has_name_GID-2,,name,data property,2,name
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_name_GID-2@en,has_name_GID-2,en,name,data property,2,name
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_name_GID-2@mn,has_name_GID-2,mn,name,data property,2,name
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_phone_GID-34494,has_phone_GID-34494,,phone,data property,34494,telephone
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_socialMediaUrl_GID-34123,has_socialMediaUrl_GID-34123,,socialMediaUrl,data property,34123,sameAs
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,has_website_GID-34126,has_website_GID-34126,,website,data property,34126,url
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,_scope,,,,provenance,,
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,_source,,,,provenance,,
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,_source_id,,,,provenance,,
+classes/FoodEstablishment_KGE24-UBFF-0016.csv,_source_url,,,,provenance,,
+classes/Brand_GID-43714.csv,id,Brand_GID-43714,,Brand,entity type (id),43714,Brand
+classes/Brand_GID-43714.csv,has_name_GID-2,has_name_GID-2,,name,data property,2,name
+classes/Brand_GID-43714.csv,has_wikidataId_GID-39085,has_wikidataId_GID-39085,,wikidataId,data property,39085,sameAs
+classes/DeliveryPlatform_KGE24-UBFF-0002.csv,id,DeliveryPlatform_KGE24-UBFF-0002,,DeliveryPlatform,entity type (id),,Organization
+classes/DeliveryPlatform_KGE24-UBFF-0002.csv,has_name_GID-2,has_name_GID-2,,name,data property,2,name
+classes/DeliveryPlatform_KGE24-UBFF-0002.csv,has_platformUrl_GID-34123,has_platformUrl_GID-34123,,platformUrl,data property,34123,url
+classes/Address_GID-45803.csv,id,Address_GID-45803,,Address,entity type (id),45803,PostalAddress
+classes/Address_GID-45803.csv,has_latitude_GID-46263,has_latitude_GID-46263,,latitude,data property,46263,latitude
+classes/Address_GID-45803.csv,has_longitude_GID-46270,has_longitude_GID-46270,,longitude,data property,46270,longitude
+classes/Address_GID-45803.csv,has_streetAddress_GID-45807,has_streetAddress_GID-45807,,streetAddress,data property,45807,streetAddress
+classes/Address_GID-45803.csv,_source,,,,provenance,,
+classes/Address_GID-45803.csv,_source_id,,,,provenance,,
+classes/District_GID-46045.csv,id,District_GID-46045,,District,entity type (id),46045,AdministrativeArea
+classes/District_GID-46045.csv,has_boundary_GID-73920,has_boundary_GID-73920,,boundary,data property,73920,geo
+classes/District_GID-46045.csv,has_districtCode_GID-39085,has_districtCode_GID-39085,,districtCode,data property,39085,identifier
+classes/District_GID-46045.csv,has_name_GID-2@en,has_name_GID-2,en,name,data property,2,name
+classes/District_GID-46045.csv,has_name_GID-2@mn,has_name_GID-2,mn,name,data property,2,name
+classes/District_GID-46045.csv,has_wikidataId_GID-39085,has_wikidataId_GID-39085,,wikidataId,data property,39085,sameAs
+classes/Menu_GID-34804.csv,id,Menu_GID-34804,,Menu,entity type (id),34804,Menu
+classes/Menu_GID-34804.csv,has_language_GID-33764,has_language_GID-33764,,language,data property,33764,inLanguage
+classes/Menu_GID-34804.csv,has_retrievalDate_GID-80741,has_retrievalDate_GID-80741,,retrievalDate,data property,80741,dateModified
+classes/Menu_GID-34804.csv,has_source_GID-35781,has_source_GID-35781,,source,data property,35781,provider
+classes/Menu_GID-34804.csv,_source_id,,,,provenance,,
+classes/Menu_GID-34804.csv,_source_url,,,,provenance,,
+classes/MenuItem_KGE24-UBFF-0018.csv,id,MenuItem_KGE24-UBFF-0018,,MenuItem,entity type (id),,MenuItem
+classes/MenuItem_KGE24-UBFF-0018.csv,has_description_GID-3,has_description_GID-3,,description,data property,3,description
+classes/MenuItem_KGE24-UBFF-0018.csv,has_description_GID-3@en,has_description_GID-3,en,description,data property,3,description
+classes/MenuItem_KGE24-UBFF-0018.csv,has_description_GID-3@mn,has_description_GID-3,mn,description,data property,3,description
+classes/MenuItem_KGE24-UBFF-0018.csv,has_name_GID-2,has_name_GID-2,,name,data property,2,name
+classes/MenuItem_KGE24-UBFF-0018.csv,has_name_GID-2@en,has_name_GID-2,en,name,data property,2,name
+classes/MenuItem_KGE24-UBFF-0018.csv,has_name_GID-2@mn,has_name_GID-2,mn,name,data property,2,name
+classes/MenuItem_KGE24-UBFF-0018.csv,has_price_GID-70571,has_price_GID-70571,,price,data property,70571,price
+classes/MenuItem_KGE24-UBFF-0018.csv,_source,,,,provenance,,
+classes/MenuItem_KGE24-UBFF-0018.csv,_source_url,,,,provenance,,
+classes/OpeningHours_GID-80505.csv,id,OpeningHours_GID-80505,,OpeningHours,entity type (id),80505,OpeningHoursSpecification
+classes/OpeningHours_GID-80505.csv,has_closesNextDay_KGE24-UBFF-0008,has_closesNextDay_KGE24-UBFF-0008,,closesNextDay,data property,,
+classes/OpeningHours_GID-80505.csv,has_closes_GID-112361,has_closes_GID-112361,,closes,data property,112361,closes
+classes/OpeningHours_GID-80505.csv,has_dayOfWeek_GID-80754,has_dayOfWeek_GID-80754,,dayOfWeek,data property,80754,dayOfWeek
+classes/OpeningHours_GID-80505.csv,has_opens_GID-112360,has_opens_GID-112360,,opens,data property,112360,opens
+classes/OpeningHours_GID-80505.csv,has_source_GID-35781,has_source_GID-35781,,source,data property,35781,provider
+classes/OpeningHours_GID-80505.csv,_scope,,,,provenance,,
+classes/OpeningHours_GID-80505.csv,_source_id,,,,provenance,,
+classes/OpeningHours_GID-80505.csv,_source_url,,,,provenance,,
+classes/Rating_GID-31330.csv,id,Rating_GID-31330,,Rating,entity type (id),31330,AggregateRating
+classes/Rating_GID-31330.csv,has_ratingValue_GID-31336,has_ratingValue_GID-31336,,ratingValue,data property,31336,ratingValue
+classes/Rating_GID-31330.csv,has_retrievalDate_GID-80741,has_retrievalDate_GID-80741,,retrievalDate,data property,80741,dateModified
+classes/Rating_GID-31330.csv,has_reviewCount_GID-72085,has_reviewCount_GID-72085,,reviewCount,data property,72085,reviewCount
+classes/Rating_GID-31330.csv,has_source_GID-35781,has_source_GID-35781,,source,data property,35781,provider
+classes/Rating_GID-31330.csv,_source_id,,,,provenance,,
+classes/Cuisine_GID-40725.csv,id,Cuisine_GID-40725,,Cuisine,entity type (id),40725,
+classes/Cuisine_GID-40725.csv,has_name_GID-2@en,has_name_GID-2,en,name,data property,2,name
+classes/Cuisine_GID-40725.csv,has_name_GID-2@mn,has_name_GID-2,mn,name,data property,2,name
+classes/Cuisine_GID-40725.csv,has_wikidataId_GID-39085,has_wikidataId_GID-39085,,wikidataId,data property,39085,sameAs
+classes/IngredientCategory_KGE24-UBFF-0001.csv,id,IngredientCategory_KGE24-UBFF-0001,,IngredientCategory,entity type (id),,CategoryCode
+classes/IngredientCategory_KGE24-UBFF-0001.csv,has_name_GID-2@en,has_name_GID-2,en,name,data property,2,name
+classes/IngredientCategory_KGE24-UBFF-0001.csv,has_name_GID-2@mn,has_name_GID-2,mn,name,data property,2,name
+classes/IngredientCategory_KGE24-UBFF-0001.csv,has_wikidataId_GID-39085,has_wikidataId_GID-39085,,wikidataId,data property,39085,sameAs
+classes/Dish_GID-40660.csv,id,Dish_GID-40660,,Dish,entity type (id),40660,
+classes/Dish_GID-40660.csv,has_description_GID-3@en,has_description_GID-3,en,description,data property,3,description
+classes/Dish_GID-40660.csv,has_name_GID-2@en,has_name_GID-2,en,name,data property,2,name
+classes/Dish_GID-40660.csv,has_name_GID-2@mn,has_name_GID-2,mn,name,data property,2,name
+classes/Dish_GID-40660.csv,has_wikidataId_GID-39085,has_wikidataId_GID-39085,,wikidataId,data property,39085,sameAs
+classes/Ingredient_GID-42332.csv,id,Ingredient_GID-42332,,Ingredient,entity type (id),42332,
+classes/Ingredient_GID-42332.csv,has_name_GID-2@en,has_name_GID-2,en,name,data property,2,name
+classes/Ingredient_GID-42332.csv,has_name_GID-2@mn,has_name_GID-2,mn,name,data property,2,name
+classes/Ingredient_GID-42332.csv,has_wikidataId_GID-39085,has_wikidataId_GID-39085,,wikidataId,data property,39085,sameAs
+links/has_belongsToCuisine_GID-113853.csv,subject,has_belongsToCuisine_GID-113853,,belongsToCuisine,object property (subject),113853,
+links/has_belongsToCuisine_GID-113853.csv,object,has_belongsToCuisine_GID-113853,,belongsToCuisine,object property (object),113853,
+links/has_belongsToCuisine_GID-113853.csv,_source,,,,provenance,,
+links/has_correspondsToDish_GID-113444.csv,subject,has_correspondsToDish_GID-113444,,correspondsToDish,object property (subject),113444,
+links/has_correspondsToDish_GID-113444.csv,object,has_correspondsToDish_GID-113444,,correspondsToDish,object property (object),113444,
+links/has_correspondsToDish_GID-113444.csv,_source,,,,provenance,,
+links/has_deliversToDistrict_GID-107470.csv,subject,has_deliversToDistrict_GID-107470,,deliversToDistrict,object property (subject),107470,areaServed
+links/has_deliversToDistrict_GID-107470.csv,object,has_deliversToDistrict_GID-107470,,deliversToDistrict,object property (object),107470,areaServed
+links/has_deliversToDistrict_GID-107470.csv,_source,,,,provenance,,
+links/has_address_GID-45803.csv,subject,has_address_GID-45803,,hasAddress,object property (subject),45803,address
+links/has_address_GID-45803.csv,object,has_address_GID-45803,,hasAddress,object property (object),45803,address
+links/has_address_GID-45803.csv,_source,,,,provenance,,
+links/has_branch_GID-45385.csv,subject,has_branch_GID-45385,,hasBranch,object property (subject),45385,
+links/has_branch_GID-45385.csv,object,has_branch_GID-45385,,hasBranch,object property (object),45385,
+links/has_branch_GID-45385.csv,_source,,,,provenance,,
+links/has_ingredientCategory_GID-31828.csv,subject,has_ingredientCategory_GID-31828,,hasIngredientCategory,object property (subject),31828,
+links/has_ingredientCategory_GID-31828.csv,object,has_ingredientCategory_GID-31828,,hasIngredientCategory,object property (object),31828,
+links/has_ingredientCategory_GID-31828.csv,_source,,,,provenance,,
+links/has_menuItem_GID-19608.csv,subject,has_menuItem_GID-19608,,hasMenuItem,object property (subject),19608,hasMenuItem
+links/has_menuItem_GID-19608.csv,object,has_menuItem_GID-19608,,hasMenuItem,object property (object),19608,hasMenuItem
+links/has_menuItem_GID-19608.csv,_source,,,,provenance,,
+links/has_openingHours_GID-80505.csv,subject,has_openingHours_GID-80505,,hasOpeningHours,object property (subject),80505,openingHoursSpecification
+links/has_openingHours_GID-80505.csv,object,has_openingHours_GID-80505,,hasOpeningHours,object property (object),80505,openingHoursSpecification
+links/has_openingHours_GID-80505.csv,_source,,,,provenance,,
+links/has_listedOnPlatform_GID-112574.csv,subject,has_listedOnPlatform_GID-112574,,listedOnPlatform,object property (subject),112574,
+links/has_listedOnPlatform_GID-112574.csv,object,has_listedOnPlatform_GID-112574,,listedOnPlatform,object property (object),112574,
+links/has_listedOnPlatform_GID-112574.csv,_source,,,,provenance,,
+links/has_locatedInDistrict_GID-93733.csv,subject,has_locatedInDistrict_GID-93733,,locatedInDistrict,object property (subject),93733,containedInPlace
+links/has_locatedInDistrict_GID-93733.csv,object,has_locatedInDistrict_GID-93733,,locatedInDistrict,object property (object),93733,containedInPlace
+links/has_locatedInDistrict_GID-93733.csv,_source,,,,provenance,,
+links/has_offersMenu_GID-111716.csv,subject,has_offersMenu_GID-111716,,offersMenu,object property (subject),111716,hasMenu
+links/has_offersMenu_GID-111716.csv,object,has_offersMenu_GID-111716,,offersMenu,object property (object),111716,hasMenu
+links/has_offersMenu_GID-111716.csv,_source,,,,provenance,,
+links/has_rating_GID-31330.csv,subject,has_rating_GID-31330,,receivesRating,object property (subject),31330,aggregateRating
+links/has_rating_GID-31330.csv,object,has_rating_GID-31330,,receivesRating,object property (object),31330,aggregateRating
+links/has_rating_GID-31330.csv,_source,,,,provenance,,
+links/has_servesCuisine_GID-106074.csv,subject,has_servesCuisine_GID-106074,,servesCuisine,object property (subject),106074,servesCuisine
+links/has_servesCuisine_GID-106074.csv,object,has_servesCuisine_GID-106074,,servesCuisine,object property (object),106074,servesCuisine
+links/has_servesCuisine_GID-106074.csv,_source,,,,provenance,,
+links/has_typicallyContains_GID-113311.csv,subject,has_typicallyContains_GID-113311,,typicallyContains,object property (subject),113311,
+links/has_typicallyContains_GID-113311.csv,object,has_typicallyContains_GID-113311,,typicallyContains,object property (object),113311,
+links/has_typicallyContains_GID-113311.csv,_source,,,,provenance,,

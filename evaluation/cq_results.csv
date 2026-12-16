@@ -1,0 +1,13 @@
+cq,question,status,answers,unmerged_check_answers,example,note,seconds,query
+1,Which places to eat near me are open at 13:00 on a weekday?,answered,91,91,Arig Anya; Asiana restaurant | Central; Axis Restaurant,,0.01,queries/cq01.rq
+2,Which places within 1 km of me are rated at least 4.5 on Google?,partial,47,47,Easy Food (5 toktok); Орду Хятад ресторан | Цэцэг төв (5 toktok); Delhi Darbar (5 toktok),no Google ratings in the KG; TokTok ratings used,0.0,queries/cq02.rq
+3,Where can I eat Mongolian food near me?,answered,28,28,Asiana restaurant | Central; Axis Restaurant; Ayanchin Restaurant | Down Town,,0.13,queries/cq03.rq
+4,"What Mongolian dishes are there, and what are they called in English and Mongolian?",answered,10,10,Buuz / Бууз; Khorkhog / Хорхог; Khuushuur / Хуушуур,,0.0,queries/cq04.rq
+5,What is buuz usually made of?,answered,9,9,black pepper; caraway seeds; garlic,,0.0,queries/cq05.rq
+6,"Where can I try tsuivan, and which branch of that restaurant is closest to me?",answered,21,28,Broadway | Grill (closest of 3 branches with tsuivan); Asiana restaurant | Central (closest of 2 branches with tsuivan); Modern nomads | Амарын гудамж (closest of 3 branches with tsuivan),,0.01,queries/cq06.rq
+7,Which places can deliver to Sükhbaatar district through TokTok after 22:00?,answered,48,48,Asian Wok | Night; Asiana restaurant | Central; Ayanchin Restaurant | Down Town,,0.0,queries/cq07.rq
+8,What is the cheapest food I can get delivered to Sükhbaatar district?,answered,1402,3987,"Мантуу 2500₮ at Берлин зоог | 3,4р хороолол салбар; Мантуу 2500₮ at Берлин зоог | Теди; Fried mantou 3000₮ at Dao Chinese restaurant",,0.04,queries/cq08.rq
+9,"Where can I get khuushuur, and how much does it cost at different places?",answered,32,32,Asian Hot Pot Restaurant: 19000 MNT (1 item); Broadway | Marquis: 21700-32500 MNT (7 items); Broadway | Winter Garden: 21700-32500 MNT (7 items),,0.0,queries/cq09.rq
+10,Which places that make buuz can deliver to Chingeltei district through TokTok?,answered,11,11,Axis Restaurant; Ayanchin Restaurant | Down Town; Broadway | Marquis,,0.01,queries/cq10.rq
+11,"What meat-free food can I get delivered to Bayangol district, and how much does it cost?",partial,297,299,beautiful 2400₮; Мантуу 2500₮; Мантуу 2500₮,meat-free approximated by the dish's typical ingredients and the item name,41.5,queries/cq11.rq
+12,Which places within 1 km of me are open now and have something without meat?,partial,49,49,Axis Restaurant; Ayanchin Restaurant | Down Town; Bright korean restaurant,meat-free approximated by the dish's typical ingredients and the item name,14.33,queries/cq12.rq

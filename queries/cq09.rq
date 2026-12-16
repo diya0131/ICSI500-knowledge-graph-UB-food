@@ -1,0 +1,15 @@
+# CQ9 Where can I get khuushuur, and how much does it cost at different places?
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT ?answer (CONCAT(?name, ": ", IF(MIN(?price) = MAX(?price), STR(MIN(?price)), CONCAT(STR(MIN(?price)), "-", STR(MAX(?price)))), " MNT (", STR(COUNT(DISTINCT ?item)), " item", IF(COUNT(DISTINCT ?item) > 1, "s", ""), ")") AS ?label)
+       (MIN(?price) AS ?minPrice) (MAX(?price) AS ?maxPrice) (COUNT(DISTINCT ?item) AS ?items) WHERE {
+  ?place et:has_offersMenu_GID-111716/et:has_menuItem_GID-19608 ?item .
+  ?item et:has_correspondsToDish_GID-113444 dish:Q1090081 ; et:has_price_GID-70571 ?price .
+  ?place et:has_name_GID-2 ?name . FILTER(lang(?name) = "")
+  BIND(?place AS ?answer)
+} GROUP BY ?answer ?name ORDER BY ?minPrice

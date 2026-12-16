@@ -1,0 +1,4 @@
+check,result,count
+SHACL shapes (from OWL restrictions),conforms,0
+dangling object-property links,ok,0
+property shapes,,56

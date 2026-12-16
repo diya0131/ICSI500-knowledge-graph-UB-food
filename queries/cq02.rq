@@ -1,0 +1,18 @@
+# CQ2 Which places within 1 km of me are rated at least 4.5 on Google? (only TokTok ratings in the KG)
+PREFIX et: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX district: <http://knowdive.disi.unitn.it/ubff/entity/District/>
+PREFIX cuisine: <http://knowdive.disi.unitn.it/ubff/entity/Cuisine/>
+PREFIX dish: <http://knowdive.disi.unitn.it/ubff/entity/Dish/>
+PREFIX platform: <http://knowdive.disi.unitn.it/ubff/entity/DeliveryPlatform/>
+PREFIX ingcat: <http://knowdive.disi.unitn.it/ubff/entity/IngredientCategory/>
+SELECT DISTINCT ?answer ?label WHERE {
+  ?place et:has_address_GID-45803 ?a .
+  ?a et:has_latitude_GID-46263 ?lat ; et:has_longitude_GID-46270 ?lon .
+  FILTER( ((?lat - 47.9188) * 110.574) * ((?lat - 47.9188) * 110.574)
+        + ((?lon - 106.9176) * 74.58) * ((?lon - 106.9176) * 74.58) <= 1.0 )
+  ?place et:has_rating_GID-31330 ?r . ?r et:has_ratingValue_GID-31336 ?v ; et:has_source_GID-35781 ?src .
+  FILTER(?v >= 4.5)
+  ?place et:has_name_GID-2 ?name . FILTER(lang(?name) = "")
+  BIND(?place AS ?answer) BIND(CONCAT(?name, " (", str(?v), " ", ?src, ")") AS ?label)
+} ORDER BY DESC(?v)

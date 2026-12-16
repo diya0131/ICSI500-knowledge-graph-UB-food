@@ -1,0 +1,27 @@
+term,status,WN30_synset,UKC_id,UKC_globalId,UKC_label,UKC_gloss_eng,UKC_word_mon,reason,retrieved
+FoodEstablishment,new local concept,,,,,,,WordNet has no general 'food establishment'; restaurant.n.01 is already Restaurant,2026-12-09
+FastFoodOutlet,new local concept,,,,,,,snack_bar.n.01 ('usually inexpensive bar') is a different concept,2026-12-09
+MenuItem,new local concept,,,,,,,item.n.03 is only a broader concept ('a whole individual unit ... in a list'),2026-12-09
+OpeningHours,UKC (exact gloss),15118100-n,72812,80505,hours,a period of time assigned for work,,hours.n.01: a period of time assigned for work,2026-12-09
+IngredientCategory,new local concept,,,,,,,category.n.02 is only a broader concept,2026-12-09
+DeliveryPlatform,new local concept,,,,,,,no WordNet sense for an online delivery platform,2026-12-09
+hasBranch,UKC (manual: gloss reworded),08401248-n,44590,45385,branch,an administrative division of some larger or more complex organization,,branch.n.01: a division of some larger organization,2026-12-09
+hasOpeningHours,UKC (exact gloss),15118100-n,72812,80505,hours,a period of time assigned for work,,hours.n.01,2026-12-09
+hasMenuItem,UKC (exact gloss),03588414-n,19229,19608,item,a whole individual unit; especially when included in a list or collection,Эд Зүйл,"item.n.03: a whole individual unit, especially in a list",2026-12-09
+hasIngredientCategory,UKC (exact gloss),05838765-n,31356,31828,category,a general concept that marks divisions or coordinations in a conceptual scheme,Анги,category.n.02,2026-12-09
+establishmentType,UKC (exact gloss),05840188-n,31362,31834,type,a subdivision of a particular kind of thing,Хэв Шинж,type.n.01: a subdivision of a particular kind of thing,2026-12-09
+socialMediaUrl,UKC (exact gloss),06358747-n,33647,34123,url,the address of a web page on the world wide web,,url.n.01,2026-12-09
+streetAddress,UKC (exact gloss),08491710-n,45008,45807,street address,the address where a person or organization can be found,,street_address.n.01,2026-12-09
+districtCode,UKC (exact gloss),07270601-n,38423,39085,identifier,a symbol that establishes the identity of the one bearing it,,identifier.n.01 (code.n.02 is a secret-message code),2026-12-09
+dietaryOption,UKC (exact gloss),07561112-n,39997,40667,diet,a prescribed selection of foods,,diet.n.01: a prescribed selection of foods (added in Phase 4 for CQ11/12),2026-12-09
+closesNextDay,new local concept,,,,,,,no WordNet sense; boolean flag defined by the project,2026-12-09
+reviewCount,UKC (exact gloss),13591761-n,64394,72085,count,the total number counted,Тоо,count.n.01: the total number counted,2026-12-09
+retrievalDate,UKC (exact gloss),15160579-n,73018,80741,date,"the particular day, month, or year (usually according to the Gregorian calendar) that an event occurred",Хэдний Өдөр,date.n.06: the day ... that an event occurred,2026-12-09
+platformUrl,UKC (exact gloss),06358747-n,33647,34123,url,the address of a web page on the world wide web,,url.n.01,2026-12-09
+wikidataId,UKC (exact gloss),07270601-n,38423,39085,identifier,a symbol that establishes the identity of the one bearing it,,identifier.n.01,2026-12-09
+Entity,UKC (exact gloss),00001740-n,1,1,entity,that which is perceived or known or inferred to have its own distinct existence (living or nonliving),Нэгж,"entity.n.01 (root, Entity_GID_1 in the Protege guidelines)",2026-12-09
+schema:Organization,UKC (exact gloss),08008335-n,42870,43544,organization,a group of people who work together,Хамт Олон,organization.n.01,2026-12-09
+schema:Place,UKC (exact gloss),00027167-n,50,132,location,a point or extent in space,Байрлал,location.n.01: a point or extent in space,2026-12-09
+schema:CreativeWork,UKC (exact gloss),03129123-n,16565,16921,creation,an artifact that has been brought into existence by someone,Бүтээл,creation.n.02: an artifact brought into existence by someone,2026-12-09
+schema:Intangible,UKC (exact gloss),00002137-n,21,103,abstraction,a general concept formed by extracting common features from specific examples,,abstraction.n.06,2026-12-09
+Food,UKC (manual: gloss reworded),00021265-n,41,123,food,any substance that can be metabolized by an organism to give energy and build tissue,Хоол,food.n.01 (schema.org has no food class),2026-12-09
