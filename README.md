@@ -57,6 +57,7 @@ SELECT DISTINCT ?place ?name WHERE {
 
 | Path | Content |
 |---|---|
+| [`report/`](report/) | project report (PDF): purpose, sources, language and knowledge definition, data definition, evaluation, metadata, open issues |
 | [`kg/`](kg/) | `ubff_kg.ttl` (ontology + entities), `ubff_kg_data.ttl` (entities only), `ubff_kg_provenance.ttl` (source records of every establishment) |
 | [`ontology/`](ontology/) | `ubff_teleology` (the 13 entity types used, with cardinality restrictions), `ubff_teleontology` (aligned to schema.org general types), `ubff_er` (ER model); OWL and Turtle |
 | [`language/`](language/) | English–Mongolian language resource (188 concepts, UKC concept ids) and the UKC GID of every ontology element |
