@@ -11,11 +11,11 @@
     dct:creator <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food#Adiyatumur>,
         <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food#Dulguun> ;
     dct:description "Knowledge graph of 391 food establishments in Sükhbaatar, Chingeltei, Bayangol and Khan-Uul districts of Ulaanbaatar: addresses, opening hours, TokTok delivery districts, menus with 6,704 priced menu items, the dishes they correspond to, typical ingredients, cuisines, brands and ratings. Built with the iTelos methodology (NUM ICSI500 Knowledge Graph Engineering)."@en ;
-    dct:issued "2026-12-16"^^xsd:date ;
+    dct:issued "2026-12-17"^^xsd:date ;
     dct:language "en",
         "mn" ;
     dct:license "Derived data: OSM ODbL-1.0 (share-alike applies), Overture CDLA-Permissive-2.0, Wikidata CC0-1.0, TokTok no licence stated (academic non-commercial use only), web pages: facts cited per source." ;
-    dct:modified "2026-12-16"^^xsd:date ;
+    dct:modified "2026-12-17"^^xsd:date ;
     dct:publisher "National University of Mongolia, KGE course team UBFF" ;
     dct:source <https://overturemaps.org>,
         <https://toktok.mn>,
@@ -39,8 +39,8 @@
         <http://knowdive.disi.unitn.it/ubff/kg#class-OpeningHours>,
         <http://knowdive.disi.unitn.it/ubff/kg#class-Rating> ;
     void:classes 13 ;
-    void:entities 10056 ;
-    void:triples 70946 ;
+    void:entities 9916 ;
+    void:triples 69966 ;
     void:uriSpace "http://knowdive.disi.unitn.it/ubff/entity/" ;
     void:vocabulary <http://knowdive.disi.unitn.it/etype#> ;
     dcat:distribution <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/data/merged>,
@@ -90,7 +90,7 @@
     void:entities 6704 .
 
 <http://knowdive.disi.unitn.it/ubff/kg#class-OpeningHours> void:class <http://knowdive.disi.unitn.it/etype#OpeningHours_GID-80505> ;
-    void:entities 1873 .
+    void:entities 1733 .
 
 <http://knowdive.disi.unitn.it/ubff/kg#class-Rating> void:class <http://knowdive.disi.unitn.it/etype#Rating_GID-31330> ;
     void:entities 197 .
@@ -107,12 +107,12 @@
 
 <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg.ttl> a dcat:Distribution ;
     dct:title "Final KG: teleology + entities"@en ;
-    dcat:byteSize "4383967"^^xsd:nonNegativeInteger ;
+    dcat:byteSize "4337147"^^xsd:nonNegativeInteger ;
     dcat:mediaType "text/turtle" .
 
 <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg_data.ttl> a dcat:Distribution ;
     dct:title "Data layer only (entities)"@en ;
-    dcat:byteSize "4348990"^^xsd:nonNegativeInteger ;
+    dcat:byteSize "4302170"^^xsd:nonNegativeInteger ;
     dcat:mediaType "text/turtle" .
 
 <https://github.com/diya0131/ICSI500-knowledge-graph-UB-food/blob/main/kg/ubff_kg_provenance.ttl> a dcat:Distribution ;

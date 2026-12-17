@@ -63,8 +63,9 @@ PRIORITY = {
     "streetAddress": ["toktok", "overture"],
     # opening hours of the place: agent values have a cited page and were collected 2026-12-09 (newest);
     # OSM opening_hours are mapper-curated; agent values found only for the whole brand come last.
-    # TokTok hours are ordering (delivery) hours, a different thing: they are always kept, with source toktok.
-    "openingHours": ["agent-branch", "osm", "agent-brand"],
+    # TokTok hours (the outlet's timetable in the delivery app) are used only when no other source has hours:
+    # for the places that have both, the two never agree (TokTok is always the narrower window).
+    "openingHours": ["agent-branch", "osm", "agent-brand", "toktok"],
 }
 
 
@@ -241,7 +242,7 @@ class Merger:
         self.stats["address_gap_over_150m"] = sum(1 for g in gaps if g > 150)
         self.stats["address_district_conflicts"] = dconf
 
-    # ---------- OpeningHours: TokTok ordering hours + one source of place hours per establishment
+    # ---------- OpeningHours: exactly one source of hours per establishment
     def merge_hours(self):
         stem, rows = self.cls["OpeningHours"]
         link = defaultdict(set)
@@ -255,14 +256,12 @@ class Merger:
                 per_place[u][key].append(r)
         ents = self.entities.setdefault("OpeningHours", {})
         for u, srcs in per_place.items():
-            keep = ["toktok"] if "toktok" in srcs else []
-            venue = [k for k in PRIORITY["openingHours"] if k in srcs]
-            if venue:
-                keep.append(venue[0])
-                if len(venue) > 1:
-                    self.conflict("OpeningHours", u, "has_openingHours_GID-80505", [(k, f"{len(srcs[k])} rows")
-                                  for k in venue], venue[0], "place hours: agent (branch) > osm > agent (brand)")
-            for k in keep:
+            ranked = [k for k in PRIORITY["openingHours"] if k in srcs]
+            if len(ranked) > 1:
+                self.conflict("OpeningHours", u, "has_openingHours_GID-80505", [(k, f"{len(srcs[k])} rows")
+                              for k in ranked], ranked[0],
+                              "agent (branch) > osm > agent (brand) > toktok")
+            for k in ranked[:1]:
                 seen = Counter()
                 for r in srcs[k]:
                     base = r["id"]

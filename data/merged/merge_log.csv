@@ -304,10 +304,27 @@ Address,A-UBFF-E-0232,location,"toktok: 47.9137246,106.921649 || overture: 47.91
 Address,A-UBFF-E-0233,location,"toktok: 47.9098413,106.8958139 || overture: 47.9098243,106.895732",toktok (others at overture: 6 m),priority toktok > osm > overture
 Address,A-UBFF-E-0234,location,"toktok: 47.9212746,106.9217348 || overture: 47.9210408,106.9219856",toktok (others at overture: 32 m),priority toktok > osm > overture
 Address,A-UBFF-E-0235,location,"toktok: 47.9158387,106.9192243 || overture: 47.9159373,106.9189128",toktok (others at overture: 26 m),priority toktok > osm > overture
-OpeningHours,UBFF-E-0011,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
-OpeningHours,UBFF-E-0012,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 14 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
-OpeningHours,UBFF-E-0033,has_openingHours_GID-80505,agent-branch: 6 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
-OpeningHours,UBFF-E-0038,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
-OpeningHours,UBFF-E-0083,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
-OpeningHours,UBFF-E-0148,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
-OpeningHours,UBFF-E-0735,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 6 rows,agent-branch,place hours: agent (branch) > osm > agent (brand)
+OpeningHours,UBFF-E-0001,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0005,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0011,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0012,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 14 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0020,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0021,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0024,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0025,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0027,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0032,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0033,has_openingHours_GID-80505,agent-branch: 6 rows || osm: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0038,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0083,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0148,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0224,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0228,has_openingHours_GID-80505,agent-branch: 7 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0233,has_openingHours_GID-80505,agent-branch: 6 rows || toktok: 7 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0735,has_openingHours_GID-80505,agent-branch: 7 rows || osm: 6 rows,agent-branch,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0008,has_openingHours_GID-80505,osm: 7 rows || toktok: 7 rows,osm,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0016,has_openingHours_GID-80505,osm: 7 rows || toktok: 7 rows,osm,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0017,has_openingHours_GID-80505,osm: 7 rows || toktok: 7 rows,osm,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0026,has_openingHours_GID-80505,osm: 7 rows || toktok: 7 rows,osm,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0030,has_openingHours_GID-80505,osm: 7 rows || toktok: 7 rows,osm,agent (branch) > osm > agent (brand) > toktok
+OpeningHours,UBFF-E-0031,has_openingHours_GID-80505,osm: 7 rows || toktok: 7 rows,osm,agent (branch) > osm > agent (brand) > toktok

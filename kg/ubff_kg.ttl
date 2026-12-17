@@ -5300,14 +5300,7 @@ foodestablishment:UBFF-E-0001 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0001-agent-Sunday,
         openinghours:OH-UBFF-E-0001-agent-Thursday,
         openinghours:OH-UBFF-E-0001-agent-Tuesday,
-        openinghours:OH-UBFF-E-0001-agent-Wednesday,
-        openinghours:OH-UBFF-E-0001-toktok-Friday,
-        openinghours:OH-UBFF-E-0001-toktok-Monday,
-        openinghours:OH-UBFF-E-0001-toktok-Saturday,
-        openinghours:OH-UBFF-E-0001-toktok-Sunday,
-        openinghours:OH-UBFF-E-0001-toktok-Thursday,
-        openinghours:OH-UBFF-E-0001-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0001-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0001-agent-Wednesday ;
     et:has_phone_GID-34494 "+97670000101",
         "+97699036412" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0001-toktok ;
@@ -5398,14 +5391,7 @@ foodestablishment:UBFF-E-0005 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0005-agent-Sunday,
         openinghours:OH-UBFF-E-0005-agent-Thursday,
         openinghours:OH-UBFF-E-0005-agent-Tuesday,
-        openinghours:OH-UBFF-E-0005-agent-Wednesday,
-        openinghours:OH-UBFF-E-0005-toktok-Friday,
-        openinghours:OH-UBFF-E-0005-toktok-Monday,
-        openinghours:OH-UBFF-E-0005-toktok-Saturday,
-        openinghours:OH-UBFF-E-0005-toktok-Sunday,
-        openinghours:OH-UBFF-E-0005-toktok-Thursday,
-        openinghours:OH-UBFF-E-0005-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0005-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0005-agent-Wednesday ;
     et:has_phone_GID-34494 "+97611313231",
         "+97670000101" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0005-toktok ;
@@ -5473,14 +5459,7 @@ foodestablishment:UBFF-E-0008 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0008-osm-Sunday,
         openinghours:OH-UBFF-E-0008-osm-Thursday,
         openinghours:OH-UBFF-E-0008-osm-Tuesday,
-        openinghours:OH-UBFF-E-0008-osm-Wednesday,
-        openinghours:OH-UBFF-E-0008-toktok-Friday,
-        openinghours:OH-UBFF-E-0008-toktok-Monday,
-        openinghours:OH-UBFF-E-0008-toktok-Saturday,
-        openinghours:OH-UBFF-E-0008-toktok-Sunday,
-        openinghours:OH-UBFF-E-0008-toktok-Thursday,
-        openinghours:OH-UBFF-E-0008-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0008-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0008-osm-Wednesday ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0008-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q1156753 ;
     et:has_socialMediaUrl_GID-34123 "https://facebook.com/557717634649293" .
@@ -5544,14 +5523,7 @@ foodestablishment:UBFF-E-0011 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0011-agent-Sunday,
         openinghours:OH-UBFF-E-0011-agent-Thursday,
         openinghours:OH-UBFF-E-0011-agent-Tuesday,
-        openinghours:OH-UBFF-E-0011-agent-Wednesday,
-        openinghours:OH-UBFF-E-0011-toktok-Friday,
-        openinghours:OH-UBFF-E-0011-toktok-Monday,
-        openinghours:OH-UBFF-E-0011-toktok-Saturday,
-        openinghours:OH-UBFF-E-0011-toktok-Sunday,
-        openinghours:OH-UBFF-E-0011-toktok-Thursday,
-        openinghours:OH-UBFF-E-0011-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0011-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0011-agent-Wednesday ;
     et:has_phone_GID-34494 "+97677131111",
         "+97677151060" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0011-toktok ;
@@ -5578,14 +5550,7 @@ foodestablishment:UBFF-E-0012 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0012-agent-Sunday,
         openinghours:OH-UBFF-E-0012-agent-Thursday,
         openinghours:OH-UBFF-E-0012-agent-Tuesday,
-        openinghours:OH-UBFF-E-0012-agent-Wednesday,
-        openinghours:OH-UBFF-E-0012-toktok-Friday,
-        openinghours:OH-UBFF-E-0012-toktok-Monday,
-        openinghours:OH-UBFF-E-0012-toktok-Saturday,
-        openinghours:OH-UBFF-E-0012-toktok-Sunday,
-        openinghours:OH-UBFF-E-0012-toktok-Thursday,
-        openinghours:OH-UBFF-E-0012-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0012-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0012-agent-Wednesday ;
     et:has_phone_GID-34494 "+97677072611" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0012-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q1156753 ;
@@ -5668,14 +5633,7 @@ foodestablishment:UBFF-E-0016 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0016-osm-Sunday,
         openinghours:OH-UBFF-E-0016-osm-Thursday,
         openinghours:OH-UBFF-E-0016-osm-Tuesday,
-        openinghours:OH-UBFF-E-0016-osm-Wednesday,
-        openinghours:OH-UBFF-E-0016-toktok-Friday,
-        openinghours:OH-UBFF-E-0016-toktok-Monday,
-        openinghours:OH-UBFF-E-0016-toktok-Saturday,
-        openinghours:OH-UBFF-E-0016-toktok-Sunday,
-        openinghours:OH-UBFF-E-0016-toktok-Thursday,
-        openinghours:OH-UBFF-E-0016-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0016-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0016-osm-Wednesday ;
     et:has_phone_GID-34494 "+97677131111" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0016-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q234138,
@@ -5699,14 +5657,7 @@ foodestablishment:UBFF-E-0017 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0017-osm-Sunday,
         openinghours:OH-UBFF-E-0017-osm-Thursday,
         openinghours:OH-UBFF-E-0017-osm-Tuesday,
-        openinghours:OH-UBFF-E-0017-osm-Wednesday,
-        openinghours:OH-UBFF-E-0017-toktok-Friday,
-        openinghours:OH-UBFF-E-0017-toktok-Monday,
-        openinghours:OH-UBFF-E-0017-toktok-Saturday,
-        openinghours:OH-UBFF-E-0017-toktok-Sunday,
-        openinghours:OH-UBFF-E-0017-toktok-Thursday,
-        openinghours:OH-UBFF-E-0017-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0017-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0017-osm-Wednesday ;
     et:has_phone_GID-34494 "+97677034499",
         "+97680334499" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0017-toktok ;
@@ -5778,14 +5729,7 @@ foodestablishment:UBFF-E-0020 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0020-agent-Sunday,
         openinghours:OH-UBFF-E-0020-agent-Thursday,
         openinghours:OH-UBFF-E-0020-agent-Tuesday,
-        openinghours:OH-UBFF-E-0020-agent-Wednesday,
-        openinghours:OH-UBFF-E-0020-toktok-Friday,
-        openinghours:OH-UBFF-E-0020-toktok-Monday,
-        openinghours:OH-UBFF-E-0020-toktok-Saturday,
-        openinghours:OH-UBFF-E-0020-toktok-Sunday,
-        openinghours:OH-UBFF-E-0020-toktok-Thursday,
-        openinghours:OH-UBFF-E-0020-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0020-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0020-agent-Wednesday ;
     et:has_phone_GID-34494 "+97670114911" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0020-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q234138 ;
@@ -5808,14 +5752,7 @@ foodestablishment:UBFF-E-0021 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0021-agent-Sunday,
         openinghours:OH-UBFF-E-0021-agent-Thursday,
         openinghours:OH-UBFF-E-0021-agent-Tuesday,
-        openinghours:OH-UBFF-E-0021-agent-Wednesday,
-        openinghours:OH-UBFF-E-0021-toktok-Friday,
-        openinghours:OH-UBFF-E-0021-toktok-Monday,
-        openinghours:OH-UBFF-E-0021-toktok-Saturday,
-        openinghours:OH-UBFF-E-0021-toktok-Sunday,
-        openinghours:OH-UBFF-E-0021-toktok-Thursday,
-        openinghours:OH-UBFF-E-0021-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0021-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0021-agent-Wednesday ;
     et:has_phone_GID-34494 "+97611318744" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0021-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q1156753 ;
@@ -5891,14 +5828,7 @@ foodestablishment:UBFF-E-0024 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0024-agent-Sunday,
         openinghours:OH-UBFF-E-0024-agent-Thursday,
         openinghours:OH-UBFF-E-0024-agent-Tuesday,
-        openinghours:OH-UBFF-E-0024-agent-Wednesday,
-        openinghours:OH-UBFF-E-0024-toktok-Friday,
-        openinghours:OH-UBFF-E-0024-toktok-Monday,
-        openinghours:OH-UBFF-E-0024-toktok-Saturday,
-        openinghours:OH-UBFF-E-0024-toktok-Sunday,
-        openinghours:OH-UBFF-E-0024-toktok-Thursday,
-        openinghours:OH-UBFF-E-0024-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0024-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0024-agent-Wednesday ;
     et:has_phone_GID-34494 "+97670075167" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0024-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q234138 ;
@@ -5921,14 +5851,7 @@ foodestablishment:UBFF-E-0025 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0025-agent-Sunday,
         openinghours:OH-UBFF-E-0025-agent-Thursday,
         openinghours:OH-UBFF-E-0025-agent-Tuesday,
-        openinghours:OH-UBFF-E-0025-agent-Wednesday,
-        openinghours:OH-UBFF-E-0025-toktok-Friday,
-        openinghours:OH-UBFF-E-0025-toktok-Monday,
-        openinghours:OH-UBFF-E-0025-toktok-Saturday,
-        openinghours:OH-UBFF-E-0025-toktok-Sunday,
-        openinghours:OH-UBFF-E-0025-toktok-Thursday,
-        openinghours:OH-UBFF-E-0025-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0025-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0025-agent-Wednesday ;
     et:has_phone_GID-34494 "+97675552020" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0025-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q192087 ;
@@ -5954,14 +5877,7 @@ foodestablishment:UBFF-E-0026 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0026-osm-Sunday,
         openinghours:OH-UBFF-E-0026-osm-Thursday,
         openinghours:OH-UBFF-E-0026-osm-Tuesday,
-        openinghours:OH-UBFF-E-0026-osm-Wednesday,
-        openinghours:OH-UBFF-E-0026-toktok-Friday,
-        openinghours:OH-UBFF-E-0026-toktok-Monday,
-        openinghours:OH-UBFF-E-0026-toktok-Saturday,
-        openinghours:OH-UBFF-E-0026-toktok-Sunday,
-        openinghours:OH-UBFF-E-0026-toktok-Thursday,
-        openinghours:OH-UBFF-E-0026-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0026-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0026-osm-Wednesday ;
     et:has_phone_GID-34494 "+97675552020" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0026-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q192087 ;
@@ -5987,14 +5903,7 @@ foodestablishment:UBFF-E-0027 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0027-agent-Sunday,
         openinghours:OH-UBFF-E-0027-agent-Thursday,
         openinghours:OH-UBFF-E-0027-agent-Tuesday,
-        openinghours:OH-UBFF-E-0027-agent-Wednesday,
-        openinghours:OH-UBFF-E-0027-toktok-Friday,
-        openinghours:OH-UBFF-E-0027-toktok-Monday,
-        openinghours:OH-UBFF-E-0027-toktok-Saturday,
-        openinghours:OH-UBFF-E-0027-toktok-Sunday,
-        openinghours:OH-UBFF-E-0027-toktok-Thursday,
-        openinghours:OH-UBFF-E-0027-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0027-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0027-agent-Wednesday ;
     et:has_phone_GID-34494 "+97677120060" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0027-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q647500 ;
@@ -6042,14 +5951,7 @@ foodestablishment:UBFF-E-0031 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0031-osm-Sunday,
         openinghours:OH-UBFF-E-0031-osm-Thursday,
         openinghours:OH-UBFF-E-0031-osm-Tuesday,
-        openinghours:OH-UBFF-E-0031-osm-Wednesday,
-        openinghours:OH-UBFF-E-0031-toktok-Friday,
-        openinghours:OH-UBFF-E-0031-toktok-Monday,
-        openinghours:OH-UBFF-E-0031-toktok-Saturday,
-        openinghours:OH-UBFF-E-0031-toktok-Sunday,
-        openinghours:OH-UBFF-E-0031-toktok-Thursday,
-        openinghours:OH-UBFF-E-0031-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0031-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0031-osm-Wednesday ;
     et:has_phone_GID-34494 "+97691119239" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0031-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q647500 ;
@@ -6072,14 +5974,7 @@ foodestablishment:UBFF-E-0033 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0033-agent-Saturday,
         openinghours:OH-UBFF-E-0033-agent-Thursday,
         openinghours:OH-UBFF-E-0033-agent-Tuesday,
-        openinghours:OH-UBFF-E-0033-agent-Wednesday,
-        openinghours:OH-UBFF-E-0033-toktok-Friday,
-        openinghours:OH-UBFF-E-0033-toktok-Monday,
-        openinghours:OH-UBFF-E-0033-toktok-Saturday,
-        openinghours:OH-UBFF-E-0033-toktok-Sunday,
-        openinghours:OH-UBFF-E-0033-toktok-Thursday,
-        openinghours:OH-UBFF-E-0033-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0033-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0033-agent-Wednesday ;
     et:has_phone_GID-34494 "+97677061212" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0033-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q234138,
@@ -7111,14 +7006,7 @@ foodestablishment:UBFF-E-0224 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0224-agent-Sunday,
         openinghours:OH-UBFF-E-0224-agent-Thursday,
         openinghours:OH-UBFF-E-0224-agent-Tuesday,
-        openinghours:OH-UBFF-E-0224-agent-Wednesday,
-        openinghours:OH-UBFF-E-0224-toktok-Friday,
-        openinghours:OH-UBFF-E-0224-toktok-Monday,
-        openinghours:OH-UBFF-E-0224-toktok-Saturday,
-        openinghours:OH-UBFF-E-0224-toktok-Sunday,
-        openinghours:OH-UBFF-E-0224-toktok-Thursday,
-        openinghours:OH-UBFF-E-0224-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0224-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0224-agent-Wednesday ;
     et:has_phone_GID-34494 "+97677011212" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0224-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q10876842 ;
@@ -7204,14 +7092,7 @@ foodestablishment:UBFF-E-0228 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0228-agent-Sunday,
         openinghours:OH-UBFF-E-0228-agent-Thursday,
         openinghours:OH-UBFF-E-0228-agent-Tuesday,
-        openinghours:OH-UBFF-E-0228-agent-Wednesday,
-        openinghours:OH-UBFF-E-0228-toktok-Friday,
-        openinghours:OH-UBFF-E-0228-toktok-Monday,
-        openinghours:OH-UBFF-E-0228-toktok-Saturday,
-        openinghours:OH-UBFF-E-0228-toktok-Sunday,
-        openinghours:OH-UBFF-E-0228-toktok-Thursday,
-        openinghours:OH-UBFF-E-0228-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0228-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0228-agent-Wednesday ;
     et:has_phone_GID-34494 "+97677211001",
         "+97699222929" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0228-toktok ;
@@ -7319,14 +7200,7 @@ foodestablishment:UBFF-E-0233 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0233-agent-Saturday,
         openinghours:OH-UBFF-E-0233-agent-Thursday,
         openinghours:OH-UBFF-E-0233-agent-Tuesday,
-        openinghours:OH-UBFF-E-0233-agent-Wednesday,
-        openinghours:OH-UBFF-E-0233-toktok-Friday,
-        openinghours:OH-UBFF-E-0233-toktok-Monday,
-        openinghours:OH-UBFF-E-0233-toktok-Saturday,
-        openinghours:OH-UBFF-E-0233-toktok-Sunday,
-        openinghours:OH-UBFF-E-0233-toktok-Thursday,
-        openinghours:OH-UBFF-E-0233-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0233-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0233-agent-Wednesday ;
     et:has_phone_GID-34494 "+97611317704" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0233-toktok ;
     et:has_servesCuisine_GID-106074 cuisine:Q1156753 ;
@@ -65550,55 +65424,6 @@ openinghours:OH-UBFF-E-0001-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "09:00" ;
     et:has_source_GID-35781 "agent" .
 
-openinghours:OH-UBFF-E-0001-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0001-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0001-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0001-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0001-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0001-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0001-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0002-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
     et:has_closes_GID-112361 "21:30" ;
@@ -65795,55 +65620,6 @@ openinghours:OH-UBFF-E-0005-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "09:00" ;
     et:has_source_GID-35781 "agent" .
 
-openinghours:OH-UBFF-E-0005-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0005-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0005-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0005-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0005-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0005-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0005-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0006-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 true ;
     et:has_closes_GID-112361 "00:00" ;
@@ -65990,55 +65766,6 @@ openinghours:OH-UBFF-E-0008-osm-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "00:00" ;
     et:has_source_GID-35781 "osm" .
-
-openinghours:OH-UBFF-E-0008-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0008-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0008-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0008-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0008-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0008-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0008-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0009-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -66187,55 +65914,6 @@ openinghours:OH-UBFF-E-0011-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "12:00" ;
     et:has_source_GID-35781 "agent" .
 
-openinghours:OH-UBFF-E-0011-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0011-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0011-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0011-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0011-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0011-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0011-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0012-agent-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 true ;
     et:has_closes_GID-112361 "24:00" ;
@@ -66284,55 +65962,6 @@ openinghours:OH-UBFF-E-0012-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "10:00" ;
     et:has_source_GID-35781 "agent" .
-
-openinghours:OH-UBFF-E-0012-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0012-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0012-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0012-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0012-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0012-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0012-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0013-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -66530,55 +66159,6 @@ openinghours:OH-UBFF-E-0016-osm-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "09:00" ;
     et:has_source_GID-35781 "osm" .
 
-openinghours:OH-UBFF-E-0016-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0016-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0016-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0016-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0016-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0016-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0016-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0017-osm-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 true ;
     et:has_closes_GID-112361 "00:00" ;
@@ -66627,55 +66207,6 @@ openinghours:OH-UBFF-E-0017-osm-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "12:00" ;
     et:has_source_GID-35781 "osm" .
-
-openinghours:OH-UBFF-E-0017-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0017-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0017-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0017-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0017-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0017-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0017-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0018-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -66824,55 +66355,6 @@ openinghours:OH-UBFF-E-0020-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "10:30" ;
     et:has_source_GID-35781 "agent" .
 
-openinghours:OH-UBFF-E-0020-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0020-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0020-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0020-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0020-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0020-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0020-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0021-agent-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 true ;
     et:has_closes_GID-112361 "24:00" ;
@@ -66921,55 +66403,6 @@ openinghours:OH-UBFF-E-0021-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "10:00" ;
     et:has_source_GID-35781 "agent" .
-
-openinghours:OH-UBFF-E-0021-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0021-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:30" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0021-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0021-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:30" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0021-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:30" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0021-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:30" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0021-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:30" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0022-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -67118,55 +66551,6 @@ openinghours:OH-UBFF-E-0024-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "11:30" ;
     et:has_source_GID-35781 "agent" .
 
-openinghours:OH-UBFF-E-0024-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0024-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0024-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0024-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0024-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0024-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0024-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0025-agent-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
     et:has_closes_GID-112361 "22:00" ;
@@ -67215,55 +66599,6 @@ openinghours:OH-UBFF-E-0025-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "11:00" ;
     et:has_source_GID-35781 "agent" .
-
-openinghours:OH-UBFF-E-0025-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0025-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0025-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0025-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0025-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0025-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0025-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0026-osm-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -67314,55 +66649,6 @@ openinghours:OH-UBFF-E-0026-osm-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "11:00" ;
     et:has_source_GID-35781 "osm" .
 
-openinghours:OH-UBFF-E-0026-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0026-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0026-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0026-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0026-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0026-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0026-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:30" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0027-agent-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 true ;
     et:has_closes_GID-112361 "24:00" ;
@@ -67411,55 +66697,6 @@ openinghours:OH-UBFF-E-0027-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "10:00" ;
     et:has_source_GID-35781 "agent" .
-
-openinghours:OH-UBFF-E-0027-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0027-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0027-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0027-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0027-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0027-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0027-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "22:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0028-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -67657,55 +66894,6 @@ openinghours:OH-UBFF-E-0030-osm-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "09:00" ;
     et:has_source_GID-35781 "osm" .
 
-openinghours:OH-UBFF-E-0030-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0030-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0030-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0030-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0030-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0030-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0030-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0031-osm-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 true ;
     et:has_closes_GID-112361 "00:00" ;
@@ -67754,55 +66942,6 @@ openinghours:OH-UBFF-E-0031-osm-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "09:00" ;
     et:has_source_GID-35781 "osm" .
-
-openinghours:OH-UBFF-E-0031-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0031-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0031-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0031-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0031-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0031-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0031-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "23:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0032-agent-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -67853,55 +66992,6 @@ openinghours:OH-UBFF-E-0032-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "12:00" ;
     et:has_source_GID-35781 "agent" .
 
-openinghours:OH-UBFF-E-0032-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0032-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0032-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0032-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0032-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0032-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0032-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0033-agent-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 true ;
     et:has_closes_GID-112361 "24:00" ;
@@ -67943,55 +67033,6 @@ openinghours:OH-UBFF-E-0033-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "10:00" ;
     et:has_source_GID-35781 "agent" .
-
-openinghours:OH-UBFF-E-0033-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0033-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0033-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0033-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0033-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0033-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0033-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0034-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -71276,55 +70317,6 @@ openinghours:OH-UBFF-E-0224-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_opens_GID-112360 "10:00" ;
     et:has_source_GID-35781 "agent" .
 
-openinghours:OH-UBFF-E-0224-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0224-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0224-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0224-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0224-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0224-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0224-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
 openinghours:OH-UBFF-E-0225-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
     et:has_closes_GID-112361 "23:00" ;
@@ -71520,55 +70512,6 @@ openinghours:OH-UBFF-E-0228-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "09:00" ;
     et:has_source_GID-35781 "agent" .
-
-openinghours:OH-UBFF-E-0228-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "19:30" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0228-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "19:30" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0228-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "19:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0228-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "19:30" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0228-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "19:30" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0228-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "19:30" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0228-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "19:30" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "10:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0229-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -71800,55 +70743,6 @@ openinghours:OH-UBFF-E-0233-agent-Wednesday a et:OpeningHours_GID-80505 ;
     et:has_dayOfWeek_GID-80754 "Wednesday" ;
     et:has_opens_GID-112360 "11:00" ;
     et:has_source_GID-35781 "agent" .
-
-openinghours:OH-UBFF-E-0233-toktok-Friday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Friday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0233-toktok-Monday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Monday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0233-toktok-Saturday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "20:30" ;
-    et:has_dayOfWeek_GID-80754 "Saturday" ;
-    et:has_opens_GID-112360 "12:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0233-toktok-Sunday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "09:00" ;
-    et:has_dayOfWeek_GID-80754 "Sunday" ;
-    et:has_opens_GID-112360 "09:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0233-toktok-Thursday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Thursday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0233-toktok-Tuesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Tuesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
-
-openinghours:OH-UBFF-E-0233-toktok-Wednesday a et:OpeningHours_GID-80505 ;
-    et:has_closesNextDay_KGE24-UBFF-0008 false ;
-    et:has_closes_GID-112361 "21:00" ;
-    et:has_dayOfWeek_GID-80754 "Wednesday" ;
-    et:has_opens_GID-112360 "11:00" ;
-    et:has_source_GID-35781 "toktok" .
 
 openinghours:OH-UBFF-E-0234-toktok-Friday a et:OpeningHours_GID-80505 ;
     et:has_closesNextDay_KGE24-UBFF-0008 false ;
@@ -79865,14 +78759,7 @@ foodestablishment:UBFF-E-0030 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0030-osm-Sunday,
         openinghours:OH-UBFF-E-0030-osm-Thursday,
         openinghours:OH-UBFF-E-0030-osm-Tuesday,
-        openinghours:OH-UBFF-E-0030-osm-Wednesday,
-        openinghours:OH-UBFF-E-0030-toktok-Friday,
-        openinghours:OH-UBFF-E-0030-toktok-Monday,
-        openinghours:OH-UBFF-E-0030-toktok-Saturday,
-        openinghours:OH-UBFF-E-0030-toktok-Sunday,
-        openinghours:OH-UBFF-E-0030-toktok-Thursday,
-        openinghours:OH-UBFF-E-0030-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0030-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0030-osm-Wednesday ;
     et:has_phone_GID-34494 "+97677770200",
         "+97689228200" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0030-toktok ;
@@ -79897,14 +78784,7 @@ foodestablishment:UBFF-E-0032 a et:FoodEstablishment_KGE24-UBFF-0016 ;
         openinghours:OH-UBFF-E-0032-agent-Sunday,
         openinghours:OH-UBFF-E-0032-agent-Thursday,
         openinghours:OH-UBFF-E-0032-agent-Tuesday,
-        openinghours:OH-UBFF-E-0032-agent-Wednesday,
-        openinghours:OH-UBFF-E-0032-toktok-Friday,
-        openinghours:OH-UBFF-E-0032-toktok-Monday,
-        openinghours:OH-UBFF-E-0032-toktok-Saturday,
-        openinghours:OH-UBFF-E-0032-toktok-Sunday,
-        openinghours:OH-UBFF-E-0032-toktok-Thursday,
-        openinghours:OH-UBFF-E-0032-toktok-Tuesday,
-        openinghours:OH-UBFF-E-0032-toktok-Wednesday ;
+        openinghours:OH-UBFF-E-0032-agent-Wednesday ;
     et:has_phone_GID-34494 "+97670156666",
         "+97670161111" ;
     et:has_rating_GID-31330 rating:R-UBFF-E-0032-toktok ;

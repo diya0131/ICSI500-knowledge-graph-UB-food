@@ -1,7 +1,7 @@
 file,kind,rows
 classes/FoodEstablishment_KGE24-UBFF-0016.csv,entities,391
 classes/Address_GID-45803.csv,entities,391
-classes/OpeningHours_GID-80505.csv,entities,1873
+classes/OpeningHours_GID-80505.csv,entities,1733
 classes/Ingredient_GID-42332.csv,entities,79
 classes/Menu_GID-34804.csv,entities,214
 classes/Brand_GID-43714.csv,entities,141
@@ -33,7 +33,7 @@ links/has_listedOnPlatform_GID-112574.csv,links,200
 links/has_locatedInDistrict_GID-93733.csv,links,391
 links/has_menuItem_GID-19608.csv,links,6704
 links/has_offersMenu_GID-111716.csv,links,214
-links/has_openingHours_GID-80505.csv,links,1873
+links/has_openingHours_GID-80505.csv,links,1733
 links/has_rating_GID-31330.csv,links,197
 links/has_servesCuisine_GID-106074.csv,links,130
 links/has_typicallyContains_GID-113311.csv,links,182

@@ -6,7 +6,7 @@ are and typically contain. Names are in English and Mongolian.
 
 - **391** restaurants, cafés and fast-food outlets in Sükhbaatar, Chingeltei, Bayangol and Khan-Uul districts
 - **6,704** menu items with prices, **40** dishes with typical ingredients (linked to Wikidata)
-- **70,946** triples, **10,056** entities, RDF/Turtle
+- **69,966** triples, **9,916** entities, RDF/Turtle
 
 ## Quick start
 
@@ -41,7 +41,7 @@ SELECT DISTINCT ?place ?name WHERE {
 |---|---:|---|
 | FoodEstablishment | 391 | name, establishmentType, phone, website, socialMediaUrl; address, openingHours, rating, servesCuisine, offersMenu, listedOnPlatform, deliversToDistrict |
 | Address | 391 | latitude, longitude, streetAddress; locatedInDistrict |
-| OpeningHours | 1,873 | dayOfWeek, opens, closes, closesNextDay, source (TokTok ordering hours or venue hours) |
+| OpeningHours | 1,733 | dayOfWeek, opens, closes, closesNextDay, source (one source per place: web or OSM venue hours, else TokTok) |
 | Menu / MenuItem | 214 / 6,704 | retrievalDate, source / name, description, price (MNT); correspondsToDish |
 | Dish | 40 | name, description, wikidataId; typicallyContains, belongsToCuisine |
 | Ingredient / IngredientCategory | 79 / 11 | name, wikidataId; ingredientCategory (meat, dairy, ...) |
